@@ -1,0 +1,537 @@
+# Keywords: image_processing_deepseek_vl.py
+
+**File**: `src/transformers/models/deepseek_vl/image_processing_deepseek_vl.py`
+**Keywords extracted**: 71
+
+---
+
+## Keyword Index
+
+### `BaseImageProcessor`
+
+Occurrences: 2
+
+Context: ...umpy as np  from ...image_processing_utils import BaseImageProcessor, BatchFeature, get_size_dict from ...image_transf...
+
+[View in documentation](image_processing_deepseek_vl.py_docs.md)
+
+### `BatchFeature`
+
+Occurrences: 2
+
+Context: ...image_processing_utils import BaseImageProcessor, BatchFeature, get_size_dict from ...image_transforms import co...
+
+[View in documentation](image_processing_deepseek_vl.py_docs.md)
+
+### `ChannelDimension`
+
+Occurrences: 31
+
+Context: ... (     OPENAI_CLIP_MEAN,     OPENAI_CLIP_STD,     ChannelDimension,     ImageInput,     PILImageResampling,     get_...
+
+[View in documentation](image_processing_deepseek_vl.py_docs.md)
+
+### `DeepseekVLImageProcessor`
+
+Occurrences: 2
+
+Context: ...fter resizing.     """      min_size: int   class DeepseekVLImageProcessor(BaseImageProcessor):     r"""     Constructs a DE...
+
+[View in documentation](image_processing_deepseek_vl.py_docs.md)
+
+### `DeepseekVLImageProcessorKwargs`
+
+Occurrences: 2
+
+Context: ...L   logger = logging.get_logger(__name__)   class DeepseekVLImageProcessorKwargs(ImagesKwargs, total=False):     r"""     min_size...
+
+[View in documentation](image_processing_deepseek_vl.py_docs.md)
+
+### `HuggingFace`
+
+Occurrences: 1
+
+Context: ...🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨 # Copyright 2025 Deepseek AI and The HuggingFace Team. All rights reserved. # # Licensed under the...
+
+[View in documentation](image_processing_deepseek_vl.py_docs.md)
+
+### `ImageInput`
+
+Occurrences: 3
+
+Context: ...N,     OPENAI_CLIP_STD,     ChannelDimension,     ImageInput,     PILImageResampling,     get_image_size,     ...
+
+[View in documentation](image_processing_deepseek_vl.py_docs.md)
+
+### `ImagesKwargs`
+
+Occurrences: 2
+
+Context: ...cess_arguments, ) from ...processing_utils import ImagesKwargs from ...utils import TensorType, filter_out_non_s...
+
+[View in documentation](image_processing_deepseek_vl.py_docs.md)
+
+### `Optional`
+
+Occurrences: 23
+
+Context: ...imitations under the License.  from typing import Optional, Union  import numpy as np  from ...image_process...
+
+[View in documentation](image_processing_deepseek_vl.py_docs.md)
+
+### `TensorType`
+
+Occurrences: 5
+
+Context: ...ng_utils import ImagesKwargs from ...utils import TensorType, filter_out_non_signature_kwargs, is_vision_avail...
+
+[View in documentation](image_processing_deepseek_vl.py_docs.md)
+
+### `ValueError`
+
+Occurrences: 3
+
+Context: ...ize["height"] != size["width"]:             raise ValueError(                 f"Output height and width must b...
+
+[View in documentation](image_processing_deepseek_vl.py_docs.md)
+
+### `__init__`
+
+Occurrences: 2
+
+Context: ..._kwargs = DeepseekVLImageProcessorKwargs      def __init__(         self,         do_resize: bool = True,   ...
+
+[View in documentation](image_processing_deepseek_vl.py_docs.md)
+
+### `background_color`
+
+Occurrences: 20
+
+Context: ...e         if image_mean is None:             self.background_color = (127, 127, 127)         else:             self....
+
+[View in documentation](image_processing_deepseek_vl.py_docs.md)
+
+### `channels_first`
+
+Occurrences: 6
+
+Context: ...image is used. Can be one of:                 - `"channels_first"` or `ChannelDimension.FIRST`: image in (num_chan...
+
+[View in documentation](image_processing_deepseek_vl.py_docs.md)
+
+### `channels_last`
+
+Occurrences: 6
+
+Context: ...nnels, height, width) format.                 - `"channels_last"` or `ChannelDimension.LAST`: image in (height, w...
+
+[View in documentation](image_processing_deepseek_vl.py_docs.md)
+
+### `convert_to_rgb`
+
+Occurrences: 2
+
+Context: ...re, get_size_dict from ...image_transforms import convert_to_rgb, resize, to_channel_dimension_format from ...imag...
+
+[View in documentation](image_processing_deepseek_vl.py_docs.md)
+
+### `data_format`
+
+Occurrences: 11
+
+Context: ...eResampling = PILImageResampling.BICUBIC,         data_format: Optional[Union[str, ChannelDimension]] = None,  ...
+
+[View in documentation](image_processing_deepseek_vl.py_docs.md)
+
+### `deepseek_vl`
+
+Occurrences: 1
+
+Context: ...omatically generated from src/transformers/models/deepseek_vl/modular_deepseek_vl.py. #               Do NOT ed...
+
+[View in documentation](image_processing_deepseek_vl.py_docs.md)
+
+### `default_to_square`
+
+Occurrences: 3
+
+Context: ... "width": 384}         size = get_size_dict(size, default_to_square=True)          self.do_resize = do_resize        ...
+
+[View in documentation](image_processing_deepseek_vl.py_docs.md)
+
+### `do_convert_rgb`
+
+Occurrences: 12
+
+Context: ...td` parameter in the `preprocess` method.         do_convert_rgb (`bool`, *optional*, defaults to `True`):        ...
+
+[View in documentation](image_processing_deepseek_vl.py_docs.md)
+
+### `do_normalize`
+
+Occurrences: 18
+
+Context: ...or` parameter in the `preprocess` method.         do_normalize (`bool`, *optional*, defaults to `True`):        ...
+
+[View in documentation](image_processing_deepseek_vl.py_docs.md)
+
+### `do_pad`
+
+Occurrences: 12
+
+Context: ...     Whether to convert the image to RGB.         do_pad (`bool`, *optional*, defaults to `True`):        ...
+
+[View in documentation](image_processing_deepseek_vl.py_docs.md)
+
+### `do_rescale`
+
+Occurrences: 20
+
+Context: ...le` parameter in the `preprocess` method.         do_rescale (`bool`, *optional*, defaults to `True`):        ...
+
+[View in documentation](image_processing_deepseek_vl.py_docs.md)
+
+### `do_resize`
+
+Occurrences: 17
+
+Context: ...a DEEPSEEK_VL image processor.      Args:         do_resize (`bool`, *optional*, defaults to `True`):        ...
+
+[View in documentation](image_processing_deepseek_vl.py_docs.md)
+
+### `encoded_outputs`
+
+Occurrences: 2
+
+Context: ...ta_format) for image in images         ]          encoded_outputs = BatchFeature(data={"pixel_values": images}, ten...
+
+[View in documentation](image_processing_deepseek_vl.py_docs.md)
+
+### `fetch_images`
+
+Occurrences: 1
+
+Context: ...e, default_to_square=False)         images = self.fetch_images(images)         images = make_flat_list_of_images...
+
+[View in documentation](image_processing_deepseek_vl.py_docs.md)
+
+### `filter_out_non_signature_kwargs`
+
+Occurrences: 2
+
+Context: ...ort ImagesKwargs from ...utils import TensorType, filter_out_non_signature_kwargs, is_vision_available, logging   if is_vision_avai...
+
+[View in documentation](image_processing_deepseek_vl.py_docs.md)
+
+### `get_image_size`
+
+Occurrences: 3
+
+Context: ...sion,     ImageInput,     PILImageResampling,     get_image_size,     infer_channel_dimension_format,     is_scale...
+
+[View in documentation](image_processing_deepseek_vl.py_docs.md)
+
+### `get_logger`
+
+Occurrences: 1
+
+Context: ...on_available():     import PIL   logger = logging.get_logger(__name__)   class DeepseekVLImageProcessorKwargs(...
+
+[View in documentation](image_processing_deepseek_vl.py_docs.md)
+
+### `get_size_dict`
+
+Occurrences: 4
+
+Context: ...ng_utils import BaseImageProcessor, BatchFeature, get_size_dict from ...image_transforms import convert_to_rgb, r...
+
+[View in documentation](image_processing_deepseek_vl.py_docs.md)
+
+### `image_mean`
+
+Occurrences: 19
+
+Context: ...ze` parameter in the `preprocess` method.         image_mean (`float` or `list[float]`, *optional*, defaults t...
+
+[View in documentation](image_processing_deepseek_vl.py_docs.md)
+
+### `image_processing_utils`
+
+Occurrences: 1
+
+Context: ...port Optional, Union  import numpy as np  from ...image_processing_utils import BaseImageProcessor, BatchFeature, get_size...
+
+[View in documentation](image_processing_deepseek_vl.py_docs.md)
+
+### `image_std`
+
+Occurrences: 17
+
+Context: ...an` parameter in the `preprocess` method.         image_std (`float` or `list[float]`, *optional*, defaults t...
+
+[View in documentation](image_processing_deepseek_vl.py_docs.md)
+
+### `image_transforms`
+
+Occurrences: 1
+
+Context: ...ageProcessor, BatchFeature, get_size_dict from ...image_transforms import convert_to_rgb, resize, to_channel_dimensi...
+
+[View in documentation](image_processing_deepseek_vl.py_docs.md)
+
+### `image_utils`
+
+Occurrences: 1
+
+Context: ..._rgb, resize, to_channel_dimension_format from ...image_utils import (     OPENAI_CLIP_MEAN,     OPENAI_CLIP_ST...
+
+[View in documentation](image_processing_deepseek_vl.py_docs.md)
+
+### `infer_channel_dimension_format`
+
+Occurrences: 3
+
+Context: ...,     PILImageResampling,     get_image_size,     infer_channel_dimension_format,     is_scaled_image,     make_flat_list_of_image...
+
+[View in documentation](image_processing_deepseek_vl.py_docs.md)
+
+### `input`
+
+Occurrences: 10
+
+Context: ...ge. If unset, the channel dimension format of the input                 image is used. Can be one of:    ...
+
+[View in documentation](image_processing_deepseek_vl.py_docs.md)
+
+### `input_channel_dim`
+
+Occurrences: 1
+
+Context: ...  to_channel_dimension_format(image, data_format, input_channel_dim=input_data_format) for image in images         ] ...
+
+[View in documentation](image_processing_deepseek_vl.py_docs.md)
+
+### `input_data_format`
+
+Occurrences: 26
+
+Context: ...nal[Union[str, ChannelDimension]] = None,         input_data_format: Optional[Union[str, ChannelDimension]] = None,  ...
+
+[View in documentation](image_processing_deepseek_vl.py_docs.md)
+
+### `is_scaled_image`
+
+Occurrences: 2
+
+Context: ...age_size,     infer_channel_dimension_format,     is_scaled_image,     make_flat_list_of_images,     to_numpy_array...
+
+[View in documentation](image_processing_deepseek_vl.py_docs.md)
+
+### `is_vision_available`
+
+Occurrences: 2
+
+Context: ...port TensorType, filter_out_non_signature_kwargs, is_vision_available, logging   if is_vision_available():     import P...
+
+[View in documentation](image_processing_deepseek_vl.py_docs.md)
+
+### `make_flat_list_of_images`
+
+Occurrences: 2
+
+Context: ...hannel_dimension_format,     is_scaled_image,     make_flat_list_of_images,     to_numpy_array,     valid_images,     valida...
+
+[View in documentation](image_processing_deepseek_vl.py_docs.md)
+
+### `max_dim`
+
+Occurrences: 9
+
+Context: ...e             )             return image          max_dim = max(height, width)          # Ensure background...
+
+[View in documentation](image_processing_deepseek_vl.py_docs.md)
+
+### `max_size`
+
+Occurrences: 2
+
+Context: ... get_image_size(image, input_data_format)         max_size = max(height, width)          size = get_size_dic...
+
+[View in documentation](image_processing_deepseek_vl.py_docs.md)
+
+### `min_size`
+
+Occurrences: 8
+
+Context: ...orKwargs(ImagesKwargs, total=False):     r"""     min_size (`int`, *optional*, defaults to 14):         The ...
+
+[View in documentation](image_processing_deepseek_vl.py_docs.md)
+
+### `model_input_names`
+
+Occurrences: 1
+
+Context: ...r to pad the image to square or not.     """      model_input_names = ["pixel_values"]      valid_kwargs = DeepseekVL...
+
+[View in documentation](image_processing_deepseek_vl.py_docs.md)
+
+### `modular_deepseek_vl`
+
+Occurrences: 2
+
+Context: ...enerated from src/transformers/models/deepseek_vl/modular_deepseek_vl.py. #               Do NOT edit this file manuall...
+
+[View in documentation](image_processing_deepseek_vl.py_docs.md)
+
+### `num_channels`
+
+Occurrences: 17
+
+Context: ...ls_first"` or `ChannelDimension.FIRST`: image in (num_channels, height, width) format.                 - `"chann...
+
+[View in documentation](image_processing_deepseek_vl.py_docs.md)
+
+### `numpy`
+
+Occurrences: 3
+
+Context: ...ense.  from typing import Optional, Union  import numpy as np  from ...image_processing_utils import Base...
+
+[View in documentation](image_processing_deepseek_vl.py_docs.md)
+
+### `output_size_nonpadded`
+
+Occurrences: 2
+
+Context: ... is scaled according to the aspect ratio.         output_size_nonpadded = [             max(int(height * delta), self.min...
+
+[View in documentation](image_processing_deepseek_vl.py_docs.md)
+
+### `pad_to_square`
+
+Occurrences: 2
+
+Context: ...size`             images = [                 self.pad_to_square(                     image=image,                ...
+
+[View in documentation](image_processing_deepseek_vl.py_docs.md)
+
+### `pixel_values`
+
+Occurrences: 2
+
+Context: ...square or not.     """      model_input_names = ["pixel_values"]      valid_kwargs = DeepseekVLImageProcessorKwa...
+
+[View in documentation](image_processing_deepseek_vl.py_docs.md)
+
+### `preprocess`
+
+Occurrences: 13
+
+Context: ... by the             `do_resize` parameter in the `preprocess` method.         size (`dict`, *optional*, defaul...
+
+[View in documentation](image_processing_deepseek_vl.py_docs.md)
+
+### `processing_utils`
+
+Occurrences: 1
+
+Context: ...ges,     validate_preprocess_arguments, ) from ...processing_utils import ImagesKwargs from ...utils import TensorTy...
+
+[View in documentation](image_processing_deepseek_vl.py_docs.md)
+
+### `rescale_factor`
+
+Occurrences: 16
+
+Context: ...ther to rescale the image by the specified scale `rescale_factor`. Can be overridden by the             `do_rescal...
+
+[View in documentation](image_processing_deepseek_vl.py_docs.md)
+
+### `resize`
+
+Occurrences: 9
+
+Context: ...t from ...image_transforms import convert_to_rgb, resize, to_channel_dimension_format from ...image_utils ...
+
+[View in documentation](image_processing_deepseek_vl.py_docs.md)
+
+### `return_tensors`
+
+Occurrences: 3
+
+Context: ...tional[Union[float, list[float]]] = None,         return_tensors: Optional[Union[str, TensorType]] = None,        ...
+
+[View in documentation](image_processing_deepseek_vl.py_docs.md)
+
+### `shortest_edge`
+
+Occurrences: 3
+
+Context: ...of the image is resized to                 `size["shortest_edge"]` whilst preserving the aspect ratio. If the lon...
+
+[View in documentation](image_processing_deepseek_vl.py_docs.md)
+
+### `tensor_type`
+
+Occurrences: 1
+
+Context: ...uts = BatchFeature(data={"pixel_values": images}, tensor_type=return_tensors)          return encoded_outputs  ...
+
+[View in documentation](image_processing_deepseek_vl.py_docs.md)
+
+### `to_channel_dimension_format`
+
+Occurrences: 3
+
+Context: .....image_transforms import convert_to_rgb, resize, to_channel_dimension_format from ...image_utils import (     OPENAI_CLIP_MEAN...
+
+[View in documentation](image_processing_deepseek_vl.py_docs.md)
+
+### `to_numpy_array`
+
+Occurrences: 2
+
+Context: ...s_scaled_image,     make_flat_list_of_images,     to_numpy_array,     valid_images,     validate_preprocess_argume...
+
+[View in documentation](image_processing_deepseek_vl.py_docs.md)
+
+### `typing`
+
+Occurrences: 1
+
+Context: ...ssions and # limitations under the License.  from typing import Optional, Union  import numpy as np  from ...
+
+[View in documentation](image_processing_deepseek_vl.py_docs.md)
+
+### `valid_images`
+
+Occurrences: 2
+
+Context: ...make_flat_list_of_images,     to_numpy_array,     valid_images,     validate_preprocess_arguments, ) from ...pro...
+
+[View in documentation](image_processing_deepseek_vl.py_docs.md)
+
+### `valid_kwargs`
+
+Occurrences: 1
+
+Context: ...""      model_input_names = ["pixel_values"]      valid_kwargs = DeepseekVLImageProcessorKwargs      def __init_...
+
+[View in documentation](image_processing_deepseek_vl.py_docs.md)
+
+### `validate_preprocess_arguments`
+
+Occurrences: 2
+
+Context: ...images,     to_numpy_array,     valid_images,     validate_preprocess_arguments, ) from ...processing_utils import ImagesKwargs f...
+
+[View in documentation](image_processing_deepseek_vl.py_docs.md)
+
+### `warning_once`
+
+Occurrences: 1
+
+Context: ...nd is_scaled_image(images[0]):             logger.warning_once(                 "It looks like you are trying to...
+
+[View in documentation](image_processing_deepseek_vl.py_docs.md)
+

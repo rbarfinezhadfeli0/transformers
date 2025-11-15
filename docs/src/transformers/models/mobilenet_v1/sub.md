@@ -1,0 +1,1190 @@
+# Keyword Index: src/transformers/models/mobilenet_v1
+
+**Folder**: `src/transformers/models/mobilenet_v1`
+**Total keywords**: 188
+
+---
+
+## Keywords A-Z
+
+### `ACT2FN`
+
+Found in 1 file(s):
+
+- [modeling_mobilenet_v1.py](modeling_mobilenet_v1.py_docs.md)
+
+### `ArgumentParser`
+
+Found in 1 file(s):
+
+- [convert_original_tf_checkpoint_to_pytorch.py](convert_original_tf_checkpoint_to_pytorch.py_docs.md)
+
+### `BaseImageProcessor`
+
+Found in 1 file(s):
+
+- [image_processing_mobilenet_v1.py](image_processing_mobilenet_v1.py_docs.md)
+
+### `BaseImageProcessorFast`
+
+Found in 1 file(s):
+
+- [image_processing_mobilenet_v1_fast.py](image_processing_mobilenet_v1_fast.py_docs.md)
+
+### `BaseModelOutputWithPoolingAndNoAttention`
+
+Found in 1 file(s):
+
+- [modeling_mobilenet_v1.py](modeling_mobilenet_v1.py_docs.md)
+
+### `BatchFeature`
+
+Found in 1 file(s):
+
+- [image_processing_mobilenet_v1.py](image_processing_mobilenet_v1.py_docs.md)
+
+### `BatchNorm`
+
+Found in 1 file(s):
+
+- [convert_original_tf_checkpoint_to_pytorch.py](convert_original_tf_checkpoint_to_pytorch.py_docs.md)
+
+### `ChannelDimension`
+
+Found in 1 file(s):
+
+- [image_processing_mobilenet_v1.py](image_processing_mobilenet_v1.py_docs.md)
+
+### `ExponentialMovingAverage`
+
+Found in 1 file(s):
+
+- [convert_original_tf_checkpoint_to_pytorch.py](convert_original_tf_checkpoint_to_pytorch.py_docs.md)
+
+### `HuggingFace`
+
+Found in 6 file(s):
+
+- [image_processing_mobilenet_v1.py](image_processing_mobilenet_v1.py_docs.md)
+- [image_processing_mobilenet_v1_fast.py](image_processing_mobilenet_v1_fast.py_docs.md)
+- [configuration_mobilenet_v1.py](configuration_mobilenet_v1.py_docs.md)
+- [__init__.py](__init__.py_docs.md)
+- [modeling_mobilenet_v1.py](modeling_mobilenet_v1.py_docs.md)
+- [convert_original_tf_checkpoint_to_pytorch.py](convert_original_tf_checkpoint_to_pytorch.py_docs.md)
+
+### `IMAGENET_STANDARD_MEAN`
+
+Found in 1 file(s):
+
+- [image_processing_mobilenet_v1_fast.py](image_processing_mobilenet_v1_fast.py_docs.md)
+
+### `Image`
+
+Found in 1 file(s):
+
+- [convert_original_tf_checkpoint_to_pytorch.py](convert_original_tf_checkpoint_to_pytorch.py_docs.md)
+
+### `ImageClassifierOutputWithNoAttention`
+
+Found in 1 file(s):
+
+- [modeling_mobilenet_v1.py](modeling_mobilenet_v1.py_docs.md)
+
+### `ImageInput`
+
+Found in 1 file(s):
+
+- [image_processing_mobilenet_v1.py](image_processing_mobilenet_v1.py_docs.md)
+
+### `ImageNet`
+
+Found in 1 file(s):
+
+- [modeling_mobilenet_v1.py](modeling_mobilenet_v1.py_docs.md)
+
+### `ImportError`
+
+Found in 1 file(s):
+
+- [convert_original_tf_checkpoint_to_pytorch.py](convert_original_tf_checkpoint_to_pytorch.py_docs.md)
+
+### `LongTensor`
+
+Found in 1 file(s):
+
+- [modeling_mobilenet_v1.py](modeling_mobilenet_v1.py_docs.md)
+
+### `MobileNetV1Config`
+
+Found in 2 file(s):
+
+- [configuration_mobilenet_v1.py](configuration_mobilenet_v1.py_docs.md)
+- [modeling_mobilenet_v1.py](modeling_mobilenet_v1.py_docs.md)
+
+### `MobileNetV1ConvLayer`
+
+Found in 1 file(s):
+
+- [modeling_mobilenet_v1.py](modeling_mobilenet_v1.py_docs.md)
+
+### `MobileNetV1ForImageClassification`
+
+Found in 1 file(s):
+
+- [modeling_mobilenet_v1.py](modeling_mobilenet_v1.py_docs.md)
+
+### `MobileNetV1ImageProcessor`
+
+Found in 1 file(s):
+
+- [image_processing_mobilenet_v1.py](image_processing_mobilenet_v1.py_docs.md)
+
+### `MobileNetV1ImageProcessorFast`
+
+Found in 1 file(s):
+
+- [image_processing_mobilenet_v1_fast.py](image_processing_mobilenet_v1_fast.py_docs.md)
+
+### `MobileNetV1Model`
+
+Found in 1 file(s):
+
+- [modeling_mobilenet_v1.py](modeling_mobilenet_v1.py_docs.md)
+
+### `MobileNetV1PreTrainedModel`
+
+Found in 1 file(s):
+
+- [modeling_mobilenet_v1.py](modeling_mobilenet_v1.py_docs.md)
+
+### `ModuleList`
+
+Found in 1 file(s):
+
+- [modeling_mobilenet_v1.py](modeling_mobilenet_v1.py_docs.md)
+
+### `Optional`
+
+Found in 2 file(s):
+
+- [image_processing_mobilenet_v1.py](image_processing_mobilenet_v1.py_docs.md)
+- [modeling_mobilenet_v1.py](modeling_mobilenet_v1.py_docs.md)
+
+### `Path`
+
+Found in 1 file(s):
+
+- [convert_original_tf_checkpoint_to_pytorch.py](convert_original_tf_checkpoint_to_pytorch.py_docs.md)
+
+### `PreTrainedConfig`
+
+Found in 1 file(s):
+
+- [configuration_mobilenet_v1.py](configuration_mobilenet_v1.py_docs.md)
+
+### `PreTrainedModel`
+
+Found in 1 file(s):
+
+- [modeling_mobilenet_v1.py](modeling_mobilenet_v1.py_docs.md)
+
+### `PyTorch`
+
+Found in 2 file(s):
+
+- [modeling_mobilenet_v1.py](modeling_mobilenet_v1.py_docs.md)
+- [convert_original_tf_checkpoint_to_pytorch.py](convert_original_tf_checkpoint_to_pytorch.py_docs.md)
+
+### `TYPE_CHECKING`
+
+Found in 1 file(s):
+
+- [__init__.py](__init__.py_docs.md)
+
+### `TensorFlow`
+
+Found in 3 file(s):
+
+- [configuration_mobilenet_v1.py](configuration_mobilenet_v1.py_docs.md)
+- [modeling_mobilenet_v1.py](modeling_mobilenet_v1.py_docs.md)
+- [convert_original_tf_checkpoint_to_pytorch.py](convert_original_tf_checkpoint_to_pytorch.py_docs.md)
+
+### `TensorType`
+
+Found in 1 file(s):
+
+- [image_processing_mobilenet_v1.py](image_processing_mobilenet_v1.py_docs.md)
+
+### `ValueError`
+
+Found in 4 file(s):
+
+- [image_processing_mobilenet_v1.py](image_processing_mobilenet_v1.py_docs.md)
+- [configuration_mobilenet_v1.py](configuration_mobilenet_v1.py_docs.md)
+- [modeling_mobilenet_v1.py](modeling_mobilenet_v1.py_docs.md)
+- [convert_original_tf_checkpoint_to_pytorch.py](convert_original_tf_checkpoint_to_pytorch.py_docs.md)
+
+### `_LazyModule`
+
+Found in 1 file(s):
+
+- [__init__.py](__init__.py_docs.md)
+
+### `__init__`
+
+Found in 3 file(s):
+
+- [image_processing_mobilenet_v1.py](image_processing_mobilenet_v1.py_docs.md)
+- [configuration_mobilenet_v1.py](configuration_mobilenet_v1.py_docs.md)
+- [modeling_mobilenet_v1.py](modeling_mobilenet_v1.py_docs.md)
+
+### `_build_tf_to_pytorch_map`
+
+Found in 1 file(s):
+
+- [convert_original_tf_checkpoint_to_pytorch.py](convert_original_tf_checkpoint_to_pytorch.py_docs.md)
+
+### `add_argument`
+
+Found in 1 file(s):
+
+- [convert_original_tf_checkpoint_to_pytorch.py](convert_original_tf_checkpoint_to_pytorch.py_docs.md)
+
+### `add_pooling_layer`
+
+Found in 1 file(s):
+
+- [modeling_mobilenet_v1.py](modeling_mobilenet_v1.py_docs.md)
+
+### `all_hidden_states`
+
+Found in 1 file(s):
+
+- [modeling_mobilenet_v1.py](modeling_mobilenet_v1.py_docs.md)
+
+### `all_images`
+
+Found in 1 file(s):
+
+- [image_processing_mobilenet_v1.py](image_processing_mobilenet_v1.py_docs.md)
+
+### `api_docs`
+
+Found in 1 file(s):
+
+- [modeling_mobilenet_v1.py](modeling_mobilenet_v1.py_docs.md)
+
+### `apply_tf_padding`
+
+Found in 1 file(s):
+
+- [modeling_mobilenet_v1.py](modeling_mobilenet_v1.py_docs.md)
+
+### `argparse`
+
+Found in 1 file(s):
+
+- [convert_original_tf_checkpoint_to_pytorch.py](convert_original_tf_checkpoint_to_pytorch.py_docs.md)
+
+### `auto_docstring`
+
+Found in 2 file(s):
+
+- [image_processing_mobilenet_v1_fast.py](image_processing_mobilenet_v1_fast.py_docs.md)
+- [modeling_mobilenet_v1.py](modeling_mobilenet_v1.py_docs.md)
+
+### `base_model_prefix`
+
+Found in 1 file(s):
+
+- [modeling_mobilenet_v1.py](modeling_mobilenet_v1.py_docs.md)
+
+### `batch_size`
+
+Found in 1 file(s):
+
+- [modeling_mobilenet_v1.py](modeling_mobilenet_v1.py_docs.md)
+
+### `center_crop`
+
+Found in 1 file(s):
+
+- [image_processing_mobilenet_v1.py](image_processing_mobilenet_v1.py_docs.md)
+
+### `channels_first`
+
+Found in 1 file(s):
+
+- [image_processing_mobilenet_v1.py](image_processing_mobilenet_v1.py_docs.md)
+
+### `channels_last`
+
+Found in 1 file(s):
+
+- [image_processing_mobilenet_v1.py](image_processing_mobilenet_v1.py_docs.md)
+
+### `checkpoint_path`
+
+Found in 1 file(s):
+
+- [convert_original_tf_checkpoint_to_pytorch.py](convert_original_tf_checkpoint_to_pytorch.py_docs.md)
+
+### `classifier_dropout_prob`
+
+Found in 2 file(s):
+
+- [configuration_mobilenet_v1.py](configuration_mobilenet_v1.py_docs.md)
+- [modeling_mobilenet_v1.py](modeling_mobilenet_v1.py_docs.md)
+
+### `configuration_utils`
+
+Found in 1 file(s):
+
+- [configuration_mobilenet_v1.py](configuration_mobilenet_v1.py_docs.md)
+
+### `conv_layer`
+
+Found in 1 file(s):
+
+- [modeling_mobilenet_v1.py](modeling_mobilenet_v1.py_docs.md)
+
+### `conv_stem`
+
+Found in 2 file(s):
+
+- [modeling_mobilenet_v1.py](modeling_mobilenet_v1.py_docs.md)
+- [convert_original_tf_checkpoint_to_pytorch.py](convert_original_tf_checkpoint_to_pytorch.py_docs.md)
+
+### `convert_movilevit_checkpoint`
+
+Found in 1 file(s):
+
+- [convert_original_tf_checkpoint_to_pytorch.py](convert_original_tf_checkpoint_to_pytorch.py_docs.md)
+
+### `crop_size`
+
+Found in 3 file(s):
+
+- [image_processing_mobilenet_v1.py](image_processing_mobilenet_v1.py_docs.md)
+- [image_processing_mobilenet_v1_fast.py](image_processing_mobilenet_v1_fast.py_docs.md)
+- [convert_original_tf_checkpoint_to_pytorch.py](convert_original_tf_checkpoint_to_pytorch.py_docs.md)
+
+### `custom_intro`
+
+Found in 1 file(s):
+
+- [modeling_mobilenet_v1.py](modeling_mobilenet_v1.py_docs.md)
+
+### `data_format`
+
+Found in 1 file(s):
+
+- [image_processing_mobilenet_v1.py](image_processing_mobilenet_v1.py_docs.md)
+
+### `default_to_square`
+
+Found in 2 file(s):
+
+- [image_processing_mobilenet_v1.py](image_processing_mobilenet_v1.py_docs.md)
+- [image_processing_mobilenet_v1_fast.py](image_processing_mobilenet_v1_fast.py_docs.md)
+
+### `define_import_structure`
+
+Found in 1 file(s):
+
+- [__init__.py](__init__.py_docs.md)
+
+### `depth_multiplier`
+
+Found in 3 file(s):
+
+- [configuration_mobilenet_v1.py](configuration_mobilenet_v1.py_docs.md)
+- [modeling_mobilenet_v1.py](modeling_mobilenet_v1.py_docs.md)
+- [convert_original_tf_checkpoint_to_pytorch.py](convert_original_tf_checkpoint_to_pytorch.py_docs.md)
+
+### `depthwise_weights`
+
+Found in 1 file(s):
+
+- [convert_original_tf_checkpoint_to_pytorch.py](convert_original_tf_checkpoint_to_pytorch.py_docs.md)
+
+### `do_center_crop`
+
+Found in 2 file(s):
+
+- [image_processing_mobilenet_v1.py](image_processing_mobilenet_v1.py_docs.md)
+- [image_processing_mobilenet_v1_fast.py](image_processing_mobilenet_v1_fast.py_docs.md)
+
+### `do_normalize`
+
+Found in 2 file(s):
+
+- [image_processing_mobilenet_v1.py](image_processing_mobilenet_v1.py_docs.md)
+- [image_processing_mobilenet_v1_fast.py](image_processing_mobilenet_v1_fast.py_docs.md)
+
+### `do_rescale`
+
+Found in 2 file(s):
+
+- [image_processing_mobilenet_v1.py](image_processing_mobilenet_v1.py_docs.md)
+- [image_processing_mobilenet_v1_fast.py](image_processing_mobilenet_v1_fast.py_docs.md)
+
+### `do_resize`
+
+Found in 2 file(s):
+
+- [image_processing_mobilenet_v1.py](image_processing_mobilenet_v1.py_docs.md)
+- [image_processing_mobilenet_v1_fast.py](image_processing_mobilenet_v1_fast.py_docs.md)
+
+### `exist_ok`
+
+Found in 1 file(s):
+
+- [convert_original_tf_checkpoint_to_pytorch.py](convert_original_tf_checkpoint_to_pytorch.py_docs.md)
+
+### `expected_logits`
+
+Found in 1 file(s):
+
+- [convert_original_tf_checkpoint_to_pytorch.py](convert_original_tf_checkpoint_to_pytorch.py_docs.md)
+
+### `filter_out_non_signature_kwargs`
+
+Found in 1 file(s):
+
+- [image_processing_mobilenet_v1.py](image_processing_mobilenet_v1.py_docs.md)
+
+### `forward`
+
+Found in 1 file(s):
+
+- [modeling_mobilenet_v1.py](modeling_mobilenet_v1.py_docs.md)
+
+### `from_numpy`
+
+Found in 1 file(s):
+
+- [convert_original_tf_checkpoint_to_pytorch.py](convert_original_tf_checkpoint_to_pytorch.py_docs.md)
+
+### `get_logger`
+
+Found in 4 file(s):
+
+- [image_processing_mobilenet_v1.py](image_processing_mobilenet_v1.py_docs.md)
+- [configuration_mobilenet_v1.py](configuration_mobilenet_v1.py_docs.md)
+- [modeling_mobilenet_v1.py](modeling_mobilenet_v1.py_docs.md)
+- [convert_original_tf_checkpoint_to_pytorch.py](convert_original_tf_checkpoint_to_pytorch.py_docs.md)
+
+### `get_mobilenet_v1_config`
+
+Found in 1 file(s):
+
+- [convert_original_tf_checkpoint_to_pytorch.py](convert_original_tf_checkpoint_to_pytorch.py_docs.md)
+
+### `get_resize_output_image_size`
+
+Found in 1 file(s):
+
+- [image_processing_mobilenet_v1.py](image_processing_mobilenet_v1.py_docs.md)
+
+### `get_size_dict`
+
+Found in 1 file(s):
+
+- [image_processing_mobilenet_v1.py](image_processing_mobilenet_v1.py_docs.md)
+
+### `hf_hub_download`
+
+Found in 1 file(s):
+
+- [convert_original_tf_checkpoint_to_pytorch.py](convert_original_tf_checkpoint_to_pytorch.py_docs.md)
+
+### `hidden_act`
+
+Found in 2 file(s):
+
+- [configuration_mobilenet_v1.py](configuration_mobilenet_v1.py_docs.md)
+- [modeling_mobilenet_v1.py](modeling_mobilenet_v1.py_docs.md)
+
+### `hidden_states`
+
+Found in 1 file(s):
+
+- [modeling_mobilenet_v1.py](modeling_mobilenet_v1.py_docs.md)
+
+### `huggingface_hub`
+
+Found in 1 file(s):
+
+- [convert_original_tf_checkpoint_to_pytorch.py](convert_original_tf_checkpoint_to_pytorch.py_docs.md)
+
+### `image_mean`
+
+Found in 2 file(s):
+
+- [image_processing_mobilenet_v1.py](image_processing_mobilenet_v1.py_docs.md)
+- [image_processing_mobilenet_v1_fast.py](image_processing_mobilenet_v1_fast.py_docs.md)
+
+### `image_processing_clip`
+
+Found in 1 file(s):
+
+- [image_processing_mobilenet_v1.py](image_processing_mobilenet_v1.py_docs.md)
+
+### `image_processing_utils`
+
+Found in 1 file(s):
+
+- [image_processing_mobilenet_v1.py](image_processing_mobilenet_v1.py_docs.md)
+
+### `image_processing_utils_fast`
+
+Found in 1 file(s):
+
+- [image_processing_mobilenet_v1_fast.py](image_processing_mobilenet_v1_fast.py_docs.md)
+
+### `image_processor`
+
+Found in 1 file(s):
+
+- [convert_original_tf_checkpoint_to_pytorch.py](convert_original_tf_checkpoint_to_pytorch.py_docs.md)
+
+### `image_size`
+
+Found in 2 file(s):
+
+- [configuration_mobilenet_v1.py](configuration_mobilenet_v1.py_docs.md)
+- [convert_original_tf_checkpoint_to_pytorch.py](convert_original_tf_checkpoint_to_pytorch.py_docs.md)
+
+### `image_std`
+
+Found in 2 file(s):
+
+- [image_processing_mobilenet_v1.py](image_processing_mobilenet_v1.py_docs.md)
+- [image_processing_mobilenet_v1_fast.py](image_processing_mobilenet_v1_fast.py_docs.md)
+
+### `image_transforms`
+
+Found in 1 file(s):
+
+- [image_processing_mobilenet_v1.py](image_processing_mobilenet_v1.py_docs.md)
+
+### `image_utils`
+
+Found in 2 file(s):
+
+- [image_processing_mobilenet_v1.py](image_processing_mobilenet_v1.py_docs.md)
+- [image_processing_mobilenet_v1_fast.py](image_processing_mobilenet_v1_fast.py_docs.md)
+
+### `import_utils`
+
+Found in 2 file(s):
+
+- [image_processing_mobilenet_v1.py](image_processing_mobilenet_v1.py_docs.md)
+- [__init__.py](__init__.py_docs.md)
+
+### `in_channels`
+
+Found in 1 file(s):
+
+- [modeling_mobilenet_v1.py](modeling_mobilenet_v1.py_docs.md)
+
+### `in_height`
+
+Found in 1 file(s):
+
+- [modeling_mobilenet_v1.py](modeling_mobilenet_v1.py_docs.md)
+
+### `in_width`
+
+Found in 1 file(s):
+
+- [modeling_mobilenet_v1.py](modeling_mobilenet_v1.py_docs.md)
+
+### `infer_channel_dimension_format`
+
+Found in 1 file(s):
+
+- [image_processing_mobilenet_v1.py](image_processing_mobilenet_v1.py_docs.md)
+
+### `init_vars`
+
+Found in 1 file(s):
+
+- [convert_original_tf_checkpoint_to_pytorch.py](convert_original_tf_checkpoint_to_pytorch.py_docs.md)
+
+### `initializer_range`
+
+Found in 1 file(s):
+
+- [configuration_mobilenet_v1.py](configuration_mobilenet_v1.py_docs.md)
+
+### `input_channel_dim`
+
+Found in 1 file(s):
+
+- [image_processing_mobilenet_v1.py](image_processing_mobilenet_v1.py_docs.md)
+
+### `input_data_format`
+
+Found in 1 file(s):
+
+- [image_processing_mobilenet_v1.py](image_processing_mobilenet_v1.py_docs.md)
+
+### `input_modalities`
+
+Found in 1 file(s):
+
+- [modeling_mobilenet_v1.py](modeling_mobilenet_v1.py_docs.md)
+
+### `is_scaled_image`
+
+Found in 1 file(s):
+
+- [image_processing_mobilenet_v1.py](image_processing_mobilenet_v1.py_docs.md)
+
+### `json`
+
+Found in 1 file(s):
+
+- [convert_original_tf_checkpoint_to_pytorch.py](convert_original_tf_checkpoint_to_pytorch.py_docs.md)
+
+### `kernel_height`
+
+Found in 1 file(s):
+
+- [modeling_mobilenet_v1.py](modeling_mobilenet_v1.py_docs.md)
+
+### `kernel_size`
+
+Found in 1 file(s):
+
+- [modeling_mobilenet_v1.py](modeling_mobilenet_v1.py_docs.md)
+
+### `kernel_width`
+
+Found in 1 file(s):
+
+- [modeling_mobilenet_v1.py](modeling_mobilenet_v1.py_docs.md)
+
+### `last_hidden_size`
+
+Found in 1 file(s):
+
+- [modeling_mobilenet_v1.py](modeling_mobilenet_v1.py_docs.md)
+
+### `last_hidden_state`
+
+Found in 1 file(s):
+
+- [modeling_mobilenet_v1.py](modeling_mobilenet_v1.py_docs.md)
+
+### `layer_module`
+
+Found in 1 file(s):
+
+- [modeling_mobilenet_v1.py](modeling_mobilenet_v1.py_docs.md)
+
+### `layer_norm_eps`
+
+Found in 3 file(s):
+
+- [configuration_mobilenet_v1.py](configuration_mobilenet_v1.py_docs.md)
+- [modeling_mobilenet_v1.py](modeling_mobilenet_v1.py_docs.md)
+- [convert_original_tf_checkpoint_to_pytorch.py](convert_original_tf_checkpoint_to_pytorch.py_docs.md)
+
+### `list_variables`
+
+Found in 1 file(s):
+
+- [convert_original_tf_checkpoint_to_pytorch.py](convert_original_tf_checkpoint_to_pytorch.py_docs.md)
+
+### `load_tf_weights_in_mobilenet_v1`
+
+Found in 1 file(s):
+
+- [convert_original_tf_checkpoint_to_pytorch.py](convert_original_tf_checkpoint_to_pytorch.py_docs.md)
+
+### `load_variable`
+
+Found in 1 file(s):
+
+- [convert_original_tf_checkpoint_to_pytorch.py](convert_original_tf_checkpoint_to_pytorch.py_docs.md)
+
+### `logging`
+
+Found in 2 file(s):
+
+- [configuration_mobilenet_v1.py](configuration_mobilenet_v1.py_docs.md)
+- [convert_original_tf_checkpoint_to_pytorch.py](convert_original_tf_checkpoint_to_pytorch.py_docs.md)
+
+### `loss_function`
+
+Found in 1 file(s):
+
+- [modeling_mobilenet_v1.py](modeling_mobilenet_v1.py_docs.md)
+
+### `main_input_name`
+
+Found in 1 file(s):
+
+- [modeling_mobilenet_v1.py](modeling_mobilenet_v1.py_docs.md)
+
+### `make_flat_list_of_images`
+
+Found in 1 file(s):
+
+- [image_processing_mobilenet_v1.py](image_processing_mobilenet_v1.py_docs.md)
+
+### `min_depth`
+
+Found in 2 file(s):
+
+- [configuration_mobilenet_v1.py](configuration_mobilenet_v1.py_docs.md)
+- [modeling_mobilenet_v1.py](modeling_mobilenet_v1.py_docs.md)
+
+### `model_input_names`
+
+Found in 1 file(s):
+
+- [image_processing_mobilenet_v1.py](image_processing_mobilenet_v1.py_docs.md)
+
+### `model_name`
+
+Found in 1 file(s):
+
+- [convert_original_tf_checkpoint_to_pytorch.py](convert_original_tf_checkpoint_to_pytorch.py_docs.md)
+
+### `model_type`
+
+Found in 1 file(s):
+
+- [configuration_mobilenet_v1.py](configuration_mobilenet_v1.py_docs.md)
+
+### `modeling_outputs`
+
+Found in 1 file(s):
+
+- [modeling_mobilenet_v1.py](modeling_mobilenet_v1.py_docs.md)
+
+### `modeling_utils`
+
+Found in 1 file(s):
+
+- [modeling_mobilenet_v1.py](modeling_mobilenet_v1.py_docs.md)
+
+### `module_spec`
+
+Found in 1 file(s):
+
+- [__init__.py](__init__.py_docs.md)
+
+### `moving_mean`
+
+Found in 1 file(s):
+
+- [convert_original_tf_checkpoint_to_pytorch.py](convert_original_tf_checkpoint_to_pytorch.py_docs.md)
+
+### `moving_variance`
+
+Found in 1 file(s):
+
+- [convert_original_tf_checkpoint_to_pytorch.py](convert_original_tf_checkpoint_to_pytorch.py_docs.md)
+
+### `no_grad`
+
+Found in 1 file(s):
+
+- [convert_original_tf_checkpoint_to_pytorch.py](convert_original_tf_checkpoint_to_pytorch.py_docs.md)
+
+### `num_channels`
+
+Found in 3 file(s):
+
+- [image_processing_mobilenet_v1.py](image_processing_mobilenet_v1.py_docs.md)
+- [configuration_mobilenet_v1.py](configuration_mobilenet_v1.py_docs.md)
+- [modeling_mobilenet_v1.py](modeling_mobilenet_v1.py_docs.md)
+
+### `num_features`
+
+Found in 1 file(s):
+
+- [modeling_mobilenet_v1.py](modeling_mobilenet_v1.py_docs.md)
+
+### `num_labels`
+
+Found in 2 file(s):
+
+- [modeling_mobilenet_v1.py](modeling_mobilenet_v1.py_docs.md)
+- [convert_original_tf_checkpoint_to_pytorch.py](convert_original_tf_checkpoint_to_pytorch.py_docs.md)
+
+### `numpy`
+
+Found in 2 file(s):
+
+- [image_processing_mobilenet_v1.py](image_processing_mobilenet_v1.py_docs.md)
+- [convert_original_tf_checkpoint_to_pytorch.py](convert_original_tf_checkpoint_to_pytorch.py_docs.md)
+
+### `out_channels`
+
+Found in 1 file(s):
+
+- [modeling_mobilenet_v1.py](modeling_mobilenet_v1.py_docs.md)
+
+### `output_hidden_states`
+
+Found in 1 file(s):
+
+- [modeling_mobilenet_v1.py](modeling_mobilenet_v1.py_docs.md)
+
+### `output_size`
+
+Found in 1 file(s):
+
+- [image_processing_mobilenet_v1.py](image_processing_mobilenet_v1.py_docs.md)
+
+### `pad_along_height`
+
+Found in 1 file(s):
+
+- [modeling_mobilenet_v1.py](modeling_mobilenet_v1.py_docs.md)
+
+### `pad_along_width`
+
+Found in 1 file(s):
+
+- [modeling_mobilenet_v1.py](modeling_mobilenet_v1.py_docs.md)
+
+### `pad_bottom`
+
+Found in 1 file(s):
+
+- [modeling_mobilenet_v1.py](modeling_mobilenet_v1.py_docs.md)
+
+### `pad_left`
+
+Found in 1 file(s):
+
+- [modeling_mobilenet_v1.py](modeling_mobilenet_v1.py_docs.md)
+
+### `pad_right`
+
+Found in 1 file(s):
+
+- [modeling_mobilenet_v1.py](modeling_mobilenet_v1.py_docs.md)
+
+### `pad_top`
+
+Found in 1 file(s):
+
+- [modeling_mobilenet_v1.py](modeling_mobilenet_v1.py_docs.md)
+
+### `padding_mode`
+
+Found in 1 file(s):
+
+- [modeling_mobilenet_v1.py](modeling_mobilenet_v1.py_docs.md)
+
+### `parse_args`
+
+Found in 1 file(s):
+
+- [convert_original_tf_checkpoint_to_pytorch.py](convert_original_tf_checkpoint_to_pytorch.py_docs.md)
+
+### `pathlib`
+
+Found in 1 file(s):
+
+- [convert_original_tf_checkpoint_to_pytorch.py](convert_original_tf_checkpoint_to_pytorch.py_docs.md)
+
+### `pixel_values`
+
+Found in 2 file(s):
+
+- [image_processing_mobilenet_v1.py](image_processing_mobilenet_v1.py_docs.md)
+- [modeling_mobilenet_v1.py](modeling_mobilenet_v1.py_docs.md)
+
+### `pooled_output`
+
+Found in 1 file(s):
+
+- [modeling_mobilenet_v1.py](modeling_mobilenet_v1.py_docs.md)
+
+### `pooler_output`
+
+Found in 1 file(s):
+
+- [modeling_mobilenet_v1.py](modeling_mobilenet_v1.py_docs.md)
+
+### `post_init`
+
+Found in 1 file(s):
+
+- [modeling_mobilenet_v1.py](modeling_mobilenet_v1.py_docs.md)
+
+### `prepare_img`
+
+Found in 1 file(s):
+
+- [convert_original_tf_checkpoint_to_pytorch.py](convert_original_tf_checkpoint_to_pytorch.py_docs.md)
+
+### `preprocess`
+
+Found in 1 file(s):
+
+- [image_processing_mobilenet_v1.py](image_processing_mobilenet_v1.py_docs.md)
+
+### `pt_index`
+
+Found in 1 file(s):
+
+- [convert_original_tf_checkpoint_to_pytorch.py](convert_original_tf_checkpoint_to_pytorch.py_docs.md)
+
+### `push_to_hub`
+
+Found in 1 file(s):
+
+- [convert_original_tf_checkpoint_to_pytorch.py](convert_original_tf_checkpoint_to_pytorch.py_docs.md)
+
+### `pytorch_dump_folder_path`
+
+Found in 1 file(s):
+
+- [convert_original_tf_checkpoint_to_pytorch.py](convert_original_tf_checkpoint_to_pytorch.py_docs.md)
+
+### `repo_id`
+
+Found in 1 file(s):
+
+- [convert_original_tf_checkpoint_to_pytorch.py](convert_original_tf_checkpoint_to_pytorch.py_docs.md)
+
+### `repo_type`
+
+Found in 1 file(s):
+
+- [convert_original_tf_checkpoint_to_pytorch.py](convert_original_tf_checkpoint_to_pytorch.py_docs.md)
+
+### `requests`
+
+Found in 1 file(s):
+
+- [convert_original_tf_checkpoint_to_pytorch.py](convert_original_tf_checkpoint_to_pytorch.py_docs.md)
+
+### `requires`
+
+Found in 1 file(s):
+
+- [image_processing_mobilenet_v1.py](image_processing_mobilenet_v1.py_docs.md)
+
+### `rescale_factor`
+
+Found in 1 file(s):
+
+- [image_processing_mobilenet_v1.py](image_processing_mobilenet_v1.py_docs.md)
+
+### `resize`
+
+Found in 1 file(s):
+
+- [image_processing_mobilenet_v1.py](image_processing_mobilenet_v1.py_docs.md)
+
+### `return_dict`
+
+Found in 1 file(s):
+
+- [modeling_mobilenet_v1.py](modeling_mobilenet_v1.py_docs.md)
+
+### `return_tensors`
+
+Found in 2 file(s):
+
+- [image_processing_mobilenet_v1.py](image_processing_mobilenet_v1.py_docs.md)
+- [convert_original_tf_checkpoint_to_pytorch.py](convert_original_tf_checkpoint_to_pytorch.py_docs.md)
+
+### `running_mean`
+
+Found in 1 file(s):
+
+- [convert_original_tf_checkpoint_to_pytorch.py](convert_original_tf_checkpoint_to_pytorch.py_docs.md)
+
+### `running_var`
+
+Found in 1 file(s):
+
+- [convert_original_tf_checkpoint_to_pytorch.py](convert_original_tf_checkpoint_to_pytorch.py_docs.md)
+
+### `save_pretrained`
+
+Found in 1 file(s):
+
+- [convert_original_tf_checkpoint_to_pytorch.py](convert_original_tf_checkpoint_to_pytorch.py_docs.md)
+
+### `set_verbosity_info`
+
+Found in 1 file(s):
+
+- [convert_original_tf_checkpoint_to_pytorch.py](convert_original_tf_checkpoint_to_pytorch.py_docs.md)
+
+### `shortest_edge`
+
+Found in 3 file(s):
+
+- [image_processing_mobilenet_v1.py](image_processing_mobilenet_v1.py_docs.md)
+- [image_processing_mobilenet_v1_fast.py](image_processing_mobilenet_v1_fast.py_docs.md)
+- [convert_original_tf_checkpoint_to_pytorch.py](convert_original_tf_checkpoint_to_pytorch.py_docs.md)
+
+### `start_dim`
+
+Found in 1 file(s):
+
+- [modeling_mobilenet_v1.py](modeling_mobilenet_v1.py_docs.md)
+
+### `store_true`
+
+Found in 1 file(s):
+
+- [convert_original_tf_checkpoint_to_pytorch.py](convert_original_tf_checkpoint_to_pytorch.py_docs.md)
+
+### `stride_height`
+
+Found in 1 file(s):
+
+- [modeling_mobilenet_v1.py](modeling_mobilenet_v1.py_docs.md)
+
+### `stride_width`
+
+Found in 1 file(s):
+
+- [modeling_mobilenet_v1.py](modeling_mobilenet_v1.py_docs.md)
+
+### `supports_gradient_checkpointing`
+
+Found in 1 file(s):
+
+- [modeling_mobilenet_v1.py](modeling_mobilenet_v1.py_docs.md)
+
+### `tensor_type`
+
+Found in 1 file(s):
+
+- [image_processing_mobilenet_v1.py](image_processing_mobilenet_v1.py_docs.md)
+
+### `tensorflow`
+
+Found in 1 file(s):
+
+- [convert_original_tf_checkpoint_to_pytorch.py](convert_original_tf_checkpoint_to_pytorch.py_docs.md)
+
+### `tf_checkpoint_path`
+
+Found in 1 file(s):
+
+- [convert_original_tf_checkpoint_to_pytorch.py](convert_original_tf_checkpoint_to_pytorch.py_docs.md)
+
+### `tf_index`
+
+Found in 1 file(s):
+
+- [convert_original_tf_checkpoint_to_pytorch.py](convert_original_tf_checkpoint_to_pytorch.py_docs.md)
+
+### `tf_padding`
+
+Found in 2 file(s):
+
+- [configuration_mobilenet_v1.py](configuration_mobilenet_v1.py_docs.md)
+- [modeling_mobilenet_v1.py](modeling_mobilenet_v1.py_docs.md)
+
+### `tf_to_pt_map`
+
+Found in 1 file(s):
+
+- [convert_original_tf_checkpoint_to_pytorch.py](convert_original_tf_checkpoint_to_pytorch.py_docs.md)
+
+### `tf_weights`
+
+Found in 1 file(s):
+
+- [convert_original_tf_checkpoint_to_pytorch.py](convert_original_tf_checkpoint_to_pytorch.py_docs.md)
+
+### `to_channel_dimension_format`
+
+Found in 1 file(s):
+
+- [image_processing_mobilenet_v1.py](image_processing_mobilenet_v1.py_docs.md)
+
+### `to_numpy_array`
+
+Found in 1 file(s):
+
+- [image_processing_mobilenet_v1.py](image_processing_mobilenet_v1.py_docs.md)
+
+### `torch`
+
+Found in 2 file(s):
+
+- [modeling_mobilenet_v1.py](modeling_mobilenet_v1.py_docs.md)
+- [convert_original_tf_checkpoint_to_pytorch.py](convert_original_tf_checkpoint_to_pytorch.py_docs.md)
+
+### `track_running_stats`
+
+Found in 1 file(s):
+
+- [modeling_mobilenet_v1.py](modeling_mobilenet_v1.py_docs.md)
+
+### `transformers`
+
+Found in 2 file(s):
+
+- [configuration_mobilenet_v1.py](configuration_mobilenet_v1.py_docs.md)
+- [convert_original_tf_checkpoint_to_pytorch.py](convert_original_tf_checkpoint_to_pytorch.py_docs.md)
+
+### `truncated_normal_initializer`
+
+Found in 1 file(s):
+
+- [configuration_mobilenet_v1.py](configuration_mobilenet_v1.py_docs.md)
+
+### `typing`
+
+Found in 3 file(s):
+
+- [image_processing_mobilenet_v1.py](image_processing_mobilenet_v1.py_docs.md)
+- [__init__.py](__init__.py_docs.md)
+- [modeling_mobilenet_v1.py](modeling_mobilenet_v1.py_docs.md)
+
+### `use_activation`
+
+Found in 1 file(s):
+
+- [modeling_mobilenet_v1.py](modeling_mobilenet_v1.py_docs.md)
+
+### `use_normalization`
+
+Found in 1 file(s):
+
+- [modeling_mobilenet_v1.py](modeling_mobilenet_v1.py_docs.md)
+
+### `use_return_dict`
+
+Found in 1 file(s):
+
+- [modeling_mobilenet_v1.py](modeling_mobilenet_v1.py_docs.md)
+
+### `valid_images`
+
+Found in 1 file(s):
+
+- [image_processing_mobilenet_v1.py](image_processing_mobilenet_v1.py_docs.md)
+
+### `validate_preprocess_arguments`
+
+Found in 1 file(s):
+
+- [image_processing_mobilenet_v1.py](image_processing_mobilenet_v1.py_docs.md)
+
+### `warning_once`
+
+Found in 1 file(s):
+
+- [image_processing_mobilenet_v1.py](image_processing_mobilenet_v1.py_docs.md)
+

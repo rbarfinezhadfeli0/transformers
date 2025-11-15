@@ -1,0 +1,337 @@
+# Keywords: tokenization_electra_fast.py
+
+**File**: `src/transformers/models/electra/tokenization_electra_fast.py`
+**Keywords extracted**: 43
+
+---
+
+## Keyword Index
+
+### `BertTokenizerFast`
+
+Occurrences: 1
+
+Context: ...m transformers.models.bert.tokenization_bert_fast.BertTokenizerFast with Bert->Electra , BERT->ELECTRA class ElectraT...
+
+[View in documentation](tokenization_electra_fast.py_docs.md)
+
+### `ElectraTokenizer`
+
+Occurrences: 2
+
+Context: ...edTokenizerFast from .tokenization_electra import ElectraTokenizer   VOCAB_FILES_NAMES = {"vocab_file": "vocab.txt",...
+
+[View in documentation](tokenization_electra_fast.py_docs.md)
+
+### `ElectraTokenizerFast`
+
+Occurrences: 2
+
+Context: ...izerFast with Bert->Electra , BERT->ELECTRA class ElectraTokenizerFast(PreTrainedTokenizerFast):     r"""     Construct ...
+
+[View in documentation](tokenization_electra_fast.py_docs.md)
+
+### `HuggingFace`
+
+Occurrences: 2
+
+Context: ...0 The Google AI Team, Stanford University and The HuggingFace Inc. team. # # Licensed under the Apache License,...
+
+[View in documentation](tokenization_electra_fast.py_docs.md)
+
+### `Optional`
+
+Occurrences: 3
+
+Context: ...nder the License.  import json from typing import Optional  from tokenizers import normalizers  from ...toke...
+
+[View in documentation](tokenization_electra_fast.py_docs.md)
+
+### `PreTrainedTokenizerFast`
+
+Occurrences: 3
+
+Context: ...rmalizers  from ...tokenization_utils_fast import PreTrainedTokenizerFast from .tokenization_electra import ElectraTokenize...
+
+[View in documentation](tokenization_electra_fast.py_docs.md)
+
+### `WordPiece`
+
+Occurrences: 1
+
+Context: ... by HuggingFace's *tokenizers* library). Based on WordPiece.      This tokenizer inherits from [`PreTrainedTo...
+
+[View in documentation](tokenization_electra_fast.py_docs.md)
+
+### `__init__`
+
+Occurrences: 2
+
+Context: ... slow_tokenizer_class = ElectraTokenizer      def __init__(         self,         vocab_file=None,         t...
+
+[View in documentation](tokenization_electra_fast.py_docs.md)
+
+### `backend_tokenizer`
+
+Occurrences: 2
+
+Context: ...    )          normalizer_state = json.loads(self.backend_tokenizer.normalizer.__getstate__())         if (          ...
+
+[View in documentation](tokenization_electra_fast.py_docs.md)
+
+### `build_inputs_with_special_tokens`
+
+Occurrences: 1
+
+Context: ...      self.do_lower_case = do_lower_case      def build_inputs_with_special_tokens(self, token_ids_0, token_ids_1=None):         """...
+
+[View in documentation](tokenization_electra_fast.py_docs.md)
+
+### `clean_text`
+
+Occurrences: 1
+
+Context: ...oken which the model will try to predict.         clean_text (`bool`, *optional*, defaults to `True`):        ...
+
+[View in documentation](tokenization_electra_fast.py_docs.md)
+
+### `cls_token`
+
+Occurrences: 4
+
+Context: ... batching sequences of different lengths.         cls_token (`str`, *optional*, defaults to `"[CLS]"`):      ...
+
+[View in documentation](tokenization_electra_fast.py_docs.md)
+
+### `cls_token_id`
+
+Occurrences: 1
+
+Context: ...pecial tokens.         """         output = [self.cls_token_id] + token_ids_0 + [self.sep_token_id]          if ...
+
+[View in documentation](tokenization_electra_fast.py_docs.md)
+
+### `do_lower_case`
+
+Occurrences: 9
+
+Context: ...          File containing the vocabulary.         do_lower_case (`bool`, *optional*, defaults to `True`):        ...
+
+[View in documentation](tokenization_electra_fast.py_docs.md)
+
+### `filename_prefix`
+
+Occurrences: 2
+
+Context: ...   def save_vocabulary(self, save_directory: str, filename_prefix: Optional[str] = None) -> tuple[str]:         fil...
+
+[View in documentation](tokenization_electra_fast.py_docs.md)
+
+### `handle_chinese_chars`
+
+Occurrences: 2
+
+Context: ...trip_accents             or normalizer_state.get("handle_chinese_chars", tokenize_chinese_chars) != tokenize_chinese_cha...
+
+[View in documentation](tokenization_electra_fast.py_docs.md)
+
+### `json`
+
+Occurrences: 3
+
+Context: ...ions and # limitations under the License.  import json from typing import Optional  from tokenizers impo...
+
+[View in documentation](tokenization_electra_fast.py_docs.md)
+
+### `mask_token`
+
+Occurrences: 4
+
+Context: ... sequence when built with special tokens.         mask_token (`str`, *optional*, defaults to `"[MASK]"`):     ...
+
+[View in documentation](tokenization_electra_fast.py_docs.md)
+
+### `multiple`
+
+Occurrences: 1
+
+Context: ...oken, which is used when building a sequence from multiple sequences, e.g. two sequences for             seq...
+
+[View in documentation](tokenization_electra_fast.py_docs.md)
+
+### `normalizer_class`
+
+Occurrences: 2
+
+Context: ... != tokenize_chinese_chars         ):             normalizer_class = getattr(normalizers, normalizer_state.pop("type...
+
+[View in documentation](tokenization_electra_fast.py_docs.md)
+
+### `normalizer_state`
+
+Occurrences: 9
+
+Context: ...accents,             **kwargs,         )          normalizer_state = json.loads(self.backend_tokenizer.normalizer.__...
+
+[View in documentation](tokenization_electra_fast.py_docs.md)
+
+### `normalizers`
+
+Occurrences: 2
+
+Context: ...om typing import Optional  from tokenizers import normalizers  from ...tokenization_utils_fast import PreTraine...
+
+[View in documentation](tokenization_electra_fast.py_docs.md)
+
+### `pad_token`
+
+Occurrences: 4
+
+Context: ... of a sequence built with special tokens.         pad_token (`str`, *optional*, defaults to `"[PAD]"`):      ...
+
+[View in documentation](tokenization_electra_fast.py_docs.md)
+
+### `save_directory`
+
+Occurrences: 2
+
+Context: ...     return output      def save_vocabulary(self, save_directory: str, filename_prefix: Optional[str] = None) -> t...
+
+[View in documentation](tokenization_electra_fast.py_docs.md)
+
+### `save_vocabulary`
+
+Occurrences: 1
+
+Context: ...elf.sep_token_id]          return output      def save_vocabulary(self, save_directory: str, filename_prefix: Optio...
+
+[View in documentation](tokenization_electra_fast.py_docs.md)
+
+### `sep_token`
+
+Occurrences: 4
+
+Context: ...set to be this             token instead.         sep_token (`str`, *optional*, defaults to `"[SEP]"`):      ...
+
+[View in documentation](tokenization_electra_fast.py_docs.md)
+
+### `sep_token_id`
+
+Occurrences: 2
+
+Context: ...utput = [self.cls_token_id] + token_ids_0 + [self.sep_token_id]          if token_ids_1 is not None:            ...
+
+[View in documentation](tokenization_electra_fast.py_docs.md)
+
+### `slow_tokenizer_class`
+
+Occurrences: 1
+
+Context: ...""      vocab_files_names = VOCAB_FILES_NAMES     slow_tokenizer_class = ElectraTokenizer      def __init__(         sel...
+
+[View in documentation](tokenization_electra_fast.py_docs.md)
+
+### `strip_accents`
+
+Occurrences: 9
+
+Context: ...om/huggingface/transformers/issues/328)).         strip_accents (`bool`, *optional*):             Whether or not ...
+
+[View in documentation](tokenization_electra_fast.py_docs.md)
+
+### `tokenization_bert_fast`
+
+Occurrences: 1
+
+Context: ...r.json"}   # Copied from transformers.models.bert.tokenization_bert_fast.BertTokenizerFast with Bert->Electra , BERT->ELEC...
+
+[View in documentation](tokenization_electra_fast.py_docs.md)
+
+### `tokenization_electra`
+
+Occurrences: 1
+
+Context: ...n_utils_fast import PreTrainedTokenizerFast from .tokenization_electra import ElectraTokenizer   VOCAB_FILES_NAMES = {"v...
+
+[View in documentation](tokenization_electra_fast.py_docs.md)
+
+### `tokenization_utils_fast`
+
+Occurrences: 1
+
+Context: ...onal  from tokenizers import normalizers  from ...tokenization_utils_fast import PreTrainedTokenizerFast from .tokenization...
+
+[View in documentation](tokenization_electra_fast.py_docs.md)
+
+### `tokenize_chinese_chars`
+
+Occurrences: 7
+
+Context: ...          whitespaces by the classic one.         tokenize_chinese_chars (`bool`, *optional*, defaults to `True`):        ...
+
+[View in documentation](tokenization_electra_fast.py_docs.md)
+
+### `tokenizer_file`
+
+Occurrences: 4
+
+Context: ... VOCAB_FILES_NAMES = {"vocab_file": "vocab.txt", "tokenizer_file": "tokenizer.json"}   # Copied from transformers....
+
+[View in documentation](tokenization_electra_fast.py_docs.md)
+
+### `tokenizers`
+
+Occurrences: 2
+
+Context: ...e.  import json from typing import Optional  from tokenizers import normalizers  from ...tokenization_utils_fa...
+
+[View in documentation](tokenization_electra_fast.py_docs.md)
+
+### `transformers.models.bert.tokenization_bert_fast.BertTokenizerFast`
+
+Occurrences: 1
+
+Context: ...okenizer_file": "tokenizer.json"}   # Copied from transformers.models.bert.tokenization_bert_fast.BertTokenizerFast with Bert->Electra , BERT->ELECTRA class ElectraT...
+
+[View in documentation](tokenization_electra_fast.py_docs.md)
+
+### `typing`
+
+Occurrences: 1
+
+Context: ... limitations under the License.  import json from typing import Optional  from tokenizers import normalize...
+
+[View in documentation](tokenization_electra_fast.py_docs.md)
+
+### `unk_token`
+
+Occurrences: 4
+
+Context: ...t to lowercase the input when tokenizing.         unk_token (`str`, *optional*, defaults to `"[UNK]"`):      ...
+
+[View in documentation](tokenization_electra_fast.py_docs.md)
+
+### `vocab_file`
+
+Occurrences: 4
+
+Context: ...a import ElectraTokenizer   VOCAB_FILES_NAMES = {"vocab_file": "vocab.txt", "tokenizer_file": "tokenizer.json"...
+
+[View in documentation](tokenization_electra_fast.py_docs.md)
+
+### `vocab_files_names`
+
+Occurrences: 1
+
+Context: ...            The prefix for subwords.     """      vocab_files_names = VOCAB_FILES_NAMES     slow_tokenizer_class = El...
+
+[View in documentation](tokenization_electra_fast.py_docs.md)
+
+### `wordpieces_prefix`
+
+Occurrences: 1
+
+Context: ...`lowercase` (as in the original ELECTRA).         wordpieces_prefix (`str`, *optional*, defaults to `"##"`):         ...
+
+[View in documentation](tokenization_electra_fast.py_docs.md)
+

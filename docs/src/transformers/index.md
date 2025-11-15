@@ -1,0 +1,80 @@
+# Index: src/transformers
+
+**Path**: `src/transformers`
+**Direct files**: 54
+**Subfolders**: 11
+
+---
+
+## Subfolders
+
+- [cli/](cli/index.md)
+- [data/](data/index.md)
+- [distributed/](distributed/index.md)
+- [generation/](generation/index.md)
+- [integrations/](integrations/index.md)
+- [kernels/](kernels/index.md)
+- [loss/](loss/index.md)
+- [models/](models/index.md)
+- [pipelines/](pipelines/index.md)
+- [quantizers/](quantizers/index.md)
+- [utils/](utils/index.md)
+
+---
+
+## Files
+
+- [__init__.py](__init__.py_docs.md)
+- [activations.py](activations.py_docs.md)
+- [audio_utils.py](audio_utils.py_docs.md)
+- [cache_utils.py](cache_utils.py_docs.md)
+- [configuration_utils.py](configuration_utils.py_docs.md)
+- [conversion_mapping.py](conversion_mapping.py_docs.md)
+- [convert_slow_tokenizer.py](convert_slow_tokenizer.py_docs.md)
+- [convert_slow_tokenizers_checkpoints_to_fast.py](convert_slow_tokenizers_checkpoints_to_fast.py_docs.md)
+- [core_model_loading.py](core_model_loading.py_docs.md)
+- [debug_utils.py](debug_utils.py_docs.md)
+- [dependency_versions_check.py](dependency_versions_check.py_docs.md)
+- [dependency_versions_table.py](dependency_versions_table.py_docs.md)
+- [dynamic_module_utils.py](dynamic_module_utils.py_docs.md)
+- [feature_extraction_sequence_utils.py](feature_extraction_sequence_utils.py_docs.md)
+- [feature_extraction_utils.py](feature_extraction_utils.py_docs.md)
+- [file_utils.py](file_utils.py_docs.md)
+- [hf_argparser.py](hf_argparser.py_docs.md)
+- [hyperparameter_search.py](hyperparameter_search.py_docs.md)
+- [image_processing_base.py](image_processing_base.py_docs.md)
+- [image_processing_utils.py](image_processing_utils.py_docs.md)
+- [image_processing_utils_fast.py](image_processing_utils_fast.py_docs.md)
+- [image_transforms.py](image_transforms.py_docs.md)
+- [image_utils.py](image_utils.py_docs.md)
+- [initialization.py](initialization.py_docs.md)
+- [masking_utils.py](masking_utils.py_docs.md)
+- [model_debugging_utils.py](model_debugging_utils.py_docs.md)
+- [modelcard.py](modelcard.py_docs.md)
+- [modeling_attn_mask_utils.py](modeling_attn_mask_utils.py_docs.md)
+- [modeling_flash_attention_utils.py](modeling_flash_attention_utils.py_docs.md)
+- [modeling_gguf_pytorch_utils.py](modeling_gguf_pytorch_utils.py_docs.md)
+- [modeling_layers.py](modeling_layers.py_docs.md)
+- [modeling_outputs.py](modeling_outputs.py_docs.md)
+- [modeling_rope_utils.py](modeling_rope_utils.py_docs.md)
+- [modeling_utils.py](modeling_utils.py_docs.md)
+- [optimization.py](optimization.py_docs.md)
+- [processing_utils.py](processing_utils.py_docs.md)
+- [py.typed](py.typed_docs.md)
+- [pytorch_utils.py](pytorch_utils.py_docs.md)
+- [safetensors_conversion.py](safetensors_conversion.py_docs.md)
+- [testing_utils.py](testing_utils.py_docs.md)
+- [time_series_utils.py](time_series_utils.py_docs.md)
+- [tokenization_mistral_common.py](tokenization_mistral_common.py_docs.md)
+- [tokenization_utils.py](tokenization_utils.py_docs.md)
+- [tokenization_utils_base.py](tokenization_utils_base.py_docs.md)
+- [tokenization_utils_fast.py](tokenization_utils_fast.py_docs.md)
+- [trainer.py](trainer.py_docs.md)
+- [trainer_callback.py](trainer_callback.py_docs.md)
+- [trainer_pt_utils.py](trainer_pt_utils.py_docs.md)
+- [trainer_seq2seq.py](trainer_seq2seq.py_docs.md)
+- [trainer_utils.py](trainer_utils.py_docs.md)
+- [training_args.py](training_args.py_docs.md)
+- [training_args_seq2seq.py](training_args_seq2seq.py_docs.md)
+- [video_processing_utils.py](video_processing_utils.py_docs.md)
+- [video_utils.py](video_utils.py_docs.md)

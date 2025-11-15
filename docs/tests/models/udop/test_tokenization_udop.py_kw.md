@@ -1,0 +1,2521 @@
+# Keywords: test_tokenization_udop.py
+
+**File**: `tests/models/udop/test_tokenization_udop.py`
+**Keywords extracted**: 315
+
+---
+
+## Keyword Index
+
+### `AddedToken`
+
+Occurrences: 11
+
+Context: ...e import unittest  from transformers import (     AddedToken,     SpecialTokensMixin,     UdopTokenizer,     U...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `BatchEncoding`
+
+Occurrences: 3
+
+Context: ...            self.assertEqual(len(value) % 8, 0, f"BatchEncoding.{key} is not multiple of 8")                     ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `HuggingFace`
+
+Occurrences: 1
+
+Context: ...# Copyright 2024 The HuggingFace Inc. team. # # Licensed under the Apache License,...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `MODEL_MAPPING`
+
+Occurrences: 2
+
+Context: ...   import torch          from transformers import MODEL_MAPPING, TOKENIZER_MAPPING          MODEL_TOKENIZER_MAPPI...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `PreTrainedTokenizer`
+
+Occurrences: 1
+
+Context: ...ith_special_tokens.__qualname__.split(".")[0] != "PreTrainedTokenizer"                     and "token_type_ids" in toke...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `SentencePiece`
+
+Occurrences: 3
+
+Context: ...        super().setUpClass()          # We have a SentencePiece fixture for testing         tokenizer = UdopToken...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `SpecialTokensMixin`
+
+Occurrences: 2
+
+Context: ...t  from transformers import (     AddedToken,     SpecialTokensMixin,     UdopTokenizer,     UdopTokenizerFast,     is...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `TestCase`
+
+Occurrences: 1
+
+Context: ...opTokenizationTest(TokenizerTesterMixin, unittest.TestCase):     from_pretrained_id = "microsoft/udop-large"...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `TokenizerTesterMixin`
+
+Occurrences: 2
+
+Context: ...on_common import (     SMALL_TRAINING_CORPUS,     TokenizerTesterMixin,     filter_non_english,     merge_model_tokenize...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `UdopTokenizationTest`
+
+Occurrences: 1
+
+Context: ...cepiece @require_tokenizers @require_pandas class UdopTokenizationTest(TokenizerTesterMixin, unittest.TestCase):     fro...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `UdopTokenizer`
+
+Occurrences: 11
+
+Context: ...ort (     AddedToken,     SpecialTokensMixin,     UdopTokenizer,     UdopTokenizerFast,     is_mlx_available,    ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `UdopTokenizerFast`
+
+Occurrences: 8
+
+Context: ...n,     SpecialTokensMixin,     UdopTokenizer,     UdopTokenizerFast,     is_mlx_available,     is_torch_available,   ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `ValueError`
+
+Occurrences: 2
+
+Context: ...       self.assertRaises(                         ValueError,                         tokenizer.__call__,     ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `add_prefix_space`
+
+Occurrences: 1
+
+Context: ...n_special_tokens_mask=True,                     # add_prefix_space=False,                 )                 encoded_...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `add_special_tokens`
+
+Occurrences: 43
+
+Context: ...r _ in range(len(question.split()))],             add_special_tokens=False,         )         text_2 = tokenizer.encod...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `add_tokens`
+
+Occurrences: 2
+
+Context: ...dddddddd"]                 added_toks = tokenizer.add_tokens(new_toks)                 vocab_size_2 = tokenize...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `added_tokens`
+
+Occurrences: 11
+
+Context: ...al_tokens=True,                 )                 added_tokens = tokenizer_r.num_special_tokens_to_add(False)   ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `added_toks`
+
+Occurrences: 2
+
+Context: ...", "bbbbbb", "cccccccccdddddddd"]                 added_toks = tokenizer.add_tokens(new_toks)                 ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `additional_special_tokens`
+
+Occurrences: 6
+
+Context: ...t_tokenizer(                     pretrained_name, additional_special_tokens=added_tokens, **kwargs                 )         ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `after_tokenizer`
+
+Occurrences: 3
+
+Context: ...izer.save_pretrained(tmpdirname)                  after_tokenizer = tokenizer.__class__.from_pretrained(tmpdirname)...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `after_tokens`
+
+Occurrences: 2
+
+Context: ...ass__.from_pretrained(tmpdirname)                 after_tokens = after_tokenizer.encode_boxes(words, boxes=boxes...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `after_vocab`
+
+Occurrences: 2
+
+Context: ...=boxes, add_special_tokens=False)                 after_vocab = after_tokenizer.get_vocab()                 sel...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `all_size`
+
+Occurrences: 3
+
+Context: ...vocab_size = tokenizer.vocab_size                 all_size = len(tokenizer)                  self.assertNotE...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `all_special_tokens_extended`
+
+Occurrences: 11
+
+Context: ...  self.assertSequenceEqual(             tokenizer.all_special_tokens_extended,             new_tokenizer.all_special_tokens_ext...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `assert_batch_padded_input_match`
+
+Occurrences: 8
+
+Context: ...x_length",                 )                 self.assert_batch_padded_input_match(input_r, input_p, max_length, pad_token_id)      ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `assert_padded_input_match`
+
+Occurrences: 10
+
+Context: ...ength, padding="max_length")                 self.assert_padded_input_match(input_r, input_p, max_length, pad_token_id)      ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `attached_sequences`
+
+Occurrences: 6
+
+Context: ...=boxes, add_special_tokens=False)                 attached_sequences = tokenizer.encode_boxes(words, boxes=boxes, add_...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `attention_mask`
+
+Occurrences: 28
+
+Context: ...= left_padded_token_type_ids                  if "attention_mask" in tokenizer.model_input_names:                 ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `backend_tokenizer`
+
+Occurrences: 4
+
+Context: ...cted_result = "this is the"          if tokenizer.backend_tokenizer.normalizer is not None:             expected_resu...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `batch_encode`
+
+Occurrences: 1
+
+Context: ...erflowing(self):         """         When calling batch_encode with multiple sequences, it can return different ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `batch_encode_plus`
+
+Occurrences: 4
+
+Context: ...    # Tests that all call wrap to encode_plus and batch_encode_plus         tokenizers = self.get_tokenizers(do_lower...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `batch_encode_plus_boxes`
+
+Occurrences: 29
+
+Context: ...es_batch()                  input_r = tokenizer_r.batch_encode_plus_boxes(                     words,                     b...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `batch_encoded_sequence`
+
+Occurrences: 2
+
+Context: ...boxes=boxes, return_tensors="pt")                 batch_encoded_sequence = tokenizer.batch_encode_plus_boxes(             ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `before_tokens`
+
+Occurrences: 2
+
+Context: ... tmpdirname = tempfile.mkdtemp()                  before_tokens = tokenizer.encode_boxes(words, boxes=boxes, add_...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `before_vocab`
+
+Occurrences: 2
+
+Context: ...=boxes, add_special_tokens=False)                 before_vocab = tokenizer.get_vocab()                 tokenizer...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `boxes_example`
+
+Occurrences: 8
+
+Context: ... tokenizer.encode_plus_boxes(words_example, boxes=boxes_example)                     for words_example, boxes_exa...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `build_inputs_with_special_tokens`
+
+Occurrences: 6
+
+Context: ...l_tokens=False)          encoded_pair = tokenizer.build_inputs_with_special_tokens(text, text_2)          assert encoded_pair == tex...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `class_signature`
+
+Occurrences: 2
+
+Context: ...         # Test with a special tokens map         class_signature = inspect.signature(tokenizer.__class__)         ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `cls_id`
+
+Occurrences: 2
+
+Context: ...zer.cls_token: "<cls>"}             )             cls_id = new_tokenizer.get_vocab()["<cls>"]             ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `cls_token`
+
+Occurrences: 4
+
+Context: ...]                  tokenizer.add_special_tokens({"cls_token": special_token})                 encoded_special...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `cls_token_id`
+
+Occurrences: 1
+
+Context: ...cls>")             self.assertEqual(new_tokenizer.cls_token_id, cls_id)          # Create a new mapping from the...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `config_class`
+
+Occurrences: 2
+
+Context: ...not in MODEL_TOKENIZER_MAPPING")                  config_class, model_class = MODEL_TOKENIZER_MAPPING[tokenizer....
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `convert_batch_encode_plus_format_to_encode_plus`
+
+Occurrences: 4
+
+Context: ...qual(                     encoded_sequences, self.convert_batch_encode_plus_format_to_encode_plus(encoded_sequences_batch)                 )       ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `convert_ids_to_tokens`
+
+Occurrences: 3
+
+Context: ...ids, ids_2)                  tokens_2 = tokenizer.convert_ids_to_tokens(ids)                 self.assertNotEqual(len(toke...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `convert_tokens_to_ids`
+
+Occurrences: 2
+
+Context: ...r.tokenize(word))                 ids = tokenizer.convert_tokens_to_ids(tokens)                 ids_2 = tokenizer.encode_...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `cr_output`
+
+Occurrences: 3
+
+Context: ...ode_boxes(words, boxes=boxes)                     cr_output = tokenizer_cr.encode_boxes(words, boxes=boxes)  ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `decoded_input`
+
+Occurrences: 4
+
+Context: ....assertEqual(len(inputs["input_ids"]), 2)         decoded_input = new_tokenizer.decode(inputs["input_ids"][0], sk...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `do_lower_case`
+
+Occurrences: 15
+
+Context: ...nizers: list[UdopTokenizer] = self.get_tokenizers(do_lower_case=False)         for tokenizer in tokenizers:      ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `dropped_encoded_inputs`
+
+Occurrences: 2
+
+Context: ...oxes(words, boxes=boxes, truncation=True)         dropped_encoded_inputs = tokenizer.encode_boxes(words, boxes=boxes, trun...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `encode_boxes`
+
+Occurrences: 47
+
+Context: ...stion_words_and_boxes()          text = tokenizer.encode_boxes(             question.split(),             boxes=...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `encode_plus`
+
+Occurrences: 3
+
+Context: ...call(self):         # Tests that all call wrap to encode_plus and batch_encode_plus         tokenizers = self.g...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `encode_plus_boxes`
+
+Occurrences: 43
+
+Context: ..._id                  encoded_sequence = tokenizer.encode_plus_boxes(words, boxes=boxes, return_special_tokens_mask=Tr...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `encoded_pair`
+
+Occurrences: 2
+
+Context: ..., boxes=boxes, add_special_tokens=False)          encoded_pair = tokenizer.build_inputs_with_special_tokens(text...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `encoded_sequence`
+
+Occurrences: 25
+
+Context: ...ing_idx = tokenizer.pad_token_id                  encoded_sequence = tokenizer.encode_plus_boxes(words, boxes=boxes,...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `encoded_sequence_dict`
+
+Occurrences: 6
+
+Context: ...=boxes, add_special_tokens=False)                 encoded_sequence_dict = tokenizer.encode_plus_boxes(                   ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `encoded_sequence_w_special`
+
+Occurrences: 6
+
+Context: ...ix_space=False,                 )                 encoded_sequence_w_special = encoded_sequence_dict["input_ids"]             ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `encoded_sequences`
+
+Occurrences: 7
+
+Context: ...self.get_words_and_boxes_batch()                  encoded_sequences = [                     tokenizer.encode_plus_box...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `encoded_sequences_batch`
+
+Occurrences: 6
+
+Context: ...p(words, boxes)                 ]                 encoded_sequences_batch = tokenizer.batch_encode_plus_boxes(             ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `encoded_sequences_batch_padded`
+
+Occurrences: 2
+
+Context: ...(words, boxes)                 ]                  encoded_sequences_batch_padded = tokenizer.batch_encode_plus_boxes(             ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `encoded_sequences_padded`
+
+Occurrences: 2
+
+Context: ..._token_padding(tokenizer, words)                  encoded_sequences_padded = [                     tokenizer.encode_plus_box...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `encoded_special_token`
+
+Occurrences: 3
+
+Context: ...ens({"cls_token": special_token})                 encoded_special_token = tokenizer.encode_boxes(                     [sp...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `encoded_special_token_split`
+
+Occurrences: 2
+
+Context: ...n encoded_special_token_unsplit)                  encoded_special_token_split = tokenizer_py.encode(special_token, add_special_...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `encoded_special_token_unsplit`
+
+Occurrences: 2
+
+Context: ...vert_tokens_to_ids(special_token)                 encoded_special_token_unsplit = tokenizer_py.encode(                     specia...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `encoding_fast`
+
+Occurrences: 2
+
+Context: ...kenizer_fast = self.get_rust_tokenizer()          encoding_fast = tokenizer_fast(             words,             ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `encoding_p`
+
+Occurrences: 20
+
+Context: ..., 0, 0]}  # noqa: E231         # fmt: on          encoding_p = tokenizer_p(words, boxes=boxes, padding="max_le...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `encoding_r`
+
+Occurrences: 17
+
+Context: ...xes, padding="max_length", max_length=20)         encoding_r = tokenizer_r(words, boxes=boxes, padding="max_le...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `encoding_slow`
+
+Occurrences: 2
+
+Context: ...   tokenizer_slow = self.get_tokenizer()          encoding_slow = tokenizer_slow(             words,             ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `eos_token`
+
+Occurrences: 1
+
+Context: ...r.vocab_size - 1)                  new_toks_2 = {"eos_token": ">>>>|||<||<<|<<", "pad_token": "<<<<<|||>|>>>>...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `eos_token_id`
+
+Occurrences: 1
+
+Context: ...            self.assertEqual(tokens[0], tokenizer.eos_token_id)                 self.assertEqual(tokens[-2], tok...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `excepted_decoding`
+
+Occurrences: 4
+
+Context: ...ds, spaces_between_special_tokens=False)          excepted_decoding = "<pad>paragraph<loc_58><loc_34><loc_446><loc_44...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `expected_decoding`
+
+Occurrences: 2
+
+Context: ...dop-large")          text = "hello world"         expected_decoding = "hello world</s>"          # should raise an er...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `expected_result`
+
+Occurrences: 8
+
+Context: ...input_ids"][0], skip_special_tokens=True)         expected_result = "this is the"          if tokenizer.backend_tok...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `expected_results`
+
+Occurrences: 19
+
+Context: ...get_words_and_boxes()          # fmt: off         expected_results = {'input_ids': [3, 9, 10088, 120, 794, 21820, 1,...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `fast_from_saved`
+
+Occurrences: 3
+
+Context: ...er_py.save_pretrained(tmpdirname)                 fast_from_saved = self.tokenizer_class.from_pretrained(tmpdirname...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `filter_non_english`
+
+Occurrences: 2
+
+Context: ...LL_TRAINING_CORPUS,     TokenizerTesterMixin,     filter_non_english,     merge_model_tokenizer_mappings, )   logger =...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `filtered_sequence`
+
+Occurrences: 6
+
+Context: ...len(encoded_sequence_w_special))                  filtered_sequence = [                     (x if not special_tokens_...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `from_pretrained`
+
+Occurrences: 20
+
+Context: ...)         tokenizer_slow_2 = self.tokenizer_class.from_pretrained(tmpdirname_1)         encoding_tokenizer_slow_2 =...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `from_pretrained_filter`
+
+Occurrences: 1
+
+Context: ...pTokenizerFast     test_rust_tokenizer = True     from_pretrained_filter = filter_non_english     test_seq2seq = False    ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `from_pretrained_id`
+
+Occurrences: 1
+
+Context: ...est(TokenizerTesterMixin, unittest.TestCase):     from_pretrained_id = "microsoft/udop-large"     tokenizer_class = Ud...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `from_slow`
+
+Occurrences: 1
+
+Context: ...additional_special_tokens=added_tokens, **kwargs, from_slow=True                     )                     to...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `get_empty_question_words_and_boxes`
+
+Occurrences: 2
+
+Context: ...,         ]          return words, boxes      def get_empty_question_words_and_boxes(self):         question = ""         words = ["te...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `get_empty_question_words_and_boxes_batch`
+
+Occurrences: 2
+
+Context: ...]          return question, words, boxes      def get_empty_question_words_and_boxes_batch(self):         questions = ["what's his name?", "...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `get_empty_words_and_boxes`
+
+Occurrences: 2
+
+Context: ...          return questions, words, boxes      def get_empty_words_and_boxes(self):         words = ["test", "empty", ""]     ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `get_empty_words_and_boxes_batch`
+
+Occurrences: 2
+
+Context: ... 437, 129]]          return words, boxes      def get_empty_words_and_boxes_batch(self):         words = [["test", "empty", ""], ["...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `get_input_embeddings`
+
+Occurrences: 2
+
+Context: ...       is_using_common_embeddings = hasattr(model.get_input_embeddings(), "weight")                 assert (            ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `get_input_output_texts`
+
+Occurrences: 1
+
+Context: ...okenizer.save_pretrained(cls.tmpdirname)      def get_input_output_texts(self, tokenizer):         input_text = "UNwant\u0...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `get_logger`
+
+Occurrences: 1
+
+Context: ...ge_model_tokenizer_mappings, )   logger = logging.get_logger(__name__) SAMPLE_VOCAB = get_tests_dir("fixtures/...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `get_question_words_and_boxes`
+
+Occurrences: 9
+
+Context: ...,         ]          return words, boxes      def get_question_words_and_boxes(self):         question = "what's his name?"     ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `get_question_words_and_boxes_batch`
+
+Occurrences: 3
+
+Context: ...]          return question, words, boxes      def get_question_words_and_boxes_batch(self):         questions = ["what's his name?", "...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `get_rust_tokenizer`
+
+Occurrences: 13
+
+Context: ...ined_name})"):                 tokenizer_r = self.get_rust_tokenizer(pretrained_name, **kwargs)                 tokeni...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `get_tests_dir`
+
+Occurrences: 2
+
+Context: ...g, ) from transformers.testing_utils import (     get_tests_dir,     require_pandas,     require_sentencepiece,  ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `get_tokenizer`
+
+Occurrences: 9
+
+Context: ...ords_and_boxes()          tokenizer_slow_1 = self.get_tokenizer()         encoding_tokenizer_slow_1 = tokenizer_s...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `get_tokenizers`
+
+Occurrences: 22
+
+Context: ...):         tokenizers: list[UdopTokenizer] = self.get_tokenizers(do_lower_case=False)         for tokenizer in tok...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `get_vocab`
+
+Occurrences: 4
+
+Context: ...s=False)                 before_vocab = tokenizer.get_vocab()                 tokenizer.save_pretrained(tmpdi...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `get_words_and_boxes`
+
+Occurrences: 28
+
+Context: ...eq = False     test_sentencepiece = True      def get_words_and_boxes(self):         words = ["a", "weirdly", "test", "...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `get_words_and_boxes_batch`
+
+Occurrences: 14
+
+Context: ... 992, 912]]          return words, boxes      def get_words_and_boxes_batch(self):         words = [["a", "weirdly", "test"],...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `i_no`
+
+Occurrences: 2
+
+Context: ...key in no_special_tokens:                     for i_no, i_with in zip(no_special_tokens[key], with_speci...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `i_with`
+
+Occurrences: 2
+
+Context: ... no_special_tokens:                     for i_no, i_with in zip(no_special_tokens[key], with_special_token...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `init_kwargs`
+
+Occurrences: 1
+
+Context: ...          self.assertIn(parameter_name, tokenizer.init_kwargs)      def test_build_inputs_with_special_tokens(s...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `input_dict`
+
+Occurrences: 2
+
+Context: ...=boxes, add_special_tokens=True)                  input_dict = tokenizer.encode_plus_boxes(words, boxes=boxes,...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `input_ids`
+
+Occurrences: 61
+
+Context: ... return_special_tokens_mask=True)                 input_ids = encoded_sequence["input_ids"]                 s...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `input_p`
+
+Occurrences: 64
+
+Context: ...max_length, padding="max_length")                 input_p = tokenizer_p.encode_boxes(words, boxes=boxes, ma...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `input_pair`
+
+Occurrences: 3
+
+Context: ...=boxes, add_special_tokens=False)                 input_pair = tokenizer_p.encode_boxes(words, boxes=boxes, ad...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `input_pairs_p`
+
+Occurrences: 2
+
+Context: ...qual(input_p[key], input_r[key])                  input_pairs_p = tokenizer_p.encode_plus_boxes(words, boxes=boxe...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `input_pairs_r`
+
+Occurrences: 2
+
+Context: ...de_plus_boxes(words, boxes=boxes)                 input_pairs_r = tokenizer_r.encode_plus_boxes(words, boxes=boxe...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `input_r`
+
+Occurrences: 68
+
+Context: ...oxes = self.get_words_and_boxes()                 input_r = tokenizer_r.encode_boxes(words, boxes=boxes, ma...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `input_simple`
+
+Occurrences: 5
+
+Context: ...oxes = self.get_words_and_boxes()                 input_simple = tokenizer_p.encode_boxes(words, boxes=boxes, ad...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `input_text`
+
+Occurrences: 2
+
+Context: ... get_input_output_texts(self, tokenizer):         input_text = "UNwant\u00e9d,running"         output_text = "...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `inspect`
+
+Occurrences: 4
+
+Context: ...ions and # limitations under the License.  import inspect import shutil import tempfile import unittest  fr...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `is_encoder_decoder`
+
+Occurrences: 1
+
+Context: ...onfig = config_class()                  if config.is_encoder_decoder or config.pad_token_id is None:                  ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `is_fast`
+
+Occurrences: 1
+
+Context: ...nizer in tokenizers:             if not tokenizer.is_fast:                 continue             with self.s...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `is_mlx_available`
+
+Occurrences: 2
+
+Context: ...in,     UdopTokenizer,     UdopTokenizerFast,     is_mlx_available,     is_torch_available,     logging, ) from tran...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `is_pair`
+
+Occurrences: 13
+
+Context: ... list(zip(questions, words)),                     is_pair=True,                     boxes=boxes,           ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `is_torch_available`
+
+Occurrences: 2
+
+Context: ...     UdopTokenizerFast,     is_mlx_available,     is_torch_available,     logging, ) from transformers.testing_utils i...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `is_using_common_embeddings`
+
+Occurrences: 2
+
+Context: ...lary size in its embedding matrix                 is_using_common_embeddings = hasattr(model.get_input_embeddings(), "weight")...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `keep_accents`
+
+Occurrences: 1
+
+Context: ...g         tokenizer = UdopTokenizer(SAMPLE_VOCAB, keep_accents=True)         tokenizer.save_pretrained(cls.tmpdi...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `left_padded_attention_mask`
+
+Occurrences: 2
+
+Context: ...ed_sequence["attention_mask"]                     left_padded_attention_mask = left_padded_sequence["attention_mask"]         ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `left_padded_input_ids`
+
+Occurrences: 3
+
+Context: ...kens_mask=True,                 )                 left_padded_input_ids = left_padded_sequence["input_ids"]              ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `left_padded_sequence`
+
+Occurrences: 5
+
+Context: ...  tokenizer.padding_side = "left"                 left_padded_sequence = tokenizer.encode_plus_boxes(                   ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `left_padded_sequence_length`
+
+Occurrences: 2
+
+Context: ...d_sequence["special_tokens_mask"]                 left_padded_sequence_length = len(left_padded_input_ids)                  sel...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `left_padded_special_tokens_mask`
+
+Occurrences: 2
+
+Context: ...left_padded_sequence["input_ids"]                 left_padded_special_tokens_mask = left_padded_sequence["special_tokens_mask"]    ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `left_padded_token_type_ids`
+
+Occurrences: 2
+
+Context: ...ed_sequence["token_type_ids"]                     left_padded_token_type_ids = left_padded_sequence["token_type_ids"]         ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `max_len`
+
+Occurrences: 1
+
+Context: ...d_load_tokenizer(self):         # safety check on max_len default value so we are sure the test works      ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `max_len_sentences_pair`
+
+Occurrences: 2
+
+Context: ...ngle_sentence)         self.assertEqual(tokenizer.max_len_sentences_pair, new_tokenizer.max_len_sentences_pair)          #...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `max_len_single_sentence`
+
+Occurrences: 2
+
+Context: ...n-pair inputs.         self.assertEqual(tokenizer.max_len_single_sentence, new_tokenizer.max_len_single_sentence)         s...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `max_length`
+
+Occurrences: 123
+
+Context: ...                 boxes=boxes,                     max_length=sequence_length + padding_size,                  ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `maximum_length`
+
+Occurrences: 4
+
+Context: ...quences_batch)                 )                  maximum_length = len(                     max([encoded_sequence[...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `merge_model_tokenizer_mappings`
+
+Occurrences: 2
+
+Context: ...TokenizerTesterMixin,     filter_non_english,     merge_model_tokenizer_mappings, )   logger = logging.get_logger(__name__) SAMPLE...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `mlx.core`
+
+Occurrences: 1
+
+Context: ...        if is_mlx_available():             import mlx.core as mx              tokenizer_return_type.append("...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `model_class`
+
+Occurrences: 2
+
+Context: ...OKENIZER_MAPPING")                  config_class, model_class = MODEL_TOKENIZER_MAPPING[tokenizer.__class__]   ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `model_input_names`
+
+Occurrences: 11
+
+Context: ...                 if "token_type_ids" in tokenizer.model_input_names:                     token_type_ids = encoded_seq...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `model_main_input_name`
+
+Occurrences: 1
+
+Context: ...      input_r, input_p, max_length, pad_token_id, model_main_input_name="inputs"                 )      def test_batch_en...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `model_max_length`
+
+Occurrences: 3
+
+Context: ..."):                 self.assertNotEqual(tokenizer.model_max_length, 42)          # Now let's start the test         ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `my_new_token`
+
+Occurrences: 1
+
+Context: ...lf.tokenizers_list:             special_token = "<my_new_token>"             special_sentence = f"Hey this is a ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `new_encoded_inputs`
+
+Occurrences: 5
+
+Context: ...12)          for i in range(12, 512):             new_encoded_inputs = tokenizer.encode_boxes(words, boxes=boxes, max_...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `new_id`
+
+Occurrences: 2
+
+Context: ...ecial_token], new_special_token)                  new_id = new_tokenizer.get_vocab()[new_special_token]   ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `new_special_token`
+
+Occurrences: 3
+
+Context: ...cial_token in special_tokens_map:                 new_special_token = getattr(new_tokenizer, token)                 s...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `new_special_token_str`
+
+Occurrences: 3
+
+Context: ...token_str = special_token.content                 new_special_token_str = special_tokens_map[special_token_str]          ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `new_tokenizer`
+
+Occurrences: 26
+
+Context: ...    tokenizer = self.get_rust_tokenizer()         new_tokenizer = tokenizer.train_new_from_iterator(SMALL_TRAININ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `new_toks`
+
+Occurrences: 6
+
+Context: ...ssertEqual(vocab_size, all_size)                  new_toks = ["aaaaa", "bbbbbb", "cccccccccdddddddd"]       ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `no_grad`
+
+Occurrences: 1
+
+Context: ... This should not fail                  with torch.no_grad():  # saves some time                     model(*...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `no_padding`
+
+Occurrences: 3
+
+Context: ...input_ids)                  # Test 'longest' and 'no_padding' don't do anything                 tokenizer.padd...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `no_special_tokens`
+
+Occurrences: 10
+
+Context: ...es()                 # tokenize()                 no_special_tokens = tokenizer_r.tokenize(" ".join(words), add_speci...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `normal_tokens`
+
+Occurrences: 6
+
+Context: ...= self.get_words_and_boxes()                      normal_tokens = tokenizer(words, boxes=boxes, padding=True, pad...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `normalize_str`
+
+Occurrences: 2
+
+Context: ...d_result = tokenizer.backend_tokenizer.normalizer.normalize_str(expected_result)         self.assertEqual(expecte...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `not_padded_input_ids`
+
+Occurrences: 6
+
+Context: ...kens_mask=True,                 )                 not_padded_input_ids = not_padded_sequence["input_ids"]               ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `not_padded_sequence`
+
+Occurrences: 6
+
+Context: ...tokenizer.padding_side = "right"                  not_padded_sequence = tokenizer.encode_plus_boxes(                   ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `not_padded_sequence_length`
+
+Occurrences: 4
+
+Context: ...d_sequence["special_tokens_mask"]                 not_padded_sequence_length = len(not_padded_input_ids)                  self...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `not_padded_special_tokens_mask`
+
+Occurrences: 4
+
+Context: ...not_padded_sequence["input_ids"]                  not_padded_special_tokens_mask = not_padded_sequence["special_tokens_mask"]     ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `num_special_tokens_to_add`
+
+Occurrences: 10
+
+Context: ...lf.assertEqual(                         tokenizer.num_special_tokens_to_add(pair=False), len(attached_sequences) - len(sequen...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `numpy`
+
+Occurrences: 1
+
+Context: ...      if is_torch_available():             import numpy as np             import torch              token...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `offset_mapping`
+
+Occurrences: 2
+
+Context: ...e)                 offsets = tokens_with_offsets["offset_mapping"]                  # Assert there is the same num...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `only_first`
+
+Occurrences: 1
+
+Context: ...    padding=True,                     truncation="only_first",                     return_tensors=returned_ten...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `only_label_first_subword`
+
+Occurrences: 2
+
+Context: ...Tokenizer.from_pretrained("microsoft/udop-large", only_label_first_subword=False)         encoding = tokenizer_p(words, boxe...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `output_p`
+
+Occurrences: 4
+
+Context: ...with_special_tokens(input_simple)                 output_p = tokenizer_p.build_inputs_with_special_tokens(in...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `output_r`
+
+Occurrences: 4
+
+Context: ...                # Generate output                 output_r = tokenizer_r.build_inputs_with_special_tokens(in...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `output_tensor_type`
+
+Occurrences: 8
+
+Context: ...self):         tokenizer_return_type = []         output_tensor_type = []          if is_torch_available():           ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `output_text`
+
+Occurrences: 4
+
+Context: ...     input_text = "UNwant\u00e9d,running"         output_text = "unwanted, running"         return input_text, ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `output_tokens_reloaded_split`
+
+Occurrences: 2
+
+Context: ...lass.from_pretrained(tmpdirname)                  output_tokens_reloaded_split = fast_from_saved.tokenize(special_sentence)     ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `output_tokens_reloaded_unsplit`
+
+Occurrences: 2
+
+Context: ...in output_tokens_reloaded_split)                  output_tokens_reloaded_unsplit = fast_from_saved.tokenize(special_sentence, spli...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `overflow_to_sample_mapping`
+
+Occurrences: 2
+
+Context: ...  )                  for key in filter(lambda x: "overflow_to_sample_mapping" not in x, tokens.keys()):                     if...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `p_output`
+
+Occurrences: 3
+
+Context: ... for _ in range(len(words))]                      p_output = tokenizer_p.encode_boxes(words, boxes=boxes)   ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `pad_to_multiple_of`
+
+Occurrences: 5
+
+Context: ...ens = tokenizer(words, boxes=boxes, padding=True, pad_to_multiple_of=8)                      for key, value in normal_...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `pad_token`
+
+Occurrences: 2
+
+Context: ...   new_toks_2 = {"eos_token": ">>>>|||<||<<|<<", "pad_token": "<<<<<|||>|>>>>|>"}                 added_toks_...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `pad_token_box`
+
+Occurrences: 1
+
+Context: ...   question.split(),             boxes=[tokenizer.pad_token_box for _ in range(len(question.split()))],          ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `pad_token_id`
+
+Occurrences: 35
+
+Context: ...           self.assertEqual(tokens[-2], tokenizer.pad_token_id)      @require_tokenizers     def test_encode_dec...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `padded_sequence`
+
+Occurrences: 6
+
+Context: ...ce_length = len(encoded_sequence)                 padded_sequence = tokenizer.encode_boxes(                     wor...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `padded_sequence_left`
+
+Occurrences: 6
+
+Context: ...  tokenizer.padding_side = "left"                 padded_sequence_left = tokenizer.encode_boxes(words, boxes=boxes, padd...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `padded_sequence_left_length`
+
+Occurrences: 4
+
+Context: ..., boxes=boxes, padding="longest")                 padded_sequence_left_length = len(padded_sequence_left)                 asser...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `padded_sequence_length`
+
+Occurrences: 4
+
+Context: ...ng="max_length"                 )                 padded_sequence_length = len(padded_sequence)                 assert seq...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `padded_sequence_right`
+
+Occurrences: 6
+
+Context: ... tokenizer.padding_side = "right"                 padded_sequence_right = tokenizer.encode_boxes(words, boxes=boxes, padd...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `padded_sequence_right_length`
+
+Occurrences: 4
+
+Context: ...words, boxes=boxes, padding=True)                 padded_sequence_right_length = len(padded_sequence_right)                 asse...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `padding_idx`
+
+Occurrences: 6
+
+Context: ...                padding_size = 10                 padding_idx = tokenizer.pad_token_id                  encoded...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `padding_side`
+
+Occurrences: 10
+
+Context: ...ding' don't do anything                 tokenizer.padding_side = "right"                  not_padded_sequence = ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `padding_size`
+
+Occurrences: 20
+
+Context: ..._token_padding(tokenizer, words)                  padding_size = 10                 padding_idx = tokenizer.pad_...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `parameter_name`
+
+Occurrences: 2
+
+Context: ...    tokenizer = self.get_tokenizer()          for parameter_name, parameter in signature.parameters.items():      ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `prepare_for_model`
+
+Occurrences: 2
+
+Context: ... tokenizer in tokenizers:             # only test prepare_for_model for the slow tokenizer             if tokenizer._...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `prepare_for_model_boxes`
+
+Occurrences: 1
+
+Context: ...)                 prepared_input_dict = tokenizer.prepare_for_model_boxes(words, boxes=boxes, add_special_tokens=True)     ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `prepared_input_dict`
+
+Occurrences: 2
+
+Context: ...oxes = self.get_words_and_boxes()                 prepared_input_dict = tokenizer.prepare_for_model_boxes(words, boxes=...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `pretrained_name`
+
+Occurrences: 38
+
+Context: ...ding(self, max_length=50):         for tokenizer, pretrained_name, kwargs in self.tokenizers_list:             with...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `py_tokens_output`
+
+Occurrences: 2
+
+Context: ... in encoded_special_token_split)                  py_tokens_output = tokenizer_py.tokenize(special_sentence)        ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `py_tokens_output_unsplit`
+
+Occurrences: 2
+
+Context: ...token not in rust_tokens_output)                  py_tokens_output_unsplit = tokenizer_py.tokenize(special_sentence, split_s...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `r_output`
+
+Occurrences: 4
+
+Context: ...1000] for _ in range(len(words))]                 r_output = tokenizer_r.encode_boxes(words, boxes=boxes)   ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `require_pandas`
+
+Occurrences: 2
+
+Context: ...ers.testing_utils import (     get_tests_dir,     require_pandas,     require_sentencepiece,     require_tokenizer...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `require_sentencepiece`
+
+Occurrences: 2
+
+Context: ...port (     get_tests_dir,     require_pandas,     require_sentencepiece,     require_tokenizers,     require_torch,     s...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `require_tokenizers`
+
+Occurrences: 3
+
+Context: ...   require_pandas,     require_sentencepiece,     require_tokenizers,     require_torch,     slow, )  from ...test_tok...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `require_torch`
+
+Occurrences: 2
+
+Context: ...equire_sentencepiece,     require_tokenizers,     require_torch,     slow, )  from ...test_tokenization_common im...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `return_offsets_mapping`
+
+Occurrences: 2
+
+Context: ...urn_special_tokens_mask=True,                     return_offsets_mapping=True,                     add_special_tokens=True...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `return_overflowing_tokens`
+
+Occurrences: 4
+
+Context: ...boxes, max_length=512, truncation=True, stride=3, return_overflowing_tokens=True                 )                 input_r = ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `return_special_tokens_mask`
+
+Occurrences: 9
+
+Context: ...= tokenizer.encode_plus_boxes(words, boxes=boxes, return_special_tokens_mask=True)                 input_ids = encoded_sequenc...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `return_tensors`
+
+Occurrences: 8
+
+Context: ...= tokenizer.encode_plus_boxes(words, boxes=boxes, return_tensors="pt")                 batch_encoded_sequence = to...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `return_token_type_ids`
+
+Occurrences: 2
+
+Context: ...           output = tokenizer(words, boxes=boxes, return_token_type_ids=True)                  # Assert that the token ty...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `return_type`
+
+Occurrences: 8
+
+Context: ...f.get_empty_words_and_boxes()                 for return_type, target_type in zip(tokenizer_return_type, output...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `returned_tensor`
+
+Occurrences: 3
+
+Context: ...tokenizer.__class__.__name__})"):                 returned_tensor = "pt"                  # Single example         ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `right_padded_attention_mask`
+
+Occurrences: 2
+
+Context: ...ed_sequence["attention_mask"]                     right_padded_attention_mask = right_padded_sequence["attention_mask"]        ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `right_padded_input_ids`
+
+Occurrences: 3
+
+Context: ...kens_mask=True,                 )                 right_padded_input_ids = right_padded_sequence["input_ids"]             ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `right_padded_sequence`
+
+Occurrences: 5
+
+Context: ...tokenizer.padding_side = "right"                  right_padded_sequence = tokenizer.encode_plus_boxes(                   ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `right_padded_sequence_length`
+
+Occurrences: 2
+
+Context: ...d_sequence["special_tokens_mask"]                 right_padded_sequence_length = len(right_padded_input_ids)                  se...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `right_padded_special_tokens_mask`
+
+Occurrences: 2
+
+Context: ...ght_padded_sequence["input_ids"]                  right_padded_special_tokens_mask = right_padded_sequence["special_tokens_mask"]   ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `right_padded_token_type_ids`
+
+Occurrences: 2
+
+Context: ...ed_sequence["token_type_ids"]                     right_padded_token_type_ids = right_padded_sequence["token_type_ids"]        ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `rust_ids`
+
+Occurrences: 4
+
+Context: ...s, boxes=boxes, add_special_tokens=False)         rust_ids = rust_tokenizer.encode_boxes(words, boxes=boxes,...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `rust_tokenizer`
+
+Occurrences: 3
+
+Context: ...         tokenizer = self.get_tokenizer()         rust_tokenizer = self.get_rust_tokenizer()          words, boxes...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `rust_tokenizer_class`
+
+Occurrences: 3
+
+Context: ...op-large"     tokenizer_class = UdopTokenizer     rust_tokenizer_class = UdopTokenizerFast     test_rust_tokenizer = Tru...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `rust_tokens_output`
+
+Occurrences: 2
+
+Context: ...zer_py.tokenize(special_sentence)                 rust_tokens_output = tokenizer_rust.tokenize(special_sentence)      ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `rust_tokens_output_unsplit`
+
+Occurrences: 2
+
+Context: ...ence, split_special_tokens=False)                 rust_tokens_output_unsplit = tokenizer_rust.tokenize(special_sentence, split...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `save_pretrained`
+
+Occurrences: 5
+
+Context: ...AMPLE_VOCAB, keep_accents=True)         tokenizer.save_pretrained(cls.tmpdirname)      def get_input_output_texts(s...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `sequence_ids`
+
+Occurrences: 4
+
+Context: ...es=boxes)                 self.assertIn(0, output.sequence_ids())                  output = tokenizer(seq_0, seq...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `sequence_length`
+
+Occurrences: 18
+
+Context: ...d_sequence["special_tokens_mask"]                 sequence_length = len(input_ids)                  # Test 'longest...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `setUpClass`
+
+Occurrences: 2
+
+Context: ...questions, words, boxes      @classmethod     def setUpClass(cls):         super().setUpClass()          # We ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `shutil`
+
+Occurrences: 4
+
+Context: ...tations under the License.  import inspect import shutil import tempfile import unittest  from transformer...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `simple_num_special_tokens_to_add`
+
+Occurrences: 5
+
+Context: ...nizer(pretrained_name, **kwargs)                  simple_num_special_tokens_to_add = tokenizer_r.num_special_tokens_to_add(pair=Fals...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `single_word`
+
+Occurrences: 2
+
+Context: ....normalized                         and candidate.single_word == special_token.single_word                     ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `skip_special_tokens`
+
+Occurrences: 3
+
+Context: ...decoded = tokenizer.decode(encoded_special_token, skip_special_tokens=True)                 self.assertTrue(special_tok...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `space_between_special_tokens`
+
+Occurrences: 2
+
+Context: ... = "[ABC][DEF][ABC][DEF]"                 if self.space_between_special_tokens:                     output = "[ABC] [DEF] [ABC] ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `spaces_between_special_tokens`
+
+Occurrences: 3
+
+Context: ...              decoded = tokenizer.decode(encoded, spaces_between_special_tokens=self.space_between_special_tokens)               ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `special_sentence`
+
+Occurrences: 7
+
+Context: ...     special_token = "<my_new_token>"             special_sentence = f"Hey this is a {special_token} token"         ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `special_token`
+
+Occurrences: 39
+
+Context: ...{tokenizer.__class__.__name__}"):                 special_token = "[SPECIAL_TOKEN]"                 special_token...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `special_token_box`
+
+Occurrences: 2
+
+Context: ...special_token = "[SPECIAL_TOKEN]"                 special_token_box = [1000, 1000, 1000, 1000]                  token...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `special_token_id`
+
+Occurrences: 7
+
+Context: ...encode_boxes(words, boxes=boxes)                  special_token_id = tokenizer_r.encode_boxes(                     [...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `special_token_str`
+
+Occurrences: 2
+
+Context: ...the user has requested to change.                 special_token_str = special_token.content                 new_speci...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `special_tokens`
+
+Occurrences: 2
+
+Context: ...            # Assert there is online added_tokens special_tokens                 self.assertEqual(sum(tokens_with_...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `special_tokens_list`
+
+Occurrences: 4
+
+Context: ... tokens defined in the original tokenizer         special_tokens_list = SpecialTokensMixin.SPECIAL_TOKENS_ATTRIBUTES.co...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `special_tokens_map`
+
+Occurrences: 13
+
+Context: ...        )          self.assertDictEqual(tokenizer.special_tokens_map, new_tokenizer.special_tokens_map)      def test_...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `special_tokens_mask`
+
+Occurrences: 20
+
+Context: ...s = encoded_sequence["input_ids"]                 special_tokens_mask = encoded_sequence["special_tokens_mask"]        ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `split_special_tokens`
+
+Occurrences: 6
+
+Context: ..._name, additional_special_tokens=[special_token], split_special_tokens=True, **kwargs                 )                 ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `target_type`
+
+Occurrences: 8
+
+Context: ...ords_and_boxes()                 for return_type, target_type in zip(tokenizer_return_type, output_tensor_type)...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `tempfile`
+
+Occurrences: 5
+
+Context: ...the License.  import inspect import shutil import tempfile import unittest  from transformers import (     A...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `test_add_special_tokens`
+
+Occurrences: 1
+
+Context: ...ncoded_pair == text + [1] + text_2 + [1]      def test_add_special_tokens(self):         tokenizers: list[UdopTokenizer] = ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `test_add_tokens_tokenizer`
+
+Occurrences: 1
+
+Context: ...assertTrue(special_token not in decoded)      def test_add_tokens_tokenizer(self):         tokenizers: list[UdopTokenizer] = ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `test_alignment_methods`
+
+Occurrences: 1
+
+Context: ...DO: overwrite this very extensive test.")     def test_alignment_methods(self):         pass      @unittest.skip(reason="U...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `test_batch_encode_dynamic_overflowing`
+
+Occurrences: 1
+
+Context: ...in_input_name="inputs"                 )      def test_batch_encode_dynamic_overflowing(self):         """         When calling batch_enc...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `test_batch_encode_plus_batch_sequence_length`
+
+Occurrences: 1
+
+Context: ...ncoded_sequences_1, encoded_sequences_2)      def test_batch_encode_plus_batch_sequence_length(self):         # Tests that all encoded values ha...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `test_batch_encode_plus_overflowing_tokens`
+
+Occurrences: 1
+
+Context: ...lus does not handle overflowing tokens.")     def test_batch_encode_plus_overflowing_tokens(self):         pass      def test_batch_encode_pl...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `test_batch_encode_plus_padding`
+
+Occurrences: 1
+
+Context: ...s_overflowing_tokens(self):         pass      def test_batch_encode_plus_padding(self):         # Test that padded sequences are e...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `test_build_inputs_with_special_tokens`
+
+Occurrences: 1
+
+Context: ...n(parameter_name, tokenizer.init_kwargs)      def test_build_inputs_with_special_tokens(self):         if not self.test_slow_tokenizer:  ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `test_call`
+
+Occurrences: 1
+
+Context: ...        cm.records[0].message,         )      def test_call(self):         # Tests that all call wrap to enco...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `test_chat_template`
+
+Occurrences: 1
+
+Context: ...n't play well with table/layout models.")     def test_chat_template(self):         pass      @unittest.skip(reason="C...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `test_chat_template_batched`
+
+Occurrences: 1
+
+Context: ...n't play well with table/layout models.")     def test_chat_template_batched(self):         pass      @require_torch     @slow...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `test_chat_template_return_assistant_tokens_mask`
+
+Occurrences: 1
+
+Context: ...n't play well with table/layout models.")     def test_chat_template_return_assistant_tokens_mask(self):         pass      @unittest.skip("Chat is ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `test_chat_template_return_assistant_tokens_mask_truncated`
+
+Occurrences: 1
+
+Context: ...  @unittest.skip("Chat is not supported")     def test_chat_template_return_assistant_tokens_mask_truncated(self):         pass      @unittest.skip(reason="C...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `test_compare_add_special_tokens`
+
+Occurrences: 1
+
+Context: ....assertSequenceEqual(tokens_r, tokens_p)      def test_compare_add_special_tokens(self):         for tokenizer, pretrained_name, kw...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `test_compare_prepare_for_model`
+
+Occurrences: 1
+
+Context: ...izer does not support prepare_for_model")     def test_compare_prepare_for_model(self):         pass      @slow     def test_only_...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `test_compare_pretokenized_inputs`
+
+Occurrences: 1
+
+Context: ...zer always expects pretokenized inputs.")     def test_compare_pretokenized_inputs(self):         pass      @unittest.skip(reason="U...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `test_embedded_special_tokens`
+
+Occurrences: 1
+
+Context: ...enceEqual(input_p[key], input_r[key][0])      def test_embedded_special_tokens(self):         if not self.test_slow_tokenizer:  ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `test_empty_input_string`
+
+Occurrences: 1
+
+Context: ...token in output_tokens_reloaded_unsplit)      def test_empty_input_string(self):         tokenizer_return_type = []        ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `test_encode_decode_with_spaces`
+
+Occurrences: 1
+
+Context: ...er.pad_token_id)      @require_tokenizers     def test_encode_decode_with_spaces(self):         tokenizers = self.get_tokenizers(d...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `test_encode_plus_with_padding`
+
+Occurrences: 1
+
+Context: ...ertIn(decoded, [output, output.lower()])      def test_encode_plus_with_padding(self):         tokenizers = self.get_tokenizers(d...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `test_internal_consistency`
+
+Occurrences: 1
+
+Context: ...tion_mask == left_padded_attention_mask)      def test_internal_consistency(self):         tokenizers = self.get_tokenizers()...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `test_mask_output`
+
+Occurrences: 1
+
+Context: ...   self.assertEqual(text_2, output_text)      def test_mask_output(self):         tokenizers = self.get_tokenizers(f...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `test_maximum_encoding_length_pair_input`
+
+Occurrences: 1
+
+Context: ...nizer requires boxes besides sequences.")     def test_maximum_encoding_length_pair_input(self):         pass      @unittest.skip(reason="U...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `test_maximum_encoding_length_single_input`
+
+Occurrences: 1
+
+Context: ...nizer requires boxes besides sequences.")     def test_maximum_encoding_length_single_input(self):         pass      @unittest.skip(reason="U...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `test_np_encode_plus_sent_to_model`
+
+Occurrences: 1
+
+Context: ..."Doesn't support returning Numpy arrays")     def test_np_encode_plus_sent_to_model(self):         pass      @unittest.skip(reason="D...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `test_number_of_added_tokens`
+
+Occurrences: 1
+
+Context: ...f.assertEqual(len(sequences), len(mask))      def test_number_of_added_tokens(self):         tokenizers = self.get_tokenizers(d...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `test_offsets_mapping`
+
+Occurrences: 1
+
+Context: ...assertNotIn(1, output["token_type_ids"])      def test_offsets_mapping(self):         for tokenizer, pretrained_name, kw...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `test_only_label_first_subword`
+
+Occurrences: 1
+
+Context: ..._for_model(self):         pass      @slow     def test_only_label_first_subword(self):         words = ["hello", "niels"]        ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `test_padding`
+
+Occurrences: 1
+
+Context: ...) - len(sequences)                     )      def test_padding(self, max_length=50):         for tokenizer, pret...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `test_padding_different_model_input_name`
+
+Occurrences: 1
+
+Context: ...rtEqual(input_dict, prepared_input_dict)      def test_padding_different_model_input_name(self):         if not self.test_slow_tokenizer:  ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `test_padding_to_multiple_of`
+
+Occurrences: 1
+
+Context: ...coded_sequences_batch)                 )      def test_padding_to_multiple_of(self):         tokenizers = self.get_tokenizers()...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `test_padding_warning_message_fast_tokenizer`
+
+Occurrences: 1
+
+Context: ...ut_r, input_p, max_length, pad_token_id)      def test_padding_warning_message_fast_tokenizer(self):         if not self.test_rust_tokenizer:  ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `test_prepare_for_model`
+
+Occurrences: 1
+
+Context: ...ertEqual(expected_result, decoded_input)      def test_prepare_for_model(self):         tokenizers = self.get_tokenizers(d...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `test_pretokenized_inputs`
+
+Occurrences: 1
+
+Context: ...nizer requires boxes besides sequences.")     def test_pretokenized_inputs(self):         pass      @unittest.skip(reason="U...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `test_right_and_left_padding`
+
+Occurrences: 1
+
+Context: ..._and_left_truncation(self):         pass      def test_right_and_left_padding(self):         tokenizers = self.get_tokenizers(d...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `test_right_and_left_truncation`
+
+Occurrences: 1
+
+Context: ... @unittest.skip(reason="Not implemented")     def test_right_and_left_truncation(self):         pass      def test_right_and_left_...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `test_rust_and_python_full_tokenizers`
+
+Occurrences: 1
+
+Context: ...         model(**batch_encoded_sequence)      def test_rust_and_python_full_tokenizers(self):         if not self.test_rust_tokenizer:  ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `test_rust_tokenizer`
+
+Occurrences: 9
+
+Context: ...     rust_tokenizer_class = UdopTokenizerFast     test_rust_tokenizer = True     from_pretrained_filter = filter_non_en...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `test_save_and_load_tokenizer`
+
+Occurrences: 1
+
+Context: ...ual(encoded_sequence, filtered_sequence)      def test_save_and_load_tokenizer(self):         # safety check on max_len default ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `test_save_sentencepiece_tokenizer`
+
+Occurrences: 1
+
+Context: ...__call__`` method of     # this tokenizer     def test_save_sentencepiece_tokenizer(self) -> None:         if not self.test_sentencep...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `test_sentencepiece`
+
+Occurrences: 4
+
+Context: ...(__name__) SAMPLE_VOCAB = get_tests_dir("fixtures/test_sentencepiece.model")   @require_sentencepiece @require_tokeniz...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `test_sentencepiece_tokenize_and_convert_tokens_to_string`
+
+Occurrences: 1
+
+Context: ....skip(reason="Doesn't use SentencePiece")     def test_sentencepiece_tokenize_and_convert_tokens_to_string(self):         pass      @unittest.skip(reason="D...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `test_sentencepiece_tokenize_and_decode`
+
+Occurrences: 1
+
+Context: ....skip(reason="Doesn't use SentencePiece")     def test_sentencepiece_tokenize_and_decode(self):         pass      def test_text_target(sel...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `test_sequence_builders`
+
+Occurrences: 1
+
+Context: ..._1, encoding_tokenizer_slow_3)      @slow     def test_sequence_builders(self):         tokenizer = self.tokenizer_class.f...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `test_sequence_ids`
+
+Occurrences: 1
+
+Context: ...rtLessEqual(len(new_encoded_inputs), 20)      def test_sequence_ids(self):         tokenizers = self.get_tokenizers()...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `test_slow_tokenizer`
+
+Occurrences: 15
+
+Context: ...       if not self.test_sentencepiece or not self.test_slow_tokenizer:             self.skipTest(reason="test_sentencep...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `test_special_tokens`
+
+Occurrences: 1
+
+Context: ...ding_p["input_ids"]), expected_decoding)      def test_special_tokens(self):         tokenizer_p = UdopTokenizer.from_p...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `test_special_tokens_initialization`
+
+Occurrences: 1
+
+Context: ...lf.assertIn(None, output.sequence_ids())      def test_special_tokens_initialization(self):         for tokenizer, pretrained_name, kw...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `test_special_tokens_mask`
+
+Occurrences: 1
+
+Context: ...ual(encoded_sequence, filtered_sequence)      def test_special_tokens_mask(self):         tokenizers = self.get_tokenizers(d...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `test_special_tokens_mask_input_pairs`
+
+Occurrences: 1
+
+Context: ...    self.assertEqual(output_p, output_r)      def test_special_tokens_mask_input_pairs(self):         tokenizers = self.get_tokenizers(d...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `test_split_special_tokens`
+
+Occurrences: 1
+
+Context: ...    assert decoding == excepted_decoding      def test_split_special_tokens(self):         for tokenizer, pretrained_name, kw...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `test_text_target`
+
+Occurrences: 1
+
+Context: ..._tokenize_and_decode(self):         pass      def test_text_target(self):         tokenizer_p = UdopTokenizer.from_p...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `test_token_type_ids`
+
+Occurrences: 1
+
+Context: ...encoded_sequence == padded_sequence_left      def test_token_type_ids(self):         tokenizers = self.get_tokenizers()...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `test_tokenization_common`
+
+Occurrences: 2
+
+Context: ...kenizers,     require_torch,     slow, )  from ...test_tokenization_common import (     SMALL_TRAINING_CORPUS,     Tokenizer...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `test_tokenization_python_rust_equals`
+
+Occurrences: 1
+
+Context: ...     self.assertListEqual(ids, rust_ids)      def test_tokenization_python_rust_equals(self):         if not self.test_slow_tokenizer:  ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `test_tokenizer_slow_store_full_signature`
+
+Occurrences: 1
+
+Context: ..._to_multiple_of=8,                     )      def test_tokenizer_slow_store_full_signature(self):         signature = inspect.signature(self...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `test_torch_encode_plus_sent_to_model`
+
+Occurrences: 1
+
+Context: ...       pass      @require_torch     @slow     def test_torch_encode_plus_sent_to_model(self):         import torch          from transfo...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `test_training_new_tokenizer`
+
+Occurrences: 1
+
+Context: ...ssertTrue(special_token_id in cr_output)      def test_training_new_tokenizer(self):         # This feature only exists for fas...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `test_training_new_tokenizer_with_special_tokens_change`
+
+Occurrences: 1
+
+Context: ...s_map, new_tokenizer.special_tokens_map)      def test_training_new_tokenizer_with_special_tokens_change(self):         # This feature only exists for fas...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `test_udop_integration_test`
+
+Occurrences: 1
+
+Context: ...ng.labels, [0, 1, 1, 1, -100])      @slow     def test_udop_integration_test(self):         tokenizer_p = UdopTokenizer.from_p...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `test_udop_truncation_integration_test`
+
+Occurrences: 1
+
+Context: ...ple_num_special_tokens_to_add)      @slow     def test_udop_truncation_integration_test(self):         words, boxes = self.get_words_and_...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `testing_utils`
+
+Occurrences: 1
+
+Context: ...torch_available,     logging, ) from transformers.testing_utils import (     get_tests_dir,     require_pandas,  ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `text_target`
+
+Occurrences: 3
+
+Context: ... raise an error if we don't provide it using the `text_target` argument         with self.assertRaises(ValueErr...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `token_ids`
+
+Occurrences: 1
+
+Context: ...agged                 # respectively with 0 and 1 token_ids                 # (regardless of whether the mode...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `token_type_ids`
+
+Occurrences: 24
+
+Context: ..._padded_special_tokens_mask)                  if "token_type_ids" in tokenizer.model_input_names:                 ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `tokenizer_class`
+
+Occurrences: 8
+
+Context: ...  from_pretrained_id = "microsoft/udop-large"     tokenizer_class = UdopTokenizer     rust_tokenizer_class = UdopTo...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `tokenizer_cr`
+
+Occurrences: 2
+
+Context: ... if self.test_slow_tokenizer:                     tokenizer_cr = self.get_rust_tokenizer(                       ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `tokenizer_fast`
+
+Occurrences: 3
+
+Context: ...boxes = self.get_words_and_boxes_batch()          tokenizer_fast = self.get_rust_tokenizer()          encoding_fas...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `tokenizer_p`
+
+Occurrences: 56
+
+Context: ...enizer(pretrained_name, **kwargs)                 tokenizer_p = self.get_tokenizer(pretrained_name, **kwargs)  ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `tokenizer_py`
+
+Occurrences: 7
+
+Context: ...=True, **kwargs                 )                 tokenizer_py = self.tokenizer_class.from_pretrained(          ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `tokenizer_r`
+
+Occurrences: 86
+
+Context: ....__name__} ({pretrained_name})"):                 tokenizer_r = self.get_rust_tokenizer(pretrained_name, **kwar...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `tokenizer_return_type`
+
+Occurrences: 9
+
+Context: ...)      def test_empty_input_string(self):         tokenizer_return_type = []         output_tensor_type = []          if ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `tokenizer_rust`
+
+Occurrences: 3
+
+Context: ....__name__} ({pretrained_name})"):                 tokenizer_rust = self.rust_tokenizer_class.from_pretrained(     ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `tokenizer_slow`
+
+Occurrences: 3
+
+Context: ...n="test_slow_tokenizer is set to False")          tokenizer_slow = self.get_tokenizer()          encoding_slow = t...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `tokenizers_list`
+
+Occurrences: 10
+
+Context: ...   for tokenizer, pretrained_name, kwargs in self.tokenizers_list:             with self.subTest(f"{tokenizer.__cla...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `tokens_p`
+
+Occurrences: 7
+
+Context: ...al_tokens=True,                 )                 tokens_p = tokenizer_p.encode_plus_boxes(                 ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `tokens_r`
+
+Occurrences: 7
+
+Context: ...oxes = self.get_words_and_boxes()                 tokens_r = tokenizer_r.encode_plus_boxes(                 ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `tokens_with_offsets`
+
+Occurrences: 8
+
+Context: ...ext))]                  # No pair                 tokens_with_offsets = tokenizer_r.encode_plus_boxes(                 ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `torch`
+
+Occurrences: 4
+
+Context: ...h_encode_plus_sent_to_model(self):         import torch          from transformers import MODEL_MAPPING, ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `train_new_from_iterator`
+
+Occurrences: 3
+
+Context: ...ust_tokenizer()         new_tokenizer = tokenizer.train_new_from_iterator(SMALL_TRAINING_CORPUS, 100)          # Test we ca...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `transformers`
+
+Occurrences: 4
+
+Context: ...port shutil import tempfile import unittest  from transformers import (     AddedToken,     SpecialTokensMixin, ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `transformers.testing_utils`
+
+Occurrences: 1
+
+Context: ...able,     is_torch_available,     logging, ) from transformers.testing_utils import (     get_tests_dir,     require_pandas,  ...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `unittest`
+
+Occurrences: 17
+
+Context: ...port inspect import shutil import tempfile import unittest  from transformers import (     AddedToken,     S...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `vocab_size`
+
+Occurrences: 12
+
+Context: ...{tokenizer.__class__.__name__}"):                 vocab_size = tokenizer.vocab_size                 all_size =...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `with_special_tokens`
+
+Occurrences: 8
+
+Context: ...words), add_special_tokens=False)                 with_special_tokens = tokenizer_r.tokenize(" ".join(words), add_speci...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `word_labels`
+
+Occurrences: 19
+
+Context: ..., 1000, 1000] for _ in range(len(words))]         word_labels = [0, 1]          # test slow tokenizer         t...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
+### `words_example`
+
+Occurrences: 8
+
+Context: ...[                     tokenizer.encode_plus_boxes(words_example, boxes=boxes_example)                     for wor...
+
+[View in documentation](test_tokenization_udop.py_docs.md)
+
