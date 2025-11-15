@@ -1,0 +1,334 @@
+# Documentation for `utils/get_ci_error_statistics.py`
+
+## File Metadata
+
+- **Full Path**: `utils/get_ci_error_statistics.py`
+- **File Size**: 11,285 bytes
+- **File Type**: .py
+- **Purpose**: Source file in the Hugging Face Transformers repository
+
+## Original Source
+
+```py
+import argparse
+import json
+import math
+import os
+import time
+import traceback
+import zipfile
+from collections import Counter
+
+import requests
+
+
+def get_jobs(workflow_run_id, token=None):
+    """Extract jobs in a GitHub Actions workflow run"""
+
+    headers = None
+    if token is not None:
+        headers = {"Accept": "application/vnd.github+json", "Authorization": f"Bearer {token}"}
+
+    url = f"https://api.github.com/repos/huggingface/transformers/actions/runs/{workflow_run_id}/jobs?per_page=100"
+    result = requests.get(url, headers=headers).json()
+    jobs = []
+
+    try:
+        jobs.extend(result["jobs"])
+        pages_to_iterate_over = math.ceil((result["total_count"] - 100) / 100)
+
+        for i in range(pages_to_iterate_over):
+            result = requests.get(url + f"&page={i + 2}", headers=headers).json()
+            jobs.extend(result["jobs"])
+
+        return jobs
+    except Exception:
+        print(f"Unknown error, could not fetch links:\n{traceback.format_exc()}")
+
+    return []
+
+
+def get_job_links(workflow_run_id, token=None):
+    """Extract job names and their job links in a GitHub Actions workflow run"""
+
+    headers = None
+    if token is not None:
+        headers = {"Accept": "application/vnd.github+json", "Authorization": f"Bearer {token}"}
+
+    url = f"https://api.github.com/repos/huggingface/transformers/actions/runs/{workflow_run_id}/jobs?per_page=100"
+    result = requests.get(url, headers=headers).json()
+    job_links = {}
+
+    try:
+        job_links.update({job["name"]: job["html_url"] for job in result["jobs"]})
+        pages_to_iterate_over = math.ceil((result["total_count"] - 100) / 100)
+
+        for i in range(pages_to_iterate_over):
+            result = requests.get(url + f"&page={i + 2}", headers=headers).json()
+            job_links.update({job["name"]: job["html_url"] for job in result["jobs"]})
+
+        return job_links
+    except Exception:
+        print(f"Unknown error, could not fetch links:\n{traceback.format_exc()}")
+
+    return {}
+
+
+def get_artifacts_links(workflow_run_id, token=None):
+    """Get all artifact links from a workflow run"""
+
+    headers = None
+    if token is not None:
+        headers = {"Accept": "application/vnd.github+json", "Authorization": f"Bearer {token}"}
+
+    url = (
+        f"https://api.github.com/repos/huggingface/transformers/actions/runs/{workflow_run_id}/artifacts?per_page=100"
+    )
+    result = requests.get(url, headers=headers).json()
+    artifacts = {}
+
+    try:
+        artifacts.update({artifact["name"]: artifact["archive_download_url"] for artifact in result["artifacts"]})
+        pages_to_iterate_over = math.ceil((result["total_count"] - 100) / 100)
+
+        for i in range(pages_to_iterate_over):
+            result = requests.get(url + f"&page={i + 2}", headers=headers).json()
+            artifacts.update({artifact["name"]: artifact["archive_download_url"] for artifact in result["artifacts"]})
+
+        return artifacts
+    except Exception:
+        print(f"Unknown error, could not fetch links:\n{traceback.format_exc()}")
+
+    return {}
+
+
+def download_artifact(artifact_name, artifact_url, output_dir, token):
+    """Download a GitHub Action artifact from a URL.
+
+    The URL is of the form `https://api.github.com/repos/huggingface/transformers/actions/artifacts/{ARTIFACT_ID}/zip`,
+    but it can't be used to download directly. We need to get a redirect URL first.
+    See https://docs.github.com/en/rest/actions/artifacts#download-an-artifact
+    """
+    headers = None
+    if token is not None:
+        headers = {"Accept": "application/vnd.github+json", "Authorization": f"Bearer {token}"}
+
+    result = requests.get(artifact_url, headers=headers, allow_redirects=False)
+    download_url = result.headers["Location"]
+    response = requests.get(download_url, allow_redirects=True)
+    file_path = os.path.join(output_dir, f"{artifact_name}.zip")
+    with open(file_path, "wb") as fp:
+        fp.write(response.content)
+
+
+def get_errors_from_single_artifact(artifact_zip_path, job_links=None):
+    """Extract errors from a downloaded artifact (in .zip format)"""
+    errors = []
+    failed_tests = []
+    job_name = None
+
+    with zipfile.ZipFile(artifact_zip_path) as z:
+        for filename in z.namelist():
+            if not os.path.isdir(filename):
+                # read the file
+                if filename in ["failures_line.txt", "summary_short.txt", "job_name.txt"]:
+                    with z.open(filename) as f:
+                        for line in f:
+                            line = line.decode("UTF-8").strip()
+                            if filename == "failures_line.txt":
+                                try:
+                                    # `error_line` is the place where `error` occurs
+                                    error_line = line[: line.index(": ")]
+                                    error = line[line.index(": ") + len(": ") :]
+                                    errors.append([error_line, error])
+                                except Exception:
+                                    # skip un-related lines
+                                    pass
+                            elif filename == "summary_short.txt" and line.startswith("FAILED "):
+                                # `test` is the test method that failed
+                                test = line[len("FAILED ") :]
+                                failed_tests.append(test)
+                            elif filename == "job_name.txt":
+                                job_name = line
+
+    if len(errors) != len(failed_tests):
+        raise ValueError(
+            f"`errors` and `failed_tests` should have the same number of elements. Got {len(errors)} for `errors` "
+            f"and {len(failed_tests)} for `failed_tests` instead. The test reports in {artifact_zip_path} have some"
+            " problem."
+        )
+
+    job_link = None
+    if job_name and job_links:
+        job_link = job_links.get(job_name, None)
+
+    # A list with elements of the form (line of error, error, failed test)
+    result = [x + [y] + [job_link] for x, y in zip(errors, failed_tests)]
+
+    return result
+
+
+def get_all_errors(artifact_dir, job_links=None):
+    """Extract errors from all artifact files"""
+
+    errors = []
+
+    paths = [os.path.join(artifact_dir, p) for p in os.listdir(artifact_dir) if p.endswith(".zip")]
+    for p in paths:
+        errors.extend(get_errors_from_single_artifact(p, job_links=job_links))
+
+    return errors
+
+
+def reduce_by_error(logs, error_filter=None):
+    """count each error"""
+
+    counter = Counter()
+    counter.update([x[1] for x in logs])
+    counts = counter.most_common()
+    r = {}
+    for error, count in counts:
+        if error_filter is None or error not in error_filter:
+            r[error] = {"count": count, "failed_tests": [(x[2], x[0]) for x in logs if x[1] == error]}
+
+    r = dict(sorted(r.items(), key=lambda item: item[1]["count"], reverse=True))
+    return r
+
+
+def get_model(test):
+    """Get the model name from a test method"""
+    test = test.split("::")[0]
+    if test.startswith("tests/models/"):
+        test = test.split("/")[2]
+    else:
+        test = None
+
+    return test
+
+
+def reduce_by_model(logs, error_filter=None):
+    """count each error per model"""
+
+    logs = [(x[0], x[1], get_model(x[2])) for x in logs]
+```
+
+*Note: Showing first 200 lines of 306 total lines. See original file for complete content.*
+
+## High-Level Overview
+
+This file `get_ci_error_statistics.py` is located at `utils` in the Hugging Face Transformers repository.
+
+**File Type**: Python source code
+
+This Python module is part of the Transformers library, which provides state-of-the-art machine learning models
+for natural language processing, computer vision, audio processing, and multimodal tasks.
+
+## Detailed Walkthrough
+
+### Imports and Dependencies
+
+The file imports the following modules:
+
+- `import argparse`
+- `import json`
+- `import math`
+- `import os`
+- `import time`
+- `import traceback`
+- `import zipfile`
+- `from collections import Counter`
+- `import requests`
+
+These imports indicate dependencies on other modules and libraries.
+
+### Functions Defined
+
+This file defines the following functions:
+
+- **`get_jobs()`**: Function providing specific functionality
+- **`get_job_links()`**: Function providing specific functionality
+- **`get_artifacts_links()`**: Function providing specific functionality
+- **`download_artifact()`**: Function providing specific functionality
+- **`get_errors_from_single_artifact()`**: Function providing specific functionality
+- **`get_all_errors()`**: Function providing specific functionality
+- **`reduce_by_error()`**: Function providing specific functionality
+- **`get_model()`**: Function providing specific functionality
+- **`reduce_by_model()`**: Function providing specific functionality
+- **`make_github_table()`**: Function providing specific functionality
+- **`make_github_table_per_model()`**: Function providing specific functionality
+
+## Inline Code Examples
+
+### Example Usage
+
+To use components from this file in Python:
+
+```python
+# Import from this module
+from utils.get_ci_error_statistics import *
+
+# Use the imported functions/classes as needed
+# (Specific usage depends on the exported interfaces)
+```
+
+## Design & Architecture
+
+### Location in Project Structure
+
+This file is located in: `utils/`
+
+This file is part of the overall project infrastructure.
+
+## Performance & Complexity
+
+- **Lines of Code**: 306
+- **File Size**: 11,285 bytes
+
+For Python files, performance characteristics depend on:
+- Algorithm complexity in functions
+- Data structure choices
+- External library dependencies
+- I/O operations
+
+Review specific functions for detailed complexity analysis.
+
+## Security & Safety Considerations
+
+**Potential security considerations found:**
+
+- Potential sensitive data handling
+
+*Note: These are potential concerns that should be reviewed in context.*
+
+## Alternatives & Variants
+
+This Python implementation could potentially be rewritten using:
+- Different algorithmic approaches for better performance
+- Alternative libraries or frameworks
+- Different design patterns (OOP, functional, etc.)
+- Type hints and modern Python features for better maintainability
+
+## Testing & Usage Notes
+
+To test this module:
+
+1. Write unit tests covering all functions and classes
+2. Use pytest or unittest framework
+3. Run tests with: `pytest tests/` (if test files exist)
+4. Verify code coverage with: `pytest --cov=get_ci_error_statistics`
+
+## Related Files
+
+- See `utils/index.md` for an index of related files in this folder
+- See `utils/doc.md` for folder-level documentation
+- See `utils/sub.md` for keyword index of this folder
+
+## Links
+
+- **This file's keyword index**: [`get_ci_error_statistics.py_kw.md`](./get_ci_error_statistics.py_kw.md)
+- **Original source**: `../../utils/get_ci_error_statistics.py`
+- **Parent folder documentation**: [`../doc.md`](../doc.md)
+
+---
+
+*This documentation was automatically generated as part of a comprehensive repository documentation system.*

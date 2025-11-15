@@ -1,0 +1,144 @@
+# Keyword Map for `tests/models/video_llama_3/test_processing_video_llama_3.py`
+
+## File Path and Links
+
+- **Original File**: `../../tests/models/video_llama_3/test_processing_video_llama_3.py`
+- **Documentation**: [`test_processing_video_llama_3.py_docs.md`](./test_processing_video_llama_3.py_docs.md)
+- **Parent Folder**: `tests/models/video_llama_3`
+
+## Keywords
+
+This file contains 36 identified keywords and concepts:
+
+
+### .
+
+- **`...test_processing_common`**: Python module import: ...test_processing_common
+  - [View in documentation](./test_processing_video_llama_3.py_docs.md#...test_processing_common)
+
+### _
+
+- **`_test_apply_chat_template`**: Python function: _test_apply_chat_template
+  - [View in documentation](./test_processing_video_llama_3.py_docs.md#_test_apply_chat_template)
+
+### A
+
+- **`AutoProcessor`**: Python module import: AutoProcessor
+  - [View in documentation](./test_processing_video_llama_3.py_docs.md#autoprocessor)
+
+### G
+
+- **`get_image_processor`**: Python function: get_image_processor
+  - [View in documentation](./test_processing_video_llama_3.py_docs.md#get_image_processor)
+- **`get_processor`**: Python function: get_processor
+  - [View in documentation](./test_processing_video_llama_3.py_docs.md#get_processor)
+- **`get_tokenizer`**: Python function: get_tokenizer
+  - [View in documentation](./test_processing_video_llama_3.py_docs.md#get_tokenizer)
+- **`get_video_processor`**: Python function: get_video_processor
+  - [View in documentation](./test_processing_video_llama_3.py_docs.md#get_video_processor)
+
+### I
+
+- **`Image`**: Python module import: Image
+  - [View in documentation](./test_processing_video_llama_3.py_docs.md#image)
+- **`inspect`**: Python module import: inspect
+  - [View in documentation](./test_processing_video_llama_3.py_docs.md#inspect)
+- **`is_torch_available`**: Python module import: is_torch_available
+  - [View in documentation](./test_processing_video_llama_3.py_docs.md#is_torch_available)
+
+### N
+
+- **`numpy`**: Python module import: numpy
+  - [View in documentation](./test_processing_video_llama_3.py_docs.md#numpy)
+
+### P
+
+- **`PIL`**: Python module import: PIL
+  - [View in documentation](./test_processing_video_llama_3.py_docs.md#pil)
+- **`prepare_image_inputs`**: Python function: prepare_image_inputs
+  - [View in documentation](./test_processing_video_llama_3.py_docs.md#prepare_image_inputs)
+- **`ProcessorTesterMixin`**: Python module import: ProcessorTesterMixin
+  - [View in documentation](./test_processing_video_llama_3.py_docs.md#processortestermixin)
+- **`pytest`**: Python module import: pytest
+  - [View in documentation](./test_processing_video_llama_3.py_docs.md#pytest)
+
+### R
+
+- **`require_av`**: Python module import: require_av
+  - [View in documentation](./test_processing_video_llama_3.py_docs.md#require_av)
+
+### S
+
+- **`setUpClass`**: Python function: setUpClass
+  - [View in documentation](./test_processing_video_llama_3.py_docs.md#setupclass)
+- **`shutil`**: Python module import: shutil
+  - [View in documentation](./test_processing_video_llama_3.py_docs.md#shutil)
+
+### T
+
+- **`tearDownClass`**: Python function: tearDownClass
+  - [View in documentation](./test_processing_video_llama_3.py_docs.md#teardownclass)
+- **`tempfile`**: Python module import: tempfile
+  - [View in documentation](./test_processing_video_llama_3.py_docs.md#tempfile)
+- **`test_apply_chat_template_video_frame_sampling`**: Python function: test_apply_chat_template_video_frame_sampling
+  - [View in documentation](./test_processing_video_llama_3.py_docs.md#test_apply_chat_template_video_frame_sampling)
+- **`test_get_num_vision_tokens`**: Python function: test_get_num_vision_tokens
+  - [View in documentation](./test_processing_video_llama_3.py_docs.md#test_get_num_vision_tokens)
+- **`test_image_processor`**: Python function: test_image_processor
+  - [View in documentation](./test_processing_video_llama_3.py_docs.md#test_image_processor)
+- **`test_kwargs_overrides_custom_image_processor_kwargs`**: Python function: test_kwargs_overrides_custom_image_processor_kwargs
+  - [View in documentation](./test_processing_video_llama_3.py_docs.md#test_kwargs_overrides_custom_image_processor_kwargs)
+- **`test_processor`**: Python function: test_processor
+  - [View in documentation](./test_processing_video_llama_3.py_docs.md#test_processor)
+- **`test_save_load_pretrained_default`**: Python function: test_save_load_pretrained_default
+  - [View in documentation](./test_processing_video_llama_3.py_docs.md#test_save_load_pretrained_default)
+- **`test_special_mm_token_truncation`**: Python function: test_special_mm_token_truncation
+  - [View in documentation](./test_processing_video_llama_3.py_docs.md#test_special_mm_token_truncation)
+- **`torch`**: Python module import: torch
+  - [View in documentation](./test_processing_video_llama_3.py_docs.md#torch)
+- **`transformers`**: Python module import: transformers
+  - [View in documentation](./test_processing_video_llama_3.py_docs.md#transformers)
+- **`transformers.testing_utils`**: Python module import: transformers.testing_utils
+  - [View in documentation](./test_processing_video_llama_3.py_docs.md#transformers.testing_utils)
+- **`transformers.utils`**: Python module import: transformers.utils
+  - [View in documentation](./test_processing_video_llama_3.py_docs.md#transformers.utils)
+
+### U
+
+- **`unittest`**: Python module import: unittest
+  - [View in documentation](./test_processing_video_llama_3.py_docs.md#unittest)
+- **`URL`**: Referenced URL: http://www.apache.org/licenses/LICENSE-2.0
+  - [View in documentation](./test_processing_video_llama_3.py_docs.md#url)
+
+### V
+
+- **`VideoLlama3ImageProcessor`**: Python module import: VideoLlama3ImageProcessor
+  - [View in documentation](./test_processing_video_llama_3.py_docs.md#videollama3imageprocessor)
+- **`VideoLlama3Processor`**: Python module import: VideoLlama3Processor
+  - [View in documentation](./test_processing_video_llama_3.py_docs.md#videollama3processor)
+- **`VideoLlama3ProcessorTest`**: Python class: VideoLlama3ProcessorTest
+  - [View in documentation](./test_processing_video_llama_3.py_docs.md#videollama3processortest)
+
+
+## File Type Keywords
+
+- **Extension**: `.py`
+- **Category**: Python Source Code
+- **Location**: `tests/models/video_llama_3`
+
+## Keyword → Section Map
+
+Links to relevant sections in the documentation:
+
+- [File Metadata](./test_processing_video_llama_3.py_docs.md#file-metadata)
+- [Original Source](./test_processing_video_llama_3.py_docs.md#original-source)
+- [High-Level Overview](./test_processing_video_llama_3.py_docs.md#high-level-overview)
+- [Detailed Walkthrough](./test_processing_video_llama_3.py_docs.md#detailed-walkthrough)
+- [Design & Architecture](./test_processing_video_llama_3.py_docs.md#design--architecture)
+- [Performance & Complexity](./test_processing_video_llama_3.py_docs.md#performance--complexity)
+- [Security & Safety](./test_processing_video_llama_3.py_docs.md#security--safety-considerations)
+- [Testing & Usage](./test_processing_video_llama_3.py_docs.md#testing--usage-notes)
+
+---
+
+*This keyword index was automatically generated as part of a comprehensive repository documentation system.*

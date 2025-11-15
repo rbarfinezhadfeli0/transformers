@@ -1,0 +1,336 @@
+# Documentation for `tests/models/led/test_modeling_led.py`
+
+## File Metadata
+
+- **Full Path**: `tests/models/led/test_modeling_led.py`
+- **File Size**: 96,283 bytes
+- **File Type**: .py
+- **Purpose**: Source file in the Hugging Face Transformers repository
+
+## Original Source
+
+```py
+# Copyright 2021 Iz Beltagy, Matthew E. Peters, Arman Cohan and The HuggingFace Inc. team. All rights reserved.
+#
+# Licensed under the Apache License, Version 2.0 (the "License");
+# you may not use this file except in compliance with the License.
+# You may obtain a copy of the License at
+#
+#     http://www.apache.org/licenses/LICENSE-2.0
+#
+# Unless required by applicable law or agreed to in writing, software
+# distributed under the License is distributed on an "AS IS" BASIS,
+# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+# See the License for the specific language governing permissions and
+# limitations under the License.
+"""Testing suite for the PyTorch LED model."""
+
+import copy
+import tempfile
+import unittest
+from functools import cached_property
+
+from transformers import LEDConfig, is_torch_available
+from transformers.models.auto import get_values
+from transformers.testing_utils import (
+    require_sentencepiece,
+    require_tokenizers,
+    require_torch,
+    require_torch_fp16,
+    slow,
+    torch_device,
+)
+
+from ...generation.test_utils import GenerationTesterMixin
+from ...test_configuration_common import ConfigTester
+from ...test_modeling_common import ModelTesterMixin, ids_tensor
+from ...test_pipeline_mixin import PipelineTesterMixin
+
+
+if is_torch_available():
+    import torch
+
+    from transformers import (
+        MODEL_FOR_QUESTION_ANSWERING_MAPPING,
+        LEDForConditionalGeneration,
+        LEDForQuestionAnswering,
+        LEDForSequenceClassification,
+        LEDModel,
+        LEDTokenizer,
+    )
+    from transformers.models.led.modeling_led import LEDDecoder, LEDEncoder
+
+
+def prepare_led_inputs_dict(
+    config,
+    input_ids,
+    decoder_input_ids,
+    attention_mask=None,
+    decoder_attention_mask=None,
+):
+    if attention_mask is None:
+        attention_mask = input_ids.ne(config.pad_token_id)
+    if decoder_attention_mask is None:
+        decoder_attention_mask = decoder_input_ids.ne(config.pad_token_id)
+
+    return {
+        "input_ids": input_ids,
+        "decoder_input_ids": decoder_input_ids,
+        "attention_mask": attention_mask,
+        "decoder_attention_mask": decoder_attention_mask,
+    }
+
+
+class LEDModelTester:
+    def __init__(
+        self,
+        parent,
+        batch_size=13,
+        seq_length=11,
+        is_training=True,
+        use_labels=False,
+        vocab_size=99,
+        hidden_size=16,
+        num_hidden_layers=2,
+        num_attention_heads=4,
+        intermediate_size=4,
+        hidden_act="gelu",
+        hidden_dropout_prob=0.1,
+        attention_probs_dropout_prob=0.1,
+        max_position_embeddings=32,
+        eos_token_id=2,
+        pad_token_id=1,
+        bos_token_id=0,
+        attention_window=4,
+    ):
+        self.parent = parent
+        self.batch_size = batch_size
+        self.seq_length = seq_length
+        self.is_training = is_training
+        self.use_labels = use_labels
+        self.vocab_size = vocab_size
+        self.hidden_size = hidden_size
+        self.num_hidden_layers = num_hidden_layers
+        self.num_attention_heads = num_attention_heads
+        self.intermediate_size = intermediate_size
+        self.hidden_act = hidden_act
+        self.hidden_dropout_prob = hidden_dropout_prob
+        self.attention_probs_dropout_prob = attention_probs_dropout_prob
+        self.max_position_embeddings = max_position_embeddings
+        self.eos_token_id = eos_token_id
+        self.pad_token_id = pad_token_id
+        self.bos_token_id = bos_token_id
+        self.attention_window = attention_window
+
+        # `ModelTesterMixin.test_attention_outputs` is expecting attention tensors to be of size
+        # [num_attention_heads, encoder_seq_length, encoder_key_length], but LongformerSelfAttention
+        # returns attention of shape [num_attention_heads, encoder_seq_length, self.attention_window + 1]
+        # because its local attention only attends to `self.attention_window + 1` locations
+        # (assuming no token with global attention, otherwise the last dimension of attentions
+        # is x + self.attention_window + 1, where x is the number of tokens with global attention)
+        # x is set to 1
+        self.encoder_key_length = self.attention_window + 2
+
+        # because of padding `encoder_seq_length`, is different from `seq_length`. Relevant for
+        # the `test_attention_outputs` and `test_hidden_states_output` tests
+        self.encoder_seq_length = self.seq_length
+
+    def prepare_config_and_inputs(self):
+        input_ids = ids_tensor([self.batch_size, self.seq_length], self.vocab_size)
+        input_ids = ids_tensor([self.batch_size, self.seq_length], self.vocab_size).clamp(
+            3,
+        )
+        input_ids[:, -1] = self.eos_token_id  # Eos Token
+
+        decoder_input_ids = ids_tensor([self.batch_size, self.seq_length], self.vocab_size)
+
+        config = self.get_config()
+        inputs_dict = prepare_led_inputs_dict(config, input_ids, decoder_input_ids)
+        return config, inputs_dict
+
+    def get_config(self):
+        return LEDConfig(
+            vocab_size=self.vocab_size,
+            d_model=self.hidden_size,
+            encoder_layers=self.num_hidden_layers,
+            decoder_layers=self.num_hidden_layers,
+            encoder_attention_heads=self.num_attention_heads,
+            decoder_attention_heads=self.num_attention_heads,
+            encoder_ffn_dim=self.intermediate_size,
+            decoder_ffn_dim=self.intermediate_size,
+            dropout=self.hidden_dropout_prob,
+            attention_dropout=self.attention_probs_dropout_prob,
+            max_position_embeddings=self.max_position_embeddings,
+            eos_token_id=self.eos_token_id,
+            bos_token_id=self.bos_token_id,
+            pad_token_id=self.pad_token_id,
+            attention_window=self.attention_window,
+        )
+
+    def get_pipeline_config(self):
+        config = self.get_config()
+        config.max_position_embeddings = 100
+        config.vocab_size = 300
+        return config
+
+    def prepare_config_and_inputs_for_common(self):
+        config, inputs_dict = self.prepare_config_and_inputs()
+        global_attention_mask = torch.zeros_like(inputs_dict["input_ids"])
+        global_attention_mask[:, -1] = 1
+        inputs_dict["global_attention_mask"] = global_attention_mask
+
+        return config, inputs_dict
+
+    def create_and_check_decoder_model_past_large_inputs(self, config, inputs_dict):
+        model = LEDModel(config=config).get_decoder().to(torch_device).eval()
+        input_ids = inputs_dict["input_ids"]
+        attention_mask = inputs_dict["attention_mask"]
+
+        # first forward pass
+        outputs = model(input_ids, attention_mask=attention_mask, use_cache=True)
+
+        output, past_key_values = outputs.to_tuple()
+
+        # create hypothetical multiple next token and extent to next_input_ids
+        next_tokens = ids_tensor((self.batch_size, 3), config.vocab_size)
+        next_attn_mask = ids_tensor((self.batch_size, 3), 2)
+
+        # append to next input_ids and
+        next_input_ids = torch.cat([input_ids, next_tokens], dim=-1)
+        next_attention_mask = torch.cat([attention_mask, next_attn_mask], dim=-1)
+
+        output_from_no_past = model(next_input_ids, attention_mask=next_attention_mask)["last_hidden_state"]
+        output_from_past = model(next_tokens, attention_mask=next_attention_mask, past_key_values=past_key_values)[
+            "last_hidden_state"
+        ]
+
+        # select random slice
+        random_slice_idx = ids_tensor((1,), output_from_past.shape[-1]).item()
+        output_from_no_past_slice = output_from_no_past[:, -3:, random_slice_idx].detach()
+        output_from_past_slice = output_from_past[:, :, random_slice_idx].detach()
+
+        self.parent.assertTrue(output_from_past_slice.shape[1] == next_tokens.shape[1])
+```
+
+*Note: Showing first 200 lines of 596 total lines. See original file for complete content.*
+
+## High-Level Overview
+
+This file `test_modeling_led.py` is located at `tests/models/led` in the Hugging Face Transformers repository.
+
+**File Type**: Python source code
+
+This Python module is part of the Transformers library, which provides state-of-the-art machine learning models
+for natural language processing, computer vision, audio processing, and multimodal tasks.
+
+## Detailed Walkthrough
+
+### Imports and Dependencies
+
+The file imports the following modules:
+
+- `import copy`
+- `import tempfile`
+- `import unittest`
+- `from functools import cached_property`
+- `from transformers import LEDConfig, is_torch_available`
+- `from transformers.models.auto import get_values`
+- `from transformers.testing_utils import (`
+- `from ...generation.test_utils import GenerationTesterMixin`
+- `from ...test_configuration_common import ConfigTester`
+- `from ...test_modeling_common import ModelTesterMixin, ids_tensor`
+- `from ...test_pipeline_mixin import PipelineTesterMixin`
+
+These imports indicate dependencies on other modules and libraries.
+
+### Classes Defined
+
+This file defines the following classes:
+
+- **`LEDModelTester`**: A class implementing specific functionality
+- **`LEDModelTest`**: A class implementing specific functionality
+- **`LEDModelIntegrationTests`**: A class implementing specific functionality
+
+### Functions Defined
+
+This file defines the following functions:
+
+- **`prepare_led_inputs_dict()`**: Function providing specific functionality
+- **`assert_tensors_close()`**: Function providing specific functionality
+- **`_long_tensor()`**: Function providing specific functionality
+
+## Inline Code Examples
+
+### Example Usage
+
+To use components from this file in Python:
+
+```python
+# Import from this module
+from tests.models.led.test_modeling_led import *
+
+# Use the imported functions/classes as needed
+# (Specific usage depends on the exported interfaces)
+```
+
+## Design & Architecture
+
+### Location in Project Structure
+
+This file is located in: `tests/models/led/`
+
+This location suggests it contains test code for validation and quality assurance.
+
+## Performance & Complexity
+
+- **Lines of Code**: 596
+- **File Size**: 96,283 bytes
+
+For Python files, performance characteristics depend on:
+- Algorithm complexity in functions
+- Data structure choices
+- External library dependencies
+- I/O operations
+
+Review specific functions for detailed complexity analysis.
+
+## Security & Safety Considerations
+
+**Potential security considerations found:**
+
+- Use of eval() - potential code injection risk
+- Potential sensitive data handling
+
+*Note: These are potential concerns that should be reviewed in context.*
+
+## Alternatives & Variants
+
+This Python implementation could potentially be rewritten using:
+- Different algorithmic approaches for better performance
+- Alternative libraries or frameworks
+- Different design patterns (OOP, functional, etc.)
+- Type hints and modern Python features for better maintainability
+
+## Testing & Usage Notes
+
+This file appears to be a test file. To run tests:
+
+```bash
+pytest tests/models/led/test_modeling_led.py
+```
+
+## Related Files
+
+- See `tests/models/led/index.md` for an index of related files in this folder
+- See `tests/models/led/doc.md` for folder-level documentation
+- See `tests/models/led/sub.md` for keyword index of this folder
+
+## Links
+
+- **This file's keyword index**: [`test_modeling_led.py_kw.md`](./test_modeling_led.py_kw.md)
+- **Original source**: `../../tests/models/led/test_modeling_led.py`
+- **Parent folder documentation**: [`../doc.md`](../doc.md)
+
+---
+
+*This documentation was automatically generated as part of a comprehensive repository documentation system.*

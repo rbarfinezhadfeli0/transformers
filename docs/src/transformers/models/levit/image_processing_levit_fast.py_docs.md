@@ -1,0 +1,214 @@
+# Documentation for `src/transformers/models/levit/image_processing_levit_fast.py`
+
+## File Metadata
+
+- **Full Path**: `src/transformers/models/levit/image_processing_levit_fast.py`
+- **File Size**: 3,733 bytes
+- **File Type**: .py
+- **Purpose**: Source file in the Hugging Face Transformers repository
+
+## Original Source
+
+```py
+# coding=utf-8
+# Copyright 2025 The HuggingFace Inc. team. All rights reserved.
+#
+# Licensed under the Apache License, Version 2.0 (the "License");
+# you may not use this file except in compliance with the License.
+# You may obtain a copy of the License at
+#
+#     http://www.apache.org/licenses/LICENSE-2.0
+#
+# Unless required by applicable law or agreed to in writing, software
+# distributed under the License is distributed on an "AS IS" BASIS,
+# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+# See the License for the specific language governing permissions and
+# limitations under the License.
+"""Fast Image processor class for LeViT."""
+
+from typing import Optional
+
+import torch
+from torchvision.transforms.v2 import functional as F
+
+from ...image_processing_utils_fast import BaseImageProcessorFast, SizeDict
+from ...image_transforms import (
+    ChannelDimension,
+    get_resize_output_image_size,
+)
+from ...image_utils import IMAGENET_DEFAULT_MEAN, IMAGENET_DEFAULT_STD, PILImageResampling
+from ...utils import auto_docstring
+
+
+@auto_docstring
+class LevitImageProcessorFast(BaseImageProcessorFast):
+    resample = PILImageResampling.BICUBIC
+    image_mean = IMAGENET_DEFAULT_MEAN
+    image_std = IMAGENET_DEFAULT_STD
+    size = {"shortest_edge": 224}
+    default_to_square = False
+    crop_size = {"height": 224, "width": 224}
+    do_resize = True
+    do_center_crop = True
+    do_rescale = True
+    do_normalize = True
+    do_convert_rgb = None
+
+    def resize(
+        self,
+        image: torch.Tensor,
+        size: SizeDict,
+        interpolation: Optional["F.InterpolationMode"] = None,
+        **kwargs,
+    ) -> torch.Tensor:
+        """
+        Resize an image.
+
+        If size is a dict with keys "width" and "height", the image will be resized to `(size["height"],
+        size["width"])`.
+
+        If size is a dict with key "shortest_edge", the shortest edge value `c` is rescaled to `int(c * (256/224))`.
+        The smaller edge of the image will be matched to this value i.e, if height > width, then image will be rescaled
+        to `(size["shortest_edge"] * height / width, size["shortest_edge"])`.
+
+        Args:
+            image (`torch.Tensor`):
+                Image to resize.
+            size (`SizeDict`):
+                Size of the output image after resizing. If size is a dict with keys "width" and "height", the image
+                will be resized to (height, width). If size is a dict with key "shortest_edge", the shortest edge value
+                `c` is rescaled to int(`c` * (256/224)). The smaller edge of the image will be matched to this value
+                i.e, if height > width, then image will be rescaled to (size * height / width, size).
+            interpolation (`InterpolationMode`, *optional*, defaults to `InterpolationMode.BICUBIC`):
+                Resampling filter to use when resiizing the image.
+        """
+        interpolation = interpolation if interpolation is not None else F.InterpolationMode.BICUBIC
+        if size.shortest_edge:
+            shortest_edge = int((256 / 224) * size["shortest_edge"])
+            new_size = get_resize_output_image_size(
+                image, size=shortest_edge, default_to_square=False, input_data_format=ChannelDimension.FIRST
+            )
+        elif size.height and size.width:
+            new_size = (size.height, size.width)
+        else:
+            raise ValueError(
+                f"Size dict must have keys 'height' and 'width' or 'shortest_edge'. Got {size.keys()} {size.keys()}."
+            )
+        return F.resize(
+            image,
+            size=new_size,
+            interpolation=interpolation,
+            **kwargs,
+        )
+
+
+__all__ = ["LevitImageProcessorFast"]
+
+```
+
+## High-Level Overview
+
+This file `image_processing_levit_fast.py` is located at `src/transformers/models/levit` in the Hugging Face Transformers repository.
+
+**File Type**: Python source code
+
+This Python module is part of the Transformers library, which provides state-of-the-art machine learning models
+for natural language processing, computer vision, audio processing, and multimodal tasks.
+
+## Detailed Walkthrough
+
+### Imports and Dependencies
+
+The file imports the following modules:
+
+- `from typing import Optional`
+- `import torch`
+- `from torchvision.transforms.v2 import functional as F`
+- `from ...image_processing_utils_fast import BaseImageProcessorFast, SizeDict`
+- `from ...image_transforms import (`
+- `from ...image_utils import IMAGENET_DEFAULT_MEAN, IMAGENET_DEFAULT_STD, PILImageResampling`
+- `from ...utils import auto_docstring`
+
+These imports indicate dependencies on other modules and libraries.
+
+### Classes Defined
+
+This file defines the following classes:
+
+- **`LevitImageProcessorFast`**: A class implementing specific functionality
+
+## Inline Code Examples
+
+### Example Usage
+
+To use components from this file in Python:
+
+```python
+# Import from this module
+from src.transformers.models.levit.image_processing_levit_fast import *
+
+# Use the imported functions/classes as needed
+# (Specific usage depends on the exported interfaces)
+```
+
+## Design & Architecture
+
+### Location in Project Structure
+
+This file is located in: `src/transformers/models/levit/`
+
+This location suggests it is part of the core library source code.
+
+## Performance & Complexity
+
+- **Lines of Code**: 94
+- **File Size**: 3,733 bytes
+
+For Python files, performance characteristics depend on:
+- Algorithm complexity in functions
+- Data structure choices
+- External library dependencies
+- I/O operations
+
+Review specific functions for detailed complexity analysis.
+
+## Security & Safety Considerations
+
+**Potential security considerations found:**
+
+- Potential sensitive data handling
+
+*Note: These are potential concerns that should be reviewed in context.*
+
+## Alternatives & Variants
+
+This Python implementation could potentially be rewritten using:
+- Different algorithmic approaches for better performance
+- Alternative libraries or frameworks
+- Different design patterns (OOP, functional, etc.)
+- Type hints and modern Python features for better maintainability
+
+## Testing & Usage Notes
+
+To test this module:
+
+1. Write unit tests covering all functions and classes
+2. Use pytest or unittest framework
+3. Run tests with: `pytest tests/` (if test files exist)
+4. Verify code coverage with: `pytest --cov=image_processing_levit_fast`
+
+## Related Files
+
+- See `src/transformers/models/levit/index.md` for an index of related files in this folder
+- See `src/transformers/models/levit/doc.md` for folder-level documentation
+- See `src/transformers/models/levit/sub.md` for keyword index of this folder
+
+## Links
+
+- **This file's keyword index**: [`image_processing_levit_fast.py_kw.md`](./image_processing_levit_fast.py_kw.md)
+- **Original source**: `../../src/transformers/models/levit/image_processing_levit_fast.py`
+- **Parent folder documentation**: [`../doc.md`](../doc.md)
+
+---
+
+*This documentation was automatically generated as part of a comprehensive repository documentation system.*

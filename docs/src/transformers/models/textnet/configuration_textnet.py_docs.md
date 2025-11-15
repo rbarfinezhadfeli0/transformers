@@ -1,0 +1,248 @@
+# Documentation for `src/transformers/models/textnet/configuration_textnet.py`
+
+## File Metadata
+
+- **Full Path**: `src/transformers/models/textnet/configuration_textnet.py`
+- **File Size**: 6,212 bytes
+- **File Type**: .py
+- **Purpose**: Source file in the Hugging Face Transformers repository
+
+## Original Source
+
+```py
+# coding=utf-8
+# Copyright 2024 the Fast authors and HuggingFace Inc. team.  All rights reserved.
+#
+# Licensed under the Apache License, Version 2.0 (the "License");
+# you may not use this file except in compliance with the License.
+# You may obtain a copy of the License at
+#
+#     http://www.apache.org/licenses/LICENSE-2.0
+#
+# Unless required by applicable law or agreed to in writing, software
+# distributed under the License is distributed on an "AS IS" BASIS,
+# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+# See the License for the specific language governing permissions and
+# limitations under the License.
+"""TextNet model configuration"""
+
+from transformers import PreTrainedConfig
+from transformers.utils import logging
+from transformers.utils.backbone_utils import BackboneConfigMixin, get_aligned_output_features_output_indices
+
+
+logger = logging.get_logger(__name__)
+
+
+class TextNetConfig(BackboneConfigMixin, PreTrainedConfig):
+    r"""
+    This is the configuration class to store the configuration of a [`TextNextModel`]. It is used to instantiate a
+    TextNext model according to the specified arguments, defining the model architecture. Instantiating a configuration
+    with the defaults will yield a similar configuration to that of the
+    [czczup/textnet-base](https://huggingface.co/czczup/textnet-base). Configuration objects inherit from
+    [`PreTrainedConfig`] and can be used to control the model outputs.Read the documentation from [`PreTrainedConfig`]
+    for more information.
+
+    Args:
+        stem_kernel_size (`int`, *optional*, defaults to 3):
+            The kernel size for the initial convolution layer.
+        stem_stride (`int`, *optional*, defaults to 2):
+            The stride for the initial convolution layer.
+        stem_num_channels (`int`, *optional*, defaults to 3):
+            The num of channels in input for the initial convolution layer.
+        stem_out_channels (`int`, *optional*, defaults to 64):
+            The num of channels in out for the initial convolution layer.
+        stem_act_func (`str`, *optional*, defaults to `"relu"`):
+            The activation function for the initial convolution layer.
+        image_size (`tuple[int, int]`, *optional*, defaults to `[640, 640]`):
+            The size (resolution) of each image.
+        conv_layer_kernel_sizes (`list[list[list[int]]]`, *optional*):
+            A list of stage-wise kernel sizes. If `None`, defaults to:
+            `[[[3, 3], [3, 3], [3, 3]], [[3, 3], [1, 3], [3, 3], [3, 1]], [[3, 3], [3, 3], [3, 1], [1, 3]], [[3, 3], [3, 1], [1, 3], [3, 3]]]`.
+        conv_layer_strides (`list[list[int]]`, *optional*):
+            A list of stage-wise strides. If `None`, defaults to:
+            `[[1, 2, 1], [2, 1, 1, 1], [2, 1, 1, 1], [2, 1, 1, 1]]`.
+        hidden_sizes (`list[int]`, *optional*, defaults to `[64, 64, 128, 256, 512]`):
+            Dimensionality (hidden size) at each stage.
+        batch_norm_eps (`float`, *optional*, defaults to 1e-05):
+            The epsilon used by the batch normalization layers.
+        initializer_range (`float`, *optional*, defaults to 0.02):
+            The standard deviation of the truncated_normal_initializer for initializing all weight matrices.
+        out_features (`list[str]`, *optional*):
+            If used as backbone, list of features to output. Can be any of `"stem"`, `"stage1"`, `"stage2"`, etc.
+            (depending on how many stages the model has). If unset and `out_indices` is set, will default to the
+            corresponding stages. If unset and `out_indices` is unset, will default to the last stage.
+        out_indices (`list[int]`, *optional*):
+            If used as backbone, list of indices of features to output. Can be any of 0, 1, 2, etc. (depending on how
+            many stages the model has). If unset and `out_features` is set, will default to the corresponding stages.
+            If unset and `out_features` is unset, will default to the last stage.
+
+    Examples:
+
+    ```python
+    >>> from transformers import TextNetConfig, TextNetBackbone
+
+    >>> # Initializing a TextNetConfig
+    >>> configuration = TextNetConfig()
+
+    >>> # Initializing a model (with random weights)
+    >>> model = TextNetBackbone(configuration)
+
+    >>> # Accessing the model configuration
+    >>> configuration = model.config
+    ```"""
+
+    model_type = "textnet"
+
+    def __init__(
+        self,
+        stem_kernel_size=3,
+        stem_stride=2,
+        stem_num_channels=3,
+        stem_out_channels=64,
+        stem_act_func="relu",
+        image_size=[640, 640],
+        conv_layer_kernel_sizes=None,
+        conv_layer_strides=None,
+        hidden_sizes=[64, 64, 128, 256, 512],
+        batch_norm_eps=1e-5,
+        initializer_range=0.02,
+        out_features=None,
+        out_indices=None,
+        **kwargs,
+    ):
+        super().__init__(**kwargs)
+
+        if conv_layer_kernel_sizes is None:
+            conv_layer_kernel_sizes = [
+                [[3, 3], [3, 3], [3, 3]],
+                [[3, 3], [1, 3], [3, 3], [3, 1]],
+                [[3, 3], [3, 3], [3, 1], [1, 3]],
+                [[3, 3], [3, 1], [1, 3], [3, 3]],
+            ]
+        if conv_layer_strides is None:
+            conv_layer_strides = [[1, 2, 1], [2, 1, 1, 1], [2, 1, 1, 1], [2, 1, 1, 1]]
+
+        self.stem_kernel_size = stem_kernel_size
+        self.stem_stride = stem_stride
+        self.stem_num_channels = stem_num_channels
+        self.stem_out_channels = stem_out_channels
+        self.stem_act_func = stem_act_func
+
+        self.image_size = image_size
+        self.conv_layer_kernel_sizes = conv_layer_kernel_sizes
+        self.conv_layer_strides = conv_layer_strides
+
+        self.initializer_range = initializer_range
+        self.hidden_sizes = hidden_sizes
+        self.batch_norm_eps = batch_norm_eps
+
+        self.depths = [len(layer) for layer in self.conv_layer_kernel_sizes]
+        self.stage_names = ["stem"] + [f"stage{idx}" for idx in range(1, 5)]
+        self._out_features, self._out_indices = get_aligned_output_features_output_indices(
+            out_features=out_features, out_indices=out_indices, stage_names=self.stage_names
+        )
+
+
+__all__ = ["TextNetConfig"]
+
+```
+
+## High-Level Overview
+
+This file `configuration_textnet.py` is located at `src/transformers/models/textnet` in the Hugging Face Transformers repository.
+
+**File Type**: Python source code
+
+This Python module is part of the Transformers library, which provides state-of-the-art machine learning models
+for natural language processing, computer vision, audio processing, and multimodal tasks.
+
+## Detailed Walkthrough
+
+### Imports and Dependencies
+
+The file imports the following modules:
+
+- `from transformers import PreTrainedConfig`
+- `from transformers.utils import logging`
+- `from transformers.utils.backbone_utils import BackboneConfigMixin, get_aligned_output_features_output_indices`
+
+These imports indicate dependencies on other modules and libraries.
+
+### Classes Defined
+
+This file defines the following classes:
+
+- **`TextNetConfig`**: A class implementing specific functionality
+
+## Inline Code Examples
+
+### Example Usage
+
+To use components from this file in Python:
+
+```python
+# Import from this module
+from src.transformers.models.textnet.configuration_textnet import *
+
+# Use the imported functions/classes as needed
+# (Specific usage depends on the exported interfaces)
+```
+
+## Design & Architecture
+
+### Location in Project Structure
+
+This file is located in: `src/transformers/models/textnet/`
+
+This location suggests it is part of the core library source code.
+
+## Performance & Complexity
+
+- **Lines of Code**: 136
+- **File Size**: 6,212 bytes
+
+For Python files, performance characteristics depend on:
+- Algorithm complexity in functions
+- Data structure choices
+- External library dependencies
+- I/O operations
+
+Review specific functions for detailed complexity analysis.
+
+## Security & Safety Considerations
+
+No obvious security concerns detected in automated analysis.
+
+## Alternatives & Variants
+
+This Python implementation could potentially be rewritten using:
+- Different algorithmic approaches for better performance
+- Alternative libraries or frameworks
+- Different design patterns (OOP, functional, etc.)
+- Type hints and modern Python features for better maintainability
+
+## Testing & Usage Notes
+
+To test this module:
+
+1. Write unit tests covering all functions and classes
+2. Use pytest or unittest framework
+3. Run tests with: `pytest tests/` (if test files exist)
+4. Verify code coverage with: `pytest --cov=configuration_textnet`
+
+## Related Files
+
+- See `src/transformers/models/textnet/index.md` for an index of related files in this folder
+- See `src/transformers/models/textnet/doc.md` for folder-level documentation
+- See `src/transformers/models/textnet/sub.md` for keyword index of this folder
+
+## Links
+
+- **This file's keyword index**: [`configuration_textnet.py_kw.md`](./configuration_textnet.py_kw.md)
+- **Original source**: `../../src/transformers/models/textnet/configuration_textnet.py`
+- **Parent folder documentation**: [`../doc.md`](../doc.md)
+
+---
+
+*This documentation was automatically generated as part of a comprehensive repository documentation system.*

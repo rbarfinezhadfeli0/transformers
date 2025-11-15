@@ -1,0 +1,820 @@
+# Keyword Map for `src/transformers/models/__init__.py`
+
+## File Path and Links
+
+- **Original File**: `../../src/transformers/models/__init__.py`
+- **Documentation**: [`__init__.py_docs.md`](./__init__.py_docs.md)
+- **Parent Folder**: `src/transformers/models`
+
+## Keywords
+
+This file contains 383 identified keywords and concepts:
+
+
+### .
+
+- **`..utils`**: Python module import: ..utils
+  - [View in documentation](./__init__.py_docs.md#..utils)
+- **`..utils.import_utils`**: Python module import: ..utils.import_utils
+  - [View in documentation](./__init__.py_docs.md#..utils.import_utils)
+- **`.aimv2`**: Python module import: .aimv2
+  - [View in documentation](./__init__.py_docs.md#.aimv2)
+- **`.albert`**: Python module import: .albert
+  - [View in documentation](./__init__.py_docs.md#.albert)
+- **`.align`**: Python module import: .align
+  - [View in documentation](./__init__.py_docs.md#.align)
+- **`.altclip`**: Python module import: .altclip
+  - [View in documentation](./__init__.py_docs.md#.altclip)
+- **`.arcee`**: Python module import: .arcee
+  - [View in documentation](./__init__.py_docs.md#.arcee)
+- **`.aria`**: Python module import: .aria
+  - [View in documentation](./__init__.py_docs.md#.aria)
+- **`.audio_spectrogram_transformer`**: Python module import: .audio_spectrogram_transformer
+  - [View in documentation](./__init__.py_docs.md#.audio_spectrogram_transformer)
+- **`.audioflamingo3`**: Python module import: .audioflamingo3
+  - [View in documentation](./__init__.py_docs.md#.audioflamingo3)
+- **`.auto`**: Python module import: .auto
+  - [View in documentation](./__init__.py_docs.md#.auto)
+- **`.autoformer`**: Python module import: .autoformer
+  - [View in documentation](./__init__.py_docs.md#.autoformer)
+- **`.aya_vision`**: Python module import: .aya_vision
+  - [View in documentation](./__init__.py_docs.md#.aya_vision)
+- **`.bamba`**: Python module import: .bamba
+  - [View in documentation](./__init__.py_docs.md#.bamba)
+- **`.bark`**: Python module import: .bark
+  - [View in documentation](./__init__.py_docs.md#.bark)
+- **`.bart`**: Python module import: .bart
+  - [View in documentation](./__init__.py_docs.md#.bart)
+- **`.barthez`**: Python module import: .barthez
+  - [View in documentation](./__init__.py_docs.md#.barthez)
+- **`.bartpho`**: Python module import: .bartpho
+  - [View in documentation](./__init__.py_docs.md#.bartpho)
+- **`.beit`**: Python module import: .beit
+  - [View in documentation](./__init__.py_docs.md#.beit)
+- **`.bert`**: Python module import: .bert
+  - [View in documentation](./__init__.py_docs.md#.bert)
+- **`.bert_generation`**: Python module import: .bert_generation
+  - [View in documentation](./__init__.py_docs.md#.bert_generation)
+- **`.bert_japanese`**: Python module import: .bert_japanese
+  - [View in documentation](./__init__.py_docs.md#.bert_japanese)
+- **`.bertweet`**: Python module import: .bertweet
+  - [View in documentation](./__init__.py_docs.md#.bertweet)
+- **`.big_bird`**: Python module import: .big_bird
+  - [View in documentation](./__init__.py_docs.md#.big_bird)
+- **`.bigbird_pegasus`**: Python module import: .bigbird_pegasus
+  - [View in documentation](./__init__.py_docs.md#.bigbird_pegasus)
+- **`.biogpt`**: Python module import: .biogpt
+  - [View in documentation](./__init__.py_docs.md#.biogpt)
+- **`.bit`**: Python module import: .bit
+  - [View in documentation](./__init__.py_docs.md#.bit)
+- **`.bitnet`**: Python module import: .bitnet
+  - [View in documentation](./__init__.py_docs.md#.bitnet)
+- **`.blenderbot`**: Python module import: .blenderbot
+  - [View in documentation](./__init__.py_docs.md#.blenderbot)
+- **`.blenderbot_small`**: Python module import: .blenderbot_small
+  - [View in documentation](./__init__.py_docs.md#.blenderbot_small)
+- **`.blip`**: Python module import: .blip
+  - [View in documentation](./__init__.py_docs.md#.blip)
+- **`.blip_2`**: Python module import: .blip_2
+  - [View in documentation](./__init__.py_docs.md#.blip_2)
+- **`.bloom`**: Python module import: .bloom
+  - [View in documentation](./__init__.py_docs.md#.bloom)
+- **`.blt`**: Python module import: .blt
+  - [View in documentation](./__init__.py_docs.md#.blt)
+- **`.bridgetower`**: Python module import: .bridgetower
+  - [View in documentation](./__init__.py_docs.md#.bridgetower)
+- **`.bros`**: Python module import: .bros
+  - [View in documentation](./__init__.py_docs.md#.bros)
+- **`.byt5`**: Python module import: .byt5
+  - [View in documentation](./__init__.py_docs.md#.byt5)
+- **`.camembert`**: Python module import: .camembert
+  - [View in documentation](./__init__.py_docs.md#.camembert)
+- **`.canine`**: Python module import: .canine
+  - [View in documentation](./__init__.py_docs.md#.canine)
+- **`.chameleon`**: Python module import: .chameleon
+  - [View in documentation](./__init__.py_docs.md#.chameleon)
+- **`.chinese_clip`**: Python module import: .chinese_clip
+  - [View in documentation](./__init__.py_docs.md#.chinese_clip)
+- **`.clap`**: Python module import: .clap
+  - [View in documentation](./__init__.py_docs.md#.clap)
+- **`.clip`**: Python module import: .clip
+  - [View in documentation](./__init__.py_docs.md#.clip)
+- **`.clipseg`**: Python module import: .clipseg
+  - [View in documentation](./__init__.py_docs.md#.clipseg)
+- **`.clvp`**: Python module import: .clvp
+  - [View in documentation](./__init__.py_docs.md#.clvp)
+- **`.code_llama`**: Python module import: .code_llama
+  - [View in documentation](./__init__.py_docs.md#.code_llama)
+- **`.codegen`**: Python module import: .codegen
+  - [View in documentation](./__init__.py_docs.md#.codegen)
+- **`.cohere`**: Python module import: .cohere
+  - [View in documentation](./__init__.py_docs.md#.cohere)
+- **`.cohere2`**: Python module import: .cohere2
+  - [View in documentation](./__init__.py_docs.md#.cohere2)
+- **`.cohere2_vision`**: Python module import: .cohere2_vision
+  - [View in documentation](./__init__.py_docs.md#.cohere2_vision)
+- **`.colpali`**: Python module import: .colpali
+  - [View in documentation](./__init__.py_docs.md#.colpali)
+- **`.colqwen2`**: Python module import: .colqwen2
+  - [View in documentation](./__init__.py_docs.md#.colqwen2)
+- **`.conditional_detr`**: Python module import: .conditional_detr
+  - [View in documentation](./__init__.py_docs.md#.conditional_detr)
+- **`.convbert`**: Python module import: .convbert
+  - [View in documentation](./__init__.py_docs.md#.convbert)
+- **`.convnext`**: Python module import: .convnext
+  - [View in documentation](./__init__.py_docs.md#.convnext)
+- **`.convnextv2`**: Python module import: .convnextv2
+  - [View in documentation](./__init__.py_docs.md#.convnextv2)
+- **`.cpm`**: Python module import: .cpm
+  - [View in documentation](./__init__.py_docs.md#.cpm)
+- **`.cpmant`**: Python module import: .cpmant
+  - [View in documentation](./__init__.py_docs.md#.cpmant)
+- **`.csm`**: Python module import: .csm
+  - [View in documentation](./__init__.py_docs.md#.csm)
+- **`.ctrl`**: Python module import: .ctrl
+  - [View in documentation](./__init__.py_docs.md#.ctrl)
+- **`.cvt`**: Python module import: .cvt
+  - [View in documentation](./__init__.py_docs.md#.cvt)
+- **`.cwm`**: Python module import: .cwm
+  - [View in documentation](./__init__.py_docs.md#.cwm)
+- **`.d_fine`**: Python module import: .d_fine
+  - [View in documentation](./__init__.py_docs.md#.d_fine)
+- **`.dab_detr`**: Python module import: .dab_detr
+  - [View in documentation](./__init__.py_docs.md#.dab_detr)
+- **`.dac`**: Python module import: .dac
+  - [View in documentation](./__init__.py_docs.md#.dac)
+- **`.data2vec`**: Python module import: .data2vec
+  - [View in documentation](./__init__.py_docs.md#.data2vec)
+- **`.dbrx`**: Python module import: .dbrx
+  - [View in documentation](./__init__.py_docs.md#.dbrx)
+- **`.deberta`**: Python module import: .deberta
+  - [View in documentation](./__init__.py_docs.md#.deberta)
+- **`.deberta_v2`**: Python module import: .deberta_v2
+  - [View in documentation](./__init__.py_docs.md#.deberta_v2)
+- **`.decision_transformer`**: Python module import: .decision_transformer
+  - [View in documentation](./__init__.py_docs.md#.decision_transformer)
+- **`.deepseek_v2`**: Python module import: .deepseek_v2
+  - [View in documentation](./__init__.py_docs.md#.deepseek_v2)
+- **`.deepseek_v3`**: Python module import: .deepseek_v3
+  - [View in documentation](./__init__.py_docs.md#.deepseek_v3)
+- **`.deepseek_vl`**: Python module import: .deepseek_vl
+  - [View in documentation](./__init__.py_docs.md#.deepseek_vl)
+- **`.deepseek_vl_hybrid`**: Python module import: .deepseek_vl_hybrid
+  - [View in documentation](./__init__.py_docs.md#.deepseek_vl_hybrid)
+- **`.deformable_detr`**: Python module import: .deformable_detr
+  - [View in documentation](./__init__.py_docs.md#.deformable_detr)
+- **`.deit`**: Python module import: .deit
+  - [View in documentation](./__init__.py_docs.md#.deit)
+- **`.deprecated`**: Python module import: .deprecated
+  - [View in documentation](./__init__.py_docs.md#.deprecated)
+- **`.depth_anything`**: Python module import: .depth_anything
+  - [View in documentation](./__init__.py_docs.md#.depth_anything)
+- **`.depth_pro`**: Python module import: .depth_pro
+  - [View in documentation](./__init__.py_docs.md#.depth_pro)
+- **`.detr`**: Python module import: .detr
+  - [View in documentation](./__init__.py_docs.md#.detr)
+- **`.dia`**: Python module import: .dia
+  - [View in documentation](./__init__.py_docs.md#.dia)
+- **`.dialogpt`**: Python module import: .dialogpt
+  - [View in documentation](./__init__.py_docs.md#.dialogpt)
+- **`.diffllama`**: Python module import: .diffllama
+  - [View in documentation](./__init__.py_docs.md#.diffllama)
+- **`.dinat`**: Python module import: .dinat
+  - [View in documentation](./__init__.py_docs.md#.dinat)
+- **`.dinov2`**: Python module import: .dinov2
+  - [View in documentation](./__init__.py_docs.md#.dinov2)
+- **`.dinov2_with_registers`**: Python module import: .dinov2_with_registers
+  - [View in documentation](./__init__.py_docs.md#.dinov2_with_registers)
+- **`.dinov3_convnext`**: Python module import: .dinov3_convnext
+  - [View in documentation](./__init__.py_docs.md#.dinov3_convnext)
+- **`.dinov3_vit`**: Python module import: .dinov3_vit
+  - [View in documentation](./__init__.py_docs.md#.dinov3_vit)
+- **`.distilbert`**: Python module import: .distilbert
+  - [View in documentation](./__init__.py_docs.md#.distilbert)
+- **`.dit`**: Python module import: .dit
+  - [View in documentation](./__init__.py_docs.md#.dit)
+- **`.donut`**: Python module import: .donut
+  - [View in documentation](./__init__.py_docs.md#.donut)
+- **`.dots1`**: Python module import: .dots1
+  - [View in documentation](./__init__.py_docs.md#.dots1)
+- **`.dpr`**: Python module import: .dpr
+  - [View in documentation](./__init__.py_docs.md#.dpr)
+- **`.dpt`**: Python module import: .dpt
+  - [View in documentation](./__init__.py_docs.md#.dpt)
+- **`.edgetam`**: Python module import: .edgetam
+  - [View in documentation](./__init__.py_docs.md#.edgetam)
+- **`.edgetam_video`**: Python module import: .edgetam_video
+  - [View in documentation](./__init__.py_docs.md#.edgetam_video)
+- **`.efficientloftr`**: Python module import: .efficientloftr
+  - [View in documentation](./__init__.py_docs.md#.efficientloftr)
+- **`.efficientnet`**: Python module import: .efficientnet
+  - [View in documentation](./__init__.py_docs.md#.efficientnet)
+- **`.electra`**: Python module import: .electra
+  - [View in documentation](./__init__.py_docs.md#.electra)
+- **`.emu3`**: Python module import: .emu3
+  - [View in documentation](./__init__.py_docs.md#.emu3)
+- **`.encodec`**: Python module import: .encodec
+  - [View in documentation](./__init__.py_docs.md#.encodec)
+- **`.encoder_decoder`**: Python module import: .encoder_decoder
+  - [View in documentation](./__init__.py_docs.md#.encoder_decoder)
+- **`.ernie`**: Python module import: .ernie
+  - [View in documentation](./__init__.py_docs.md#.ernie)
+- **`.esm`**: Python module import: .esm
+  - [View in documentation](./__init__.py_docs.md#.esm)
+- **`.evolla`**: Python module import: .evolla
+  - [View in documentation](./__init__.py_docs.md#.evolla)
+- **`.exaone4`**: Python module import: .exaone4
+  - [View in documentation](./__init__.py_docs.md#.exaone4)
+- **`.falcon`**: Python module import: .falcon
+  - [View in documentation](./__init__.py_docs.md#.falcon)
+- **`.falcon_h1`**: Python module import: .falcon_h1
+  - [View in documentation](./__init__.py_docs.md#.falcon_h1)
+- **`.falcon_mamba`**: Python module import: .falcon_mamba
+  - [View in documentation](./__init__.py_docs.md#.falcon_mamba)
+- **`.fastspeech2_conformer`**: Python module import: .fastspeech2_conformer
+  - [View in documentation](./__init__.py_docs.md#.fastspeech2_conformer)
+- **`.flaubert`**: Python module import: .flaubert
+  - [View in documentation](./__init__.py_docs.md#.flaubert)
+- **`.flava`**: Python module import: .flava
+  - [View in documentation](./__init__.py_docs.md#.flava)
+- **`.flex_olmo`**: Python module import: .flex_olmo
+  - [View in documentation](./__init__.py_docs.md#.flex_olmo)
+- **`.florence2`**: Python module import: .florence2
+  - [View in documentation](./__init__.py_docs.md#.florence2)
+- **`.fnet`**: Python module import: .fnet
+  - [View in documentation](./__init__.py_docs.md#.fnet)
+- **`.focalnet`**: Python module import: .focalnet
+  - [View in documentation](./__init__.py_docs.md#.focalnet)
+- **`.fsmt`**: Python module import: .fsmt
+  - [View in documentation](./__init__.py_docs.md#.fsmt)
+- **`.funnel`**: Python module import: .funnel
+  - [View in documentation](./__init__.py_docs.md#.funnel)
+- **`.fuyu`**: Python module import: .fuyu
+  - [View in documentation](./__init__.py_docs.md#.fuyu)
+- **`.gemma`**: Python module import: .gemma
+  - [View in documentation](./__init__.py_docs.md#.gemma)
+- **`.gemma2`**: Python module import: .gemma2
+  - [View in documentation](./__init__.py_docs.md#.gemma2)
+- **`.gemma3`**: Python module import: .gemma3
+  - [View in documentation](./__init__.py_docs.md#.gemma3)
+- **`.gemma3n`**: Python module import: .gemma3n
+  - [View in documentation](./__init__.py_docs.md#.gemma3n)
+- **`.git`**: Python module import: .git
+  - [View in documentation](./__init__.py_docs.md#.git)
+- **`.glm`**: Python module import: .glm
+  - [View in documentation](./__init__.py_docs.md#.glm)
+- **`.glm4`**: Python module import: .glm4
+  - [View in documentation](./__init__.py_docs.md#.glm4)
+- **`.glpn`**: Python module import: .glpn
+  - [View in documentation](./__init__.py_docs.md#.glpn)
+- **`.got_ocr2`**: Python module import: .got_ocr2
+  - [View in documentation](./__init__.py_docs.md#.got_ocr2)
+- **`.gpt2`**: Python module import: .gpt2
+  - [View in documentation](./__init__.py_docs.md#.gpt2)
+- **`.gpt_bigcode`**: Python module import: .gpt_bigcode
+  - [View in documentation](./__init__.py_docs.md#.gpt_bigcode)
+- **`.gpt_neo`**: Python module import: .gpt_neo
+  - [View in documentation](./__init__.py_docs.md#.gpt_neo)
+- **`.gpt_neox`**: Python module import: .gpt_neox
+  - [View in documentation](./__init__.py_docs.md#.gpt_neox)
+- **`.gpt_neox_japanese`**: Python module import: .gpt_neox_japanese
+  - [View in documentation](./__init__.py_docs.md#.gpt_neox_japanese)
+- **`.gpt_oss`**: Python module import: .gpt_oss
+  - [View in documentation](./__init__.py_docs.md#.gpt_oss)
+- **`.gpt_sw3`**: Python module import: .gpt_sw3
+  - [View in documentation](./__init__.py_docs.md#.gpt_sw3)
+- **`.gptj`**: Python module import: .gptj
+  - [View in documentation](./__init__.py_docs.md#.gptj)
+- **`.granite`**: Python module import: .granite
+  - [View in documentation](./__init__.py_docs.md#.granite)
+- **`.granite_speech`**: Python module import: .granite_speech
+  - [View in documentation](./__init__.py_docs.md#.granite_speech)
+- **`.granitemoe`**: Python module import: .granitemoe
+  - [View in documentation](./__init__.py_docs.md#.granitemoe)
+- **`.granitemoehybrid`**: Python module import: .granitemoehybrid
+  - [View in documentation](./__init__.py_docs.md#.granitemoehybrid)
+- **`.granitemoeshared`**: Python module import: .granitemoeshared
+  - [View in documentation](./__init__.py_docs.md#.granitemoeshared)
+- **`.grounding_dino`**: Python module import: .grounding_dino
+  - [View in documentation](./__init__.py_docs.md#.grounding_dino)
+- **`.groupvit`**: Python module import: .groupvit
+  - [View in documentation](./__init__.py_docs.md#.groupvit)
+- **`.helium`**: Python module import: .helium
+  - [View in documentation](./__init__.py_docs.md#.helium)
+- **`.herbert`**: Python module import: .herbert
+  - [View in documentation](./__init__.py_docs.md#.herbert)
+- **`.hgnet_v2`**: Python module import: .hgnet_v2
+  - [View in documentation](./__init__.py_docs.md#.hgnet_v2)
+- **`.hiera`**: Python module import: .hiera
+  - [View in documentation](./__init__.py_docs.md#.hiera)
+- **`.hubert`**: Python module import: .hubert
+  - [View in documentation](./__init__.py_docs.md#.hubert)
+- **`.hunyuan_v1_dense`**: Python module import: .hunyuan_v1_dense
+  - [View in documentation](./__init__.py_docs.md#.hunyuan_v1_dense)
+- **`.hunyuan_v1_moe`**: Python module import: .hunyuan_v1_moe
+  - [View in documentation](./__init__.py_docs.md#.hunyuan_v1_moe)
+- **`.ibert`**: Python module import: .ibert
+  - [View in documentation](./__init__.py_docs.md#.ibert)
+- **`.idefics`**: Python module import: .idefics
+  - [View in documentation](./__init__.py_docs.md#.idefics)
+- **`.idefics2`**: Python module import: .idefics2
+  - [View in documentation](./__init__.py_docs.md#.idefics2)
+- **`.idefics3`**: Python module import: .idefics3
+  - [View in documentation](./__init__.py_docs.md#.idefics3)
+- **`.ijepa`**: Python module import: .ijepa
+  - [View in documentation](./__init__.py_docs.md#.ijepa)
+- **`.imagegpt`**: Python module import: .imagegpt
+  - [View in documentation](./__init__.py_docs.md#.imagegpt)
+- **`.informer`**: Python module import: .informer
+  - [View in documentation](./__init__.py_docs.md#.informer)
+- **`.instructblip`**: Python module import: .instructblip
+  - [View in documentation](./__init__.py_docs.md#.instructblip)
+- **`.instructblipvideo`**: Python module import: .instructblipvideo
+  - [View in documentation](./__init__.py_docs.md#.instructblipvideo)
+- **`.internvl`**: Python module import: .internvl
+  - [View in documentation](./__init__.py_docs.md#.internvl)
+- **`.jamba`**: Python module import: .jamba
+  - [View in documentation](./__init__.py_docs.md#.jamba)
+- **`.janus`**: Python module import: .janus
+  - [View in documentation](./__init__.py_docs.md#.janus)
+- **`.jetmoe`**: Python module import: .jetmoe
+  - [View in documentation](./__init__.py_docs.md#.jetmoe)
+- **`.kosmos2`**: Python module import: .kosmos2
+  - [View in documentation](./__init__.py_docs.md#.kosmos2)
+- **`.kyutai_speech_to_text`**: Python module import: .kyutai_speech_to_text
+  - [View in documentation](./__init__.py_docs.md#.kyutai_speech_to_text)
+- **`.layoutlm`**: Python module import: .layoutlm
+  - [View in documentation](./__init__.py_docs.md#.layoutlm)
+- **`.layoutlmv2`**: Python module import: .layoutlmv2
+  - [View in documentation](./__init__.py_docs.md#.layoutlmv2)
+- **`.layoutlmv3`**: Python module import: .layoutlmv3
+  - [View in documentation](./__init__.py_docs.md#.layoutlmv3)
+- **`.layoutxlm`**: Python module import: .layoutxlm
+  - [View in documentation](./__init__.py_docs.md#.layoutxlm)
+- **`.led`**: Python module import: .led
+  - [View in documentation](./__init__.py_docs.md#.led)
+- **`.levit`**: Python module import: .levit
+  - [View in documentation](./__init__.py_docs.md#.levit)
+- **`.lfm2`**: Python module import: .lfm2
+  - [View in documentation](./__init__.py_docs.md#.lfm2)
+- **`.lfm2_moe`**: Python module import: .lfm2_moe
+  - [View in documentation](./__init__.py_docs.md#.lfm2_moe)
+- **`.lfm2_vl`**: Python module import: .lfm2_vl
+  - [View in documentation](./__init__.py_docs.md#.lfm2_vl)
+- **`.lightglue`**: Python module import: .lightglue
+  - [View in documentation](./__init__.py_docs.md#.lightglue)
+- **`.lilt`**: Python module import: .lilt
+  - [View in documentation](./__init__.py_docs.md#.lilt)
+- **`.llama`**: Python module import: .llama
+  - [View in documentation](./__init__.py_docs.md#.llama)
+- **`.llama4`**: Python module import: .llama4
+  - [View in documentation](./__init__.py_docs.md#.llama4)
+- **`.llava`**: Python module import: .llava
+  - [View in documentation](./__init__.py_docs.md#.llava)
+- **`.llava_next`**: Python module import: .llava_next
+  - [View in documentation](./__init__.py_docs.md#.llava_next)
+- **`.llava_next_video`**: Python module import: .llava_next_video
+  - [View in documentation](./__init__.py_docs.md#.llava_next_video)
+- **`.llava_onevision`**: Python module import: .llava_onevision
+  - [View in documentation](./__init__.py_docs.md#.llava_onevision)
+- **`.longcat_flash`**: Python module import: .longcat_flash
+  - [View in documentation](./__init__.py_docs.md#.longcat_flash)
+- **`.longformer`**: Python module import: .longformer
+  - [View in documentation](./__init__.py_docs.md#.longformer)
+- **`.longt5`**: Python module import: .longt5
+  - [View in documentation](./__init__.py_docs.md#.longt5)
+- **`.luke`**: Python module import: .luke
+  - [View in documentation](./__init__.py_docs.md#.luke)
+- **`.lxmert`**: Python module import: .lxmert
+  - [View in documentation](./__init__.py_docs.md#.lxmert)
+- **`.m2m_100`**: Python module import: .m2m_100
+  - [View in documentation](./__init__.py_docs.md#.m2m_100)
+- **`.mamba`**: Python module import: .mamba
+  - [View in documentation](./__init__.py_docs.md#.mamba)
+- **`.mamba2`**: Python module import: .mamba2
+  - [View in documentation](./__init__.py_docs.md#.mamba2)
+- **`.marian`**: Python module import: .marian
+  - [View in documentation](./__init__.py_docs.md#.marian)
+- **`.markuplm`**: Python module import: .markuplm
+  - [View in documentation](./__init__.py_docs.md#.markuplm)
+- **`.mask2former`**: Python module import: .mask2former
+  - [View in documentation](./__init__.py_docs.md#.mask2former)
+- **`.maskformer`**: Python module import: .maskformer
+  - [View in documentation](./__init__.py_docs.md#.maskformer)
+- **`.mbart`**: Python module import: .mbart
+  - [View in documentation](./__init__.py_docs.md#.mbart)
+- **`.mbart50`**: Python module import: .mbart50
+  - [View in documentation](./__init__.py_docs.md#.mbart50)
+- **`.megatron_bert`**: Python module import: .megatron_bert
+  - [View in documentation](./__init__.py_docs.md#.megatron_bert)
+- **`.megatron_gpt2`**: Python module import: .megatron_gpt2
+  - [View in documentation](./__init__.py_docs.md#.megatron_gpt2)
+- **`.mgp_str`**: Python module import: .mgp_str
+  - [View in documentation](./__init__.py_docs.md#.mgp_str)
+- **`.mimi`**: Python module import: .mimi
+  - [View in documentation](./__init__.py_docs.md#.mimi)
+- **`.minimax`**: Python module import: .minimax
+  - [View in documentation](./__init__.py_docs.md#.minimax)
+- **`.ministral`**: Python module import: .ministral
+  - [View in documentation](./__init__.py_docs.md#.ministral)
+- **`.mistral`**: Python module import: .mistral
+  - [View in documentation](./__init__.py_docs.md#.mistral)
+- **`.mistral3`**: Python module import: .mistral3
+  - [View in documentation](./__init__.py_docs.md#.mistral3)
+- **`.mixtral`**: Python module import: .mixtral
+  - [View in documentation](./__init__.py_docs.md#.mixtral)
+- **`.mlcd`**: Python module import: .mlcd
+  - [View in documentation](./__init__.py_docs.md#.mlcd)
+- **`.mllama`**: Python module import: .mllama
+  - [View in documentation](./__init__.py_docs.md#.mllama)
+- **`.mluke`**: Python module import: .mluke
+  - [View in documentation](./__init__.py_docs.md#.mluke)
+- **`.mobilebert`**: Python module import: .mobilebert
+  - [View in documentation](./__init__.py_docs.md#.mobilebert)
+- **`.mobilenet_v1`**: Python module import: .mobilenet_v1
+  - [View in documentation](./__init__.py_docs.md#.mobilenet_v1)
+- **`.mobilenet_v2`**: Python module import: .mobilenet_v2
+  - [View in documentation](./__init__.py_docs.md#.mobilenet_v2)
+- **`.mobilevit`**: Python module import: .mobilevit
+  - [View in documentation](./__init__.py_docs.md#.mobilevit)
+- **`.mobilevitv2`**: Python module import: .mobilevitv2
+  - [View in documentation](./__init__.py_docs.md#.mobilevitv2)
+- **`.modernbert`**: Python module import: .modernbert
+  - [View in documentation](./__init__.py_docs.md#.modernbert)
+- **`.modernbert_decoder`**: Python module import: .modernbert_decoder
+  - [View in documentation](./__init__.py_docs.md#.modernbert_decoder)
+- **`.moonshine`**: Python module import: .moonshine
+  - [View in documentation](./__init__.py_docs.md#.moonshine)
+- **`.moshi`**: Python module import: .moshi
+  - [View in documentation](./__init__.py_docs.md#.moshi)
+- **`.mpnet`**: Python module import: .mpnet
+  - [View in documentation](./__init__.py_docs.md#.mpnet)
+- **`.mpt`**: Python module import: .mpt
+  - [View in documentation](./__init__.py_docs.md#.mpt)
+- **`.mra`**: Python module import: .mra
+  - [View in documentation](./__init__.py_docs.md#.mra)
+- **`.mt5`**: Python module import: .mt5
+  - [View in documentation](./__init__.py_docs.md#.mt5)
+- **`.musicgen`**: Python module import: .musicgen
+  - [View in documentation](./__init__.py_docs.md#.musicgen)
+- **`.musicgen_melody`**: Python module import: .musicgen_melody
+  - [View in documentation](./__init__.py_docs.md#.musicgen_melody)
+- **`.mvp`**: Python module import: .mvp
+  - [View in documentation](./__init__.py_docs.md#.mvp)
+- **`.myt5`**: Python module import: .myt5
+  - [View in documentation](./__init__.py_docs.md#.myt5)
+- **`.nemotron`**: Python module import: .nemotron
+  - [View in documentation](./__init__.py_docs.md#.nemotron)
+- **`.nllb`**: Python module import: .nllb
+  - [View in documentation](./__init__.py_docs.md#.nllb)
+- **`.nllb_moe`**: Python module import: .nllb_moe
+  - [View in documentation](./__init__.py_docs.md#.nllb_moe)
+- **`.nougat`**: Python module import: .nougat
+  - [View in documentation](./__init__.py_docs.md#.nougat)
+- **`.nystromformer`**: Python module import: .nystromformer
+  - [View in documentation](./__init__.py_docs.md#.nystromformer)
+- **`.olmo`**: Python module import: .olmo
+  - [View in documentation](./__init__.py_docs.md#.olmo)
+- **`.olmo2`**: Python module import: .olmo2
+  - [View in documentation](./__init__.py_docs.md#.olmo2)
+- **`.olmo3`**: Python module import: .olmo3
+  - [View in documentation](./__init__.py_docs.md#.olmo3)
+- **`.olmoe`**: Python module import: .olmoe
+  - [View in documentation](./__init__.py_docs.md#.olmoe)
+- **`.omdet_turbo`**: Python module import: .omdet_turbo
+  - [View in documentation](./__init__.py_docs.md#.omdet_turbo)
+- **`.oneformer`**: Python module import: .oneformer
+  - [View in documentation](./__init__.py_docs.md#.oneformer)
+- **`.openai`**: Python module import: .openai
+  - [View in documentation](./__init__.py_docs.md#.openai)
+- **`.opt`**: Python module import: .opt
+  - [View in documentation](./__init__.py_docs.md#.opt)
+- **`.ovis2`**: Python module import: .ovis2
+  - [View in documentation](./__init__.py_docs.md#.ovis2)
+- **`.owlv2`**: Python module import: .owlv2
+  - [View in documentation](./__init__.py_docs.md#.owlv2)
+- **`.owlvit`**: Python module import: .owlvit
+  - [View in documentation](./__init__.py_docs.md#.owlvit)
+- **`.paligemma`**: Python module import: .paligemma
+  - [View in documentation](./__init__.py_docs.md#.paligemma)
+- **`.parakeet`**: Python module import: .parakeet
+  - [View in documentation](./__init__.py_docs.md#.parakeet)
+- **`.patchtsmixer`**: Python module import: .patchtsmixer
+  - [View in documentation](./__init__.py_docs.md#.patchtsmixer)
+- **`.patchtst`**: Python module import: .patchtst
+  - [View in documentation](./__init__.py_docs.md#.patchtst)
+- **`.pegasus`**: Python module import: .pegasus
+  - [View in documentation](./__init__.py_docs.md#.pegasus)
+- **`.pegasus_x`**: Python module import: .pegasus_x
+  - [View in documentation](./__init__.py_docs.md#.pegasus_x)
+- **`.perceiver`**: Python module import: .perceiver
+  - [View in documentation](./__init__.py_docs.md#.perceiver)
+- **`.perception_lm`**: Python module import: .perception_lm
+  - [View in documentation](./__init__.py_docs.md#.perception_lm)
+- **`.persimmon`**: Python module import: .persimmon
+  - [View in documentation](./__init__.py_docs.md#.persimmon)
+- **`.phi`**: Python module import: .phi
+  - [View in documentation](./__init__.py_docs.md#.phi)
+- **`.phi3`**: Python module import: .phi3
+  - [View in documentation](./__init__.py_docs.md#.phi3)
+- **`.phi4_multimodal`**: Python module import: .phi4_multimodal
+  - [View in documentation](./__init__.py_docs.md#.phi4_multimodal)
+- **`.phimoe`**: Python module import: .phimoe
+  - [View in documentation](./__init__.py_docs.md#.phimoe)
+- **`.phobert`**: Python module import: .phobert
+  - [View in documentation](./__init__.py_docs.md#.phobert)
+- **`.pix2struct`**: Python module import: .pix2struct
+  - [View in documentation](./__init__.py_docs.md#.pix2struct)
+- **`.pixtral`**: Python module import: .pixtral
+  - [View in documentation](./__init__.py_docs.md#.pixtral)
+- **`.plbart`**: Python module import: .plbart
+  - [View in documentation](./__init__.py_docs.md#.plbart)
+- **`.poolformer`**: Python module import: .poolformer
+  - [View in documentation](./__init__.py_docs.md#.poolformer)
+- **`.pop2piano`**: Python module import: .pop2piano
+  - [View in documentation](./__init__.py_docs.md#.pop2piano)
+- **`.prompt_depth_anything`**: Python module import: .prompt_depth_anything
+  - [View in documentation](./__init__.py_docs.md#.prompt_depth_anything)
+- **`.prophetnet`**: Python module import: .prophetnet
+  - [View in documentation](./__init__.py_docs.md#.prophetnet)
+- **`.pvt`**: Python module import: .pvt
+  - [View in documentation](./__init__.py_docs.md#.pvt)
+- **`.pvt_v2`**: Python module import: .pvt_v2
+  - [View in documentation](./__init__.py_docs.md#.pvt_v2)
+- **`.qwen2`**: Python module import: .qwen2
+  - [View in documentation](./__init__.py_docs.md#.qwen2)
+- **`.qwen2_5_omni`**: Python module import: .qwen2_5_omni
+  - [View in documentation](./__init__.py_docs.md#.qwen2_5_omni)
+- **`.qwen2_5_vl`**: Python module import: .qwen2_5_vl
+  - [View in documentation](./__init__.py_docs.md#.qwen2_5_vl)
+- **`.qwen2_audio`**: Python module import: .qwen2_audio
+  - [View in documentation](./__init__.py_docs.md#.qwen2_audio)
+- **`.qwen2_moe`**: Python module import: .qwen2_moe
+  - [View in documentation](./__init__.py_docs.md#.qwen2_moe)
+- **`.qwen2_vl`**: Python module import: .qwen2_vl
+  - [View in documentation](./__init__.py_docs.md#.qwen2_vl)
+- **`.qwen3`**: Python module import: .qwen3
+  - [View in documentation](./__init__.py_docs.md#.qwen3)
+- **`.qwen3_moe`**: Python module import: .qwen3_moe
+  - [View in documentation](./__init__.py_docs.md#.qwen3_moe)
+- **`.qwen3_next`**: Python module import: .qwen3_next
+  - [View in documentation](./__init__.py_docs.md#.qwen3_next)
+- **`.qwen3_omni_moe`**: Python module import: .qwen3_omni_moe
+  - [View in documentation](./__init__.py_docs.md#.qwen3_omni_moe)
+- **`.qwen3_vl`**: Python module import: .qwen3_vl
+  - [View in documentation](./__init__.py_docs.md#.qwen3_vl)
+- **`.qwen3_vl_moe`**: Python module import: .qwen3_vl_moe
+  - [View in documentation](./__init__.py_docs.md#.qwen3_vl_moe)
+- **`.rag`**: Python module import: .rag
+  - [View in documentation](./__init__.py_docs.md#.rag)
+- **`.recurrent_gemma`**: Python module import: .recurrent_gemma
+  - [View in documentation](./__init__.py_docs.md#.recurrent_gemma)
+- **`.reformer`**: Python module import: .reformer
+  - [View in documentation](./__init__.py_docs.md#.reformer)
+- **`.regnet`**: Python module import: .regnet
+  - [View in documentation](./__init__.py_docs.md#.regnet)
+- **`.rembert`**: Python module import: .rembert
+  - [View in documentation](./__init__.py_docs.md#.rembert)
+- **`.resnet`**: Python module import: .resnet
+  - [View in documentation](./__init__.py_docs.md#.resnet)
+- **`.roberta`**: Python module import: .roberta
+  - [View in documentation](./__init__.py_docs.md#.roberta)
+- **`.roberta_prelayernorm`**: Python module import: .roberta_prelayernorm
+  - [View in documentation](./__init__.py_docs.md#.roberta_prelayernorm)
+- **`.roc_bert`**: Python module import: .roc_bert
+  - [View in documentation](./__init__.py_docs.md#.roc_bert)
+- **`.roformer`**: Python module import: .roformer
+  - [View in documentation](./__init__.py_docs.md#.roformer)
+- **`.rt_detr`**: Python module import: .rt_detr
+  - [View in documentation](./__init__.py_docs.md#.rt_detr)
+- **`.rt_detr_v2`**: Python module import: .rt_detr_v2
+  - [View in documentation](./__init__.py_docs.md#.rt_detr_v2)
+- **`.rwkv`**: Python module import: .rwkv
+  - [View in documentation](./__init__.py_docs.md#.rwkv)
+- **`.sam`**: Python module import: .sam
+  - [View in documentation](./__init__.py_docs.md#.sam)
+- **`.sam2`**: Python module import: .sam2
+  - [View in documentation](./__init__.py_docs.md#.sam2)
+- **`.sam2_video`**: Python module import: .sam2_video
+  - [View in documentation](./__init__.py_docs.md#.sam2_video)
+- **`.sam_hq`**: Python module import: .sam_hq
+  - [View in documentation](./__init__.py_docs.md#.sam_hq)
+- **`.seamless_m4t`**: Python module import: .seamless_m4t
+  - [View in documentation](./__init__.py_docs.md#.seamless_m4t)
+- **`.seamless_m4t_v2`**: Python module import: .seamless_m4t_v2
+  - [View in documentation](./__init__.py_docs.md#.seamless_m4t_v2)
+- **`.seed_oss`**: Python module import: .seed_oss
+  - [View in documentation](./__init__.py_docs.md#.seed_oss)
+- **`.segformer`**: Python module import: .segformer
+  - [View in documentation](./__init__.py_docs.md#.segformer)
+- **`.seggpt`**: Python module import: .seggpt
+  - [View in documentation](./__init__.py_docs.md#.seggpt)
+- **`.sew`**: Python module import: .sew
+  - [View in documentation](./__init__.py_docs.md#.sew)
+- **`.sew_d`**: Python module import: .sew_d
+  - [View in documentation](./__init__.py_docs.md#.sew_d)
+- **`.shieldgemma2`**: Python module import: .shieldgemma2
+  - [View in documentation](./__init__.py_docs.md#.shieldgemma2)
+- **`.siglip`**: Python module import: .siglip
+  - [View in documentation](./__init__.py_docs.md#.siglip)
+- **`.siglip2`**: Python module import: .siglip2
+  - [View in documentation](./__init__.py_docs.md#.siglip2)
+- **`.smolvlm`**: Python module import: .smolvlm
+  - [View in documentation](./__init__.py_docs.md#.smolvlm)
+- **`.speech_encoder_decoder`**: Python module import: .speech_encoder_decoder
+  - [View in documentation](./__init__.py_docs.md#.speech_encoder_decoder)
+- **`.speech_to_text`**: Python module import: .speech_to_text
+  - [View in documentation](./__init__.py_docs.md#.speech_to_text)
+- **`.speecht5`**: Python module import: .speecht5
+  - [View in documentation](./__init__.py_docs.md#.speecht5)
+- **`.splinter`**: Python module import: .splinter
+  - [View in documentation](./__init__.py_docs.md#.splinter)
+- **`.squeezebert`**: Python module import: .squeezebert
+  - [View in documentation](./__init__.py_docs.md#.squeezebert)
+- **`.stablelm`**: Python module import: .stablelm
+  - [View in documentation](./__init__.py_docs.md#.stablelm)
+- **`.starcoder2`**: Python module import: .starcoder2
+  - [View in documentation](./__init__.py_docs.md#.starcoder2)
+- **`.superglue`**: Python module import: .superglue
+  - [View in documentation](./__init__.py_docs.md#.superglue)
+- **`.superpoint`**: Python module import: .superpoint
+  - [View in documentation](./__init__.py_docs.md#.superpoint)
+- **`.swiftformer`**: Python module import: .swiftformer
+  - [View in documentation](./__init__.py_docs.md#.swiftformer)
+- **`.swin`**: Python module import: .swin
+  - [View in documentation](./__init__.py_docs.md#.swin)
+- **`.swin2sr`**: Python module import: .swin2sr
+  - [View in documentation](./__init__.py_docs.md#.swin2sr)
+- **`.swinv2`**: Python module import: .swinv2
+  - [View in documentation](./__init__.py_docs.md#.swinv2)
+- **`.switch_transformers`**: Python module import: .switch_transformers
+  - [View in documentation](./__init__.py_docs.md#.switch_transformers)
+- **`.t5`**: Python module import: .t5
+  - [View in documentation](./__init__.py_docs.md#.t5)
+- **`.t5gemma`**: Python module import: .t5gemma
+  - [View in documentation](./__init__.py_docs.md#.t5gemma)
+- **`.table_transformer`**: Python module import: .table_transformer
+  - [View in documentation](./__init__.py_docs.md#.table_transformer)
+- **`.tapas`**: Python module import: .tapas
+  - [View in documentation](./__init__.py_docs.md#.tapas)
+- **`.textnet`**: Python module import: .textnet
+  - [View in documentation](./__init__.py_docs.md#.textnet)
+- **`.time_series_transformer`**: Python module import: .time_series_transformer
+  - [View in documentation](./__init__.py_docs.md#.time_series_transformer)
+- **`.timesfm`**: Python module import: .timesfm
+  - [View in documentation](./__init__.py_docs.md#.timesfm)
+- **`.timesformer`**: Python module import: .timesformer
+  - [View in documentation](./__init__.py_docs.md#.timesformer)
+- **`.timm_backbone`**: Python module import: .timm_backbone
+  - [View in documentation](./__init__.py_docs.md#.timm_backbone)
+- **`.timm_wrapper`**: Python module import: .timm_wrapper
+  - [View in documentation](./__init__.py_docs.md#.timm_wrapper)
+- **`.trocr`**: Python module import: .trocr
+  - [View in documentation](./__init__.py_docs.md#.trocr)
+- **`.tvp`**: Python module import: .tvp
+  - [View in documentation](./__init__.py_docs.md#.tvp)
+- **`.udop`**: Python module import: .udop
+  - [View in documentation](./__init__.py_docs.md#.udop)
+- **`.umt5`**: Python module import: .umt5
+  - [View in documentation](./__init__.py_docs.md#.umt5)
+- **`.unispeech`**: Python module import: .unispeech
+  - [View in documentation](./__init__.py_docs.md#.unispeech)
+- **`.unispeech_sat`**: Python module import: .unispeech_sat
+  - [View in documentation](./__init__.py_docs.md#.unispeech_sat)
+- **`.univnet`**: Python module import: .univnet
+  - [View in documentation](./__init__.py_docs.md#.univnet)
+- **`.upernet`**: Python module import: .upernet
+  - [View in documentation](./__init__.py_docs.md#.upernet)
+- **`.vaultgemma`**: Python module import: .vaultgemma
+  - [View in documentation](./__init__.py_docs.md#.vaultgemma)
+- **`.video_llama_3`**: Python module import: .video_llama_3
+  - [View in documentation](./__init__.py_docs.md#.video_llama_3)
+- **`.video_llava`**: Python module import: .video_llava
+  - [View in documentation](./__init__.py_docs.md#.video_llava)
+- **`.videomae`**: Python module import: .videomae
+  - [View in documentation](./__init__.py_docs.md#.videomae)
+- **`.vilt`**: Python module import: .vilt
+  - [View in documentation](./__init__.py_docs.md#.vilt)
+- **`.vipllava`**: Python module import: .vipllava
+  - [View in documentation](./__init__.py_docs.md#.vipllava)
+- **`.vision_encoder_decoder`**: Python module import: .vision_encoder_decoder
+  - [View in documentation](./__init__.py_docs.md#.vision_encoder_decoder)
+- **`.vision_text_dual_encoder`**: Python module import: .vision_text_dual_encoder
+  - [View in documentation](./__init__.py_docs.md#.vision_text_dual_encoder)
+- **`.visual_bert`**: Python module import: .visual_bert
+  - [View in documentation](./__init__.py_docs.md#.visual_bert)
+- **`.vit`**: Python module import: .vit
+  - [View in documentation](./__init__.py_docs.md#.vit)
+- **`.vit_mae`**: Python module import: .vit_mae
+  - [View in documentation](./__init__.py_docs.md#.vit_mae)
+- **`.vit_msn`**: Python module import: .vit_msn
+  - [View in documentation](./__init__.py_docs.md#.vit_msn)
+- **`.vitdet`**: Python module import: .vitdet
+  - [View in documentation](./__init__.py_docs.md#.vitdet)
+- **`.vitmatte`**: Python module import: .vitmatte
+  - [View in documentation](./__init__.py_docs.md#.vitmatte)
+- **`.vitpose`**: Python module import: .vitpose
+  - [View in documentation](./__init__.py_docs.md#.vitpose)
+- **`.vitpose_backbone`**: Python module import: .vitpose_backbone
+  - [View in documentation](./__init__.py_docs.md#.vitpose_backbone)
+- **`.vits`**: Python module import: .vits
+  - [View in documentation](./__init__.py_docs.md#.vits)
+- **`.vivit`**: Python module import: .vivit
+  - [View in documentation](./__init__.py_docs.md#.vivit)
+- **`.vjepa2`**: Python module import: .vjepa2
+  - [View in documentation](./__init__.py_docs.md#.vjepa2)
+- **`.voxtral`**: Python module import: .voxtral
+  - [View in documentation](./__init__.py_docs.md#.voxtral)
+- **`.wav2vec2`**: Python module import: .wav2vec2
+  - [View in documentation](./__init__.py_docs.md#.wav2vec2)
+- **`.wav2vec2_bert`**: Python module import: .wav2vec2_bert
+  - [View in documentation](./__init__.py_docs.md#.wav2vec2_bert)
+- **`.wav2vec2_conformer`**: Python module import: .wav2vec2_conformer
+  - [View in documentation](./__init__.py_docs.md#.wav2vec2_conformer)
+- **`.wav2vec2_phoneme`**: Python module import: .wav2vec2_phoneme
+  - [View in documentation](./__init__.py_docs.md#.wav2vec2_phoneme)
+- **`.wav2vec2_with_lm`**: Python module import: .wav2vec2_with_lm
+  - [View in documentation](./__init__.py_docs.md#.wav2vec2_with_lm)
+- **`.wavlm`**: Python module import: .wavlm
+  - [View in documentation](./__init__.py_docs.md#.wavlm)
+- **`.whisper`**: Python module import: .whisper
+  - [View in documentation](./__init__.py_docs.md#.whisper)
+- **`.x_clip`**: Python module import: .x_clip
+  - [View in documentation](./__init__.py_docs.md#.x_clip)
+- **`.xcodec`**: Python module import: .xcodec
+  - [View in documentation](./__init__.py_docs.md#.xcodec)
+- **`.xglm`**: Python module import: .xglm
+  - [View in documentation](./__init__.py_docs.md#.xglm)
+- **`.xlm`**: Python module import: .xlm
+  - [View in documentation](./__init__.py_docs.md#.xlm)
+- **`.xlm_roberta`**: Python module import: .xlm_roberta
+  - [View in documentation](./__init__.py_docs.md#.xlm_roberta)
+- **`.xlm_roberta_xl`**: Python module import: .xlm_roberta_xl
+  - [View in documentation](./__init__.py_docs.md#.xlm_roberta_xl)
+- **`.xlnet`**: Python module import: .xlnet
+  - [View in documentation](./__init__.py_docs.md#.xlnet)
+- **`.xlstm`**: Python module import: .xlstm
+  - [View in documentation](./__init__.py_docs.md#.xlstm)
+- **`.xmod`**: Python module import: .xmod
+  - [View in documentation](./__init__.py_docs.md#.xmod)
+- **`.yolos`**: Python module import: .yolos
+  - [View in documentation](./__init__.py_docs.md#.yolos)
+- **`.yoso`**: Python module import: .yoso
+  - [View in documentation](./__init__.py_docs.md#.yoso)
+- **`.zamba`**: Python module import: .zamba
+  - [View in documentation](./__init__.py_docs.md#.zamba)
+- **`.zamba2`**: Python module import: .zamba2
+  - [View in documentation](./__init__.py_docs.md#.zamba2)
+- **`.zoedepth`**: Python module import: .zoedepth
+  - [View in documentation](./__init__.py_docs.md#.zoedepth)
+
+### _
+
+- **`_LazyModule`**: Python module import: _LazyModule
+  - [View in documentation](./__init__.py_docs.md#_lazymodule)
+
+### D
+
+- **`define_import_structure`**: Python module import: define_import_structure
+  - [View in documentation](./__init__.py_docs.md#define_import_structure)
+
+### S
+
+- **`sys`**: Python module import: sys
+  - [View in documentation](./__init__.py_docs.md#sys)
+
+### T
+
+- **`TYPE_CHECKING`**: Python module import: TYPE_CHECKING
+  - [View in documentation](./__init__.py_docs.md#type_checking)
+- **`typing`**: Python module import: typing
+  - [View in documentation](./__init__.py_docs.md#typing)
+
+### U
+
+- **`URL`**: Referenced URL: http://www.apache.org/licenses/LICENSE-2.0
+  - [View in documentation](./__init__.py_docs.md#url)
+
+
+## File Type Keywords
+
+- **Extension**: `.py`
+- **Category**: Python Source Code
+- **Location**: `src/transformers/models`
+
+## Keyword → Section Map
+
+Links to relevant sections in the documentation:
+
+- [File Metadata](./__init__.py_docs.md#file-metadata)
+- [Original Source](./__init__.py_docs.md#original-source)
+- [High-Level Overview](./__init__.py_docs.md#high-level-overview)
+- [Detailed Walkthrough](./__init__.py_docs.md#detailed-walkthrough)
+- [Design & Architecture](./__init__.py_docs.md#design--architecture)
+- [Performance & Complexity](./__init__.py_docs.md#performance--complexity)
+- [Security & Safety](./__init__.py_docs.md#security--safety-considerations)
+- [Testing & Usage](./__init__.py_docs.md#testing--usage-notes)
+
+---
+
+*This keyword index was automatically generated as part of a comprehensive repository documentation system.*

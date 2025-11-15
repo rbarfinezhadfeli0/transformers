@@ -1,0 +1,227 @@
+# Keyword Map for `tests/models/wav2vec2_bert/test_modeling_wav2vec2_bert.py`
+
+## File Path and Links
+
+- **Original File**: `../../tests/models/wav2vec2_bert/test_modeling_wav2vec2_bert.py`
+- **Documentation**: [`test_modeling_wav2vec2_bert.py_docs.md`](./test_modeling_wav2vec2_bert.py_docs.md)
+- **Parent Folder**: `tests/models/wav2vec2_bert`
+
+## Keywords
+
+This file contains 79 identified keywords and concepts:
+
+
+### .
+
+- **`...test_configuration_common`**: Python module import: ...test_configuration_common
+  - [View in documentation](./test_modeling_wav2vec2_bert.py_docs.md#...test_configuration_common)
+- **`...test_modeling_common`**: Python module import: ...test_modeling_common
+  - [View in documentation](./test_modeling_wav2vec2_bert.py_docs.md#...test_modeling_common)
+- **`...test_pipeline_mixin`**: Python module import: ...test_pipeline_mixin
+  - [View in documentation](./test_modeling_wav2vec2_bert.py_docs.md#...test_pipeline_mixin)
+
+### _
+
+- **`__init__`**: Python function: __init__
+  - [View in documentation](./test_modeling_wav2vec2_bert.py_docs.md#__init__)
+- **`_load_datasamples`**: Python function: _load_datasamples
+  - [View in documentation](./test_modeling_wav2vec2_bert.py_docs.md#_load_datasamples)
+- **`_mock_init_weights`**: Python function: _mock_init_weights
+  - [View in documentation](./test_modeling_wav2vec2_bert.py_docs.md#_mock_init_weights)
+- **`_sample_negative_indices`**: Python module import: _sample_negative_indices
+  - [View in documentation](./test_modeling_wav2vec2_bert.py_docs.md#_sample_negative_indices)
+
+### C
+
+- **`check_ctc_loss`**: Python function: check_ctc_loss
+  - [View in documentation](./test_modeling_wav2vec2_bert.py_docs.md#check_ctc_loss)
+- **`check_ctc_training`**: Python function: check_ctc_training
+  - [View in documentation](./test_modeling_wav2vec2_bert.py_docs.md#check_ctc_training)
+- **`check_labels_out_of_vocab`**: Python function: check_labels_out_of_vocab
+  - [View in documentation](./test_modeling_wav2vec2_bert.py_docs.md#check_labels_out_of_vocab)
+- **`check_seq_classifier_loss`**: Python function: check_seq_classifier_loss
+  - [View in documentation](./test_modeling_wav2vec2_bert.py_docs.md#check_seq_classifier_loss)
+- **`check_seq_classifier_training`**: Python function: check_seq_classifier_training
+  - [View in documentation](./test_modeling_wav2vec2_bert.py_docs.md#check_seq_classifier_training)
+- **`check_xvector_training`**: Python function: check_xvector_training
+  - [View in documentation](./test_modeling_wav2vec2_bert.py_docs.md#check_xvector_training)
+- **`ConfigTester`**: Python module import: ConfigTester
+  - [View in documentation](./test_modeling_wav2vec2_bert.py_docs.md#configtester)
+- **`create_and_check_model`**: Python function: create_and_check_model
+  - [View in documentation](./test_modeling_wav2vec2_bert.py_docs.md#create_and_check_model)
+- **`create_and_check_model_float16`**: Python function: create_and_check_model_float16
+  - [View in documentation](./test_modeling_wav2vec2_bert.py_docs.md#create_and_check_model_float16)
+- **`create_and_check_model_with_adapter`**: Python function: create_and_check_model_with_adapter
+  - [View in documentation](./test_modeling_wav2vec2_bert.py_docs.md#create_and_check_model_with_adapter)
+- **`create_and_check_model_with_adapter_for_ctc`**: Python function: create_and_check_model_with_adapter_for_ctc
+  - [View in documentation](./test_modeling_wav2vec2_bert.py_docs.md#create_and_check_model_with_adapter_for_ctc)
+- **`create_and_check_model_with_adapter_proj_dim`**: Python function: create_and_check_model_with_adapter_proj_dim
+  - [View in documentation](./test_modeling_wav2vec2_bert.py_docs.md#create_and_check_model_with_adapter_proj_dim)
+- **`create_and_check_model_with_intermediate_ffn_before_adapter`**: Python function: create_and_check_model_with_intermediate_ffn_before_adapter
+  - [View in documentation](./test_modeling_wav2vec2_bert.py_docs.md#create_and_check_model_with_intermediate_ffn_before_adapter)
+
+### D
+
+- **`datasets`**: Python module import: datasets
+  - [View in documentation](./test_modeling_wav2vec2_bert.py_docs.md#datasets)
+
+### G
+
+- **`get_config`**: Python function: get_config
+  - [View in documentation](./test_modeling_wav2vec2_bert.py_docs.md#get_config)
+
+### L
+
+- **`load_dataset`**: Python module import: load_dataset
+  - [View in documentation](./test_modeling_wav2vec2_bert.py_docs.md#load_dataset)
+
+### P
+
+- **`PipelineTesterMixin`**: Python module import: PipelineTesterMixin
+  - [View in documentation](./test_modeling_wav2vec2_bert.py_docs.md#pipelinetestermixin)
+- **`prepare_config_and_inputs`**: Python function: prepare_config_and_inputs
+  - [View in documentation](./test_modeling_wav2vec2_bert.py_docs.md#prepare_config_and_inputs)
+- **`prepare_config_and_inputs_for_common`**: Python function: prepare_config_and_inputs_for_common
+  - [View in documentation](./test_modeling_wav2vec2_bert.py_docs.md#prepare_config_and_inputs_for_common)
+
+### S
+
+- **`setUp`**: Python function: setUp
+  - [View in documentation](./test_modeling_wav2vec2_bert.py_docs.md#setup)
+
+### T
+
+- **`tempfile`**: Python module import: tempfile
+  - [View in documentation](./test_modeling_wav2vec2_bert.py_docs.md#tempfile)
+- **`test_batching_equivalence`**: Python function: test_batching_equivalence
+  - [View in documentation](./test_modeling_wav2vec2_bert.py_docs.md#test_batching_equivalence)
+- **`test_compute_mask_indices`**: Python function: test_compute_mask_indices
+  - [View in documentation](./test_modeling_wav2vec2_bert.py_docs.md#test_compute_mask_indices)
+- **`test_compute_mask_indices_attn_mask_overlap`**: Python function: test_compute_mask_indices_attn_mask_overlap
+  - [View in documentation](./test_modeling_wav2vec2_bert.py_docs.md#test_compute_mask_indices_attn_mask_overlap)
+- **`test_compute_mask_indices_low_prob`**: Python function: test_compute_mask_indices_low_prob
+  - [View in documentation](./test_modeling_wav2vec2_bert.py_docs.md#test_compute_mask_indices_low_prob)
+- **`test_compute_mask_indices_overlap`**: Python function: test_compute_mask_indices_overlap
+  - [View in documentation](./test_modeling_wav2vec2_bert.py_docs.md#test_compute_mask_indices_overlap)
+- **`test_compute_mask_indices_short_audio`**: Python function: test_compute_mask_indices_short_audio
+  - [View in documentation](./test_modeling_wav2vec2_bert.py_docs.md#test_compute_mask_indices_short_audio)
+- **`test_compute_perplexity`**: Python function: test_compute_perplexity
+  - [View in documentation](./test_modeling_wav2vec2_bert.py_docs.md#test_compute_perplexity)
+- **`test_config`**: Python function: test_config
+  - [View in documentation](./test_modeling_wav2vec2_bert.py_docs.md#test_config)
+- **`test_ctc_loss_inference`**: Python function: test_ctc_loss_inference
+  - [View in documentation](./test_modeling_wav2vec2_bert.py_docs.md#test_ctc_loss_inference)
+- **`test_ctc_train`**: Python function: test_ctc_train
+  - [View in documentation](./test_modeling_wav2vec2_bert.py_docs.md#test_ctc_train)
+- **`test_feed_forward_chunking`**: Python function: test_feed_forward_chunking
+  - [View in documentation](./test_modeling_wav2vec2_bert.py_docs.md#test_feed_forward_chunking)
+- **`test_forward_signature`**: Python function: test_forward_signature
+  - [View in documentation](./test_modeling_wav2vec2_bert.py_docs.md#test_forward_signature)
+- **`test_inference_w2v2_bert`**: Python function: test_inference_w2v2_bert
+  - [View in documentation](./test_modeling_wav2vec2_bert.py_docs.md#test_inference_w2v2_bert)
+- **`test_inputs_embeds`**: Python function: test_inputs_embeds
+  - [View in documentation](./test_modeling_wav2vec2_bert.py_docs.md#test_inputs_embeds)
+- **`test_labels_out_of_vocab`**: Python function: test_labels_out_of_vocab
+  - [View in documentation](./test_modeling_wav2vec2_bert.py_docs.md#test_labels_out_of_vocab)
+- **`test_mask_feature_prob_ctc`**: Python function: test_mask_feature_prob_ctc
+  - [View in documentation](./test_modeling_wav2vec2_bert.py_docs.md#test_mask_feature_prob_ctc)
+- **`test_mask_time_prob_ctc`**: Python function: test_mask_time_prob_ctc
+  - [View in documentation](./test_modeling_wav2vec2_bert.py_docs.md#test_mask_time_prob_ctc)
+- **`test_model`**: Python function: test_model
+  - [View in documentation](./test_modeling_wav2vec2_bert.py_docs.md#test_model)
+- **`test_model_float16_with_relative`**: Python function: test_model_float16_with_relative
+  - [View in documentation](./test_modeling_wav2vec2_bert.py_docs.md#test_model_float16_with_relative)
+- **`test_model_float16_with_relative_key`**: Python function: test_model_float16_with_relative_key
+  - [View in documentation](./test_modeling_wav2vec2_bert.py_docs.md#test_model_float16_with_relative_key)
+- **`test_model_float16_with_rotary`**: Python function: test_model_float16_with_rotary
+  - [View in documentation](./test_modeling_wav2vec2_bert.py_docs.md#test_model_float16_with_rotary)
+- **`test_model_from_pretrained`**: Python function: test_model_from_pretrained
+  - [View in documentation](./test_modeling_wav2vec2_bert.py_docs.md#test_model_from_pretrained)
+- **`test_model_get_set_embeddings`**: Python function: test_model_get_set_embeddings
+  - [View in documentation](./test_modeling_wav2vec2_bert.py_docs.md#test_model_get_set_embeddings)
+- **`test_model_with_adapter`**: Python function: test_model_with_adapter
+  - [View in documentation](./test_modeling_wav2vec2_bert.py_docs.md#test_model_with_adapter)
+- **`test_model_with_adapter_for_ctc`**: Python function: test_model_with_adapter_for_ctc
+  - [View in documentation](./test_modeling_wav2vec2_bert.py_docs.md#test_model_with_adapter_for_ctc)
+- **`test_model_with_adapter_proj_dim`**: Python function: test_model_with_adapter_proj_dim
+  - [View in documentation](./test_modeling_wav2vec2_bert.py_docs.md#test_model_with_adapter_proj_dim)
+- **`test_model_with_intermediate_ffn_before_adapter`**: Python function: test_model_with_intermediate_ffn_before_adapter
+  - [View in documentation](./test_modeling_wav2vec2_bert.py_docs.md#test_model_with_intermediate_ffn_before_adapter)
+- **`test_model_with_no_rel_pos`**: Python function: test_model_with_no_rel_pos
+  - [View in documentation](./test_modeling_wav2vec2_bert.py_docs.md#test_model_with_no_rel_pos)
+- **`test_model_with_relative`**: Python function: test_model_with_relative
+  - [View in documentation](./test_modeling_wav2vec2_bert.py_docs.md#test_model_with_relative)
+- **`test_model_with_relative_key`**: Python function: test_model_with_relative_key
+  - [View in documentation](./test_modeling_wav2vec2_bert.py_docs.md#test_model_with_relative_key)
+- **`test_model_with_rotary`**: Python function: test_model_with_rotary
+  - [View in documentation](./test_modeling_wav2vec2_bert.py_docs.md#test_model_with_rotary)
+- **`test_resize_tokens_embeddings`**: Python function: test_resize_tokens_embeddings
+  - [View in documentation](./test_modeling_wav2vec2_bert.py_docs.md#test_resize_tokens_embeddings)
+- **`test_retain_grad_hidden_states_attentions`**: Python function: test_retain_grad_hidden_states_attentions
+  - [View in documentation](./test_modeling_wav2vec2_bert.py_docs.md#test_retain_grad_hidden_states_attentions)
+- **`test_sample_negatives`**: Python function: test_sample_negatives
+  - [View in documentation](./test_modeling_wav2vec2_bert.py_docs.md#test_sample_negatives)
+- **`test_sample_negatives_with_mask`**: Python function: test_sample_negatives_with_mask
+  - [View in documentation](./test_modeling_wav2vec2_bert.py_docs.md#test_sample_negatives_with_mask)
+- **`test_seq_classifier_loss_inference`**: Python function: test_seq_classifier_loss_inference
+  - [View in documentation](./test_modeling_wav2vec2_bert.py_docs.md#test_seq_classifier_loss_inference)
+- **`test_seq_classifier_train`**: Python function: test_seq_classifier_train
+  - [View in documentation](./test_modeling_wav2vec2_bert.py_docs.md#test_seq_classifier_train)
+- **`test_xvector_train`**: Python function: test_xvector_train
+  - [View in documentation](./test_modeling_wav2vec2_bert.py_docs.md#test_xvector_train)
+- **`torch`**: Python module import: torch
+  - [View in documentation](./test_modeling_wav2vec2_bert.py_docs.md#torch)
+- **`transformers`**: Python module import: transformers
+  - [View in documentation](./test_modeling_wav2vec2_bert.py_docs.md#transformers)
+- **`transformers.models.wav2vec2.modeling_wav2vec2`**: Python module import: transformers.models.wav2vec2.modeling_wav2vec2
+  - [View in documentation](./test_modeling_wav2vec2_bert.py_docs.md#transformers.models.wav2vec2.modeling_wav2vec2)
+- **`transformers.models.wav2vec2_bert.modeling_wav2vec2_bert`**: Python module import: transformers.models.wav2vec2_bert.modeling_wav2vec2_bert
+  - [View in documentation](./test_modeling_wav2vec2_bert.py_docs.md#transformers.models.wav2vec2_bert.modeling_wav2vec2_bert)
+- **`transformers.testing_utils`**: Python module import: transformers.testing_utils
+  - [View in documentation](./test_modeling_wav2vec2_bert.py_docs.md#transformers.testing_utils)
+
+### U
+
+- **`unittest`**: Python module import: unittest
+  - [View in documentation](./test_modeling_wav2vec2_bert.py_docs.md#unittest)
+- **`URL`**: Referenced URL: http://www.apache.org/licenses/LICENSE-2.0
+  - [View in documentation](./test_modeling_wav2vec2_bert.py_docs.md#url)
+- **`used`**: Python class: used
+  - [View in documentation](./test_modeling_wav2vec2_bert.py_docs.md#used)
+
+### W
+
+- **`Wav2Vec2BertConfig`**: Python module import: Wav2Vec2BertConfig
+  - [View in documentation](./test_modeling_wav2vec2_bert.py_docs.md#wav2vec2bertconfig)
+- **`Wav2Vec2BertModelIntegrationTest`**: Python class: Wav2Vec2BertModelIntegrationTest
+  - [View in documentation](./test_modeling_wav2vec2_bert.py_docs.md#wav2vec2bertmodelintegrationtest)
+- **`Wav2Vec2BertModelTest`**: Python class: Wav2Vec2BertModelTest
+  - [View in documentation](./test_modeling_wav2vec2_bert.py_docs.md#wav2vec2bertmodeltest)
+- **`Wav2Vec2BertModelTester`**: Python class: Wav2Vec2BertModelTester
+  - [View in documentation](./test_modeling_wav2vec2_bert.py_docs.md#wav2vec2bertmodeltester)
+- **`Wav2Vec2BertUtilsTest`**: Python class: Wav2Vec2BertUtilsTest
+  - [View in documentation](./test_modeling_wav2vec2_bert.py_docs.md#wav2vec2bertutilstest)
+
+
+## File Type Keywords
+
+- **Extension**: `.py`
+- **Category**: Python Source Code
+- **Location**: `tests/models/wav2vec2_bert`
+
+## Keyword → Section Map
+
+Links to relevant sections in the documentation:
+
+- [File Metadata](./test_modeling_wav2vec2_bert.py_docs.md#file-metadata)
+- [Original Source](./test_modeling_wav2vec2_bert.py_docs.md#original-source)
+- [High-Level Overview](./test_modeling_wav2vec2_bert.py_docs.md#high-level-overview)
+- [Detailed Walkthrough](./test_modeling_wav2vec2_bert.py_docs.md#detailed-walkthrough)
+- [Design & Architecture](./test_modeling_wav2vec2_bert.py_docs.md#design--architecture)
+- [Performance & Complexity](./test_modeling_wav2vec2_bert.py_docs.md#performance--complexity)
+- [Security & Safety](./test_modeling_wav2vec2_bert.py_docs.md#security--safety-considerations)
+- [Testing & Usage](./test_modeling_wav2vec2_bert.py_docs.md#testing--usage-notes)
+
+---
+
+*This keyword index was automatically generated as part of a comprehensive repository documentation system.*

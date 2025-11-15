@@ -1,0 +1,113 @@
+# Keyword Map for `tests/models/trocr/test_processing_trocr.py`
+
+## File Path and Links
+
+- **Original File**: `../../tests/models/trocr/test_processing_trocr.py`
+- **Documentation**: [`test_processing_trocr.py_docs.md`](./test_processing_trocr.py_docs.md)
+- **Parent Folder**: `tests/models/trocr`
+
+## Keywords
+
+This file contains 25 identified keywords and concepts:
+
+
+### .
+
+- **`...test_processing_common`**: Python module import: ...test_processing_common
+  - [View in documentation](./test_processing_trocr.py_docs.md#...test_processing_common)
+
+### G
+
+- **`get_image_processor`**: Python function: get_image_processor
+  - [View in documentation](./test_processing_trocr.py_docs.md#get_image_processor)
+- **`get_tokenizer`**: Python function: get_tokenizer
+  - [View in documentation](./test_processing_trocr.py_docs.md#get_tokenizer)
+
+### I
+
+- **`is_vision_available`**: Python module import: is_vision_available
+  - [View in documentation](./test_processing_trocr.py_docs.md#is_vision_available)
+
+### O
+
+- **`os`**: Python module import: os
+  - [View in documentation](./test_processing_trocr.py_docs.md#os)
+
+### P
+
+- **`ProcessorTesterMixin`**: Python module import: ProcessorTesterMixin
+  - [View in documentation](./test_processing_trocr.py_docs.md#processortestermixin)
+- **`pytest`**: Python module import: pytest
+  - [View in documentation](./test_processing_trocr.py_docs.md#pytest)
+
+### S
+
+- **`setUpClass`**: Python function: setUpClass
+  - [View in documentation](./test_processing_trocr.py_docs.md#setupclass)
+- **`shutil`**: Python module import: shutil
+  - [View in documentation](./test_processing_trocr.py_docs.md#shutil)
+
+### T
+
+- **`tearDownClass`**: Python function: tearDownClass
+  - [View in documentation](./test_processing_trocr.py_docs.md#teardownclass)
+- **`tempfile`**: Python module import: tempfile
+  - [View in documentation](./test_processing_trocr.py_docs.md#tempfile)
+- **`test_image_processor`**: Python function: test_image_processor
+  - [View in documentation](./test_processing_trocr.py_docs.md#test_image_processor)
+- **`test_processor_text`**: Python function: test_processor_text
+  - [View in documentation](./test_processing_trocr.py_docs.md#test_processor_text)
+- **`test_save_load_pretrained_additional_features`**: Python function: test_save_load_pretrained_additional_features
+  - [View in documentation](./test_processing_trocr.py_docs.md#test_save_load_pretrained_additional_features)
+- **`test_save_load_pretrained_default`**: Python function: test_save_load_pretrained_default
+  - [View in documentation](./test_processing_trocr.py_docs.md#test_save_load_pretrained_default)
+- **`test_tokenizer`**: Python function: test_tokenizer
+  - [View in documentation](./test_processing_trocr.py_docs.md#test_tokenizer)
+- **`test_tokenizer_decode`**: Python function: test_tokenizer_decode
+  - [View in documentation](./test_processing_trocr.py_docs.md#test_tokenizer_decode)
+- **`transformers`**: Python module import: transformers
+  - [View in documentation](./test_processing_trocr.py_docs.md#transformers)
+- **`transformers.models.xlm_roberta.tokenization_xlm_roberta`**: Python module import: transformers.models.xlm_roberta.tokenization_xlm_roberta
+  - [View in documentation](./test_processing_trocr.py_docs.md#transformers.models.xlm_roberta.tokenization_xlm_roberta)
+- **`transformers.testing_utils`**: Python module import: transformers.testing_utils
+  - [View in documentation](./test_processing_trocr.py_docs.md#transformers.testing_utils)
+- **`transformers.utils`**: Python module import: transformers.utils
+  - [View in documentation](./test_processing_trocr.py_docs.md#transformers.utils)
+- **`TrOCRProcessor`**: Python module import: TrOCRProcessor
+  - [View in documentation](./test_processing_trocr.py_docs.md#trocrprocessor)
+- **`TrOCRProcessorTest`**: Python class: TrOCRProcessorTest
+  - [View in documentation](./test_processing_trocr.py_docs.md#trocrprocessortest)
+
+### U
+
+- **`unittest`**: Python module import: unittest
+  - [View in documentation](./test_processing_trocr.py_docs.md#unittest)
+
+### V
+
+- **`VOCAB_FILES_NAMES`**: Python module import: VOCAB_FILES_NAMES
+  - [View in documentation](./test_processing_trocr.py_docs.md#vocab_files_names)
+
+
+## File Type Keywords
+
+- **Extension**: `.py`
+- **Category**: Python Source Code
+- **Location**: `tests/models/trocr`
+
+## Keyword → Section Map
+
+Links to relevant sections in the documentation:
+
+- [File Metadata](./test_processing_trocr.py_docs.md#file-metadata)
+- [Original Source](./test_processing_trocr.py_docs.md#original-source)
+- [High-Level Overview](./test_processing_trocr.py_docs.md#high-level-overview)
+- [Detailed Walkthrough](./test_processing_trocr.py_docs.md#detailed-walkthrough)
+- [Design & Architecture](./test_processing_trocr.py_docs.md#design--architecture)
+- [Performance & Complexity](./test_processing_trocr.py_docs.md#performance--complexity)
+- [Security & Safety](./test_processing_trocr.py_docs.md#security--safety-considerations)
+- [Testing & Usage](./test_processing_trocr.py_docs.md#testing--usage-notes)
+
+---
+
+*This keyword index was automatically generated as part of a comprehensive repository documentation system.*

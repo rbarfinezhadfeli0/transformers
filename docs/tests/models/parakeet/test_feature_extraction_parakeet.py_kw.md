@@ -1,0 +1,126 @@
+# Keyword Map for `tests/models/parakeet/test_feature_extraction_parakeet.py`
+
+## File Path and Links
+
+- **Original File**: `../../tests/models/parakeet/test_feature_extraction_parakeet.py`
+- **Documentation**: [`test_feature_extraction_parakeet.py_docs.md`](./test_feature_extraction_parakeet.py_docs.md)
+- **Parent Folder**: `tests/models/parakeet`
+
+## Keywords
+
+This file contains 27 identified keywords and concepts:
+
+
+### .
+
+- **`...test_sequence_feature_extraction_common`**: Python module import: ...test_sequence_feature_extraction_common
+  - [View in documentation](./test_feature_extraction_parakeet.py_docs.md#...test_sequence_feature_extraction_common)
+
+### _
+
+- **`__init__`**: Python function: __init__
+  - [View in documentation](./test_feature_extraction_parakeet.py_docs.md#__init__)
+- **`_flatten`**: Python function: _flatten
+  - [View in documentation](./test_feature_extraction_parakeet.py_docs.md#_flatten)
+- **`_load_datasamples`**: Python function: _load_datasamples
+  - [View in documentation](./test_feature_extraction_parakeet.py_docs.md#_load_datasamples)
+
+### D
+
+- **`datasets`**: Python module import: datasets
+  - [View in documentation](./test_feature_extraction_parakeet.py_docs.md#datasets)
+
+### F
+
+- **`floats_list`**: Python function: floats_list
+  - [View in documentation](./test_feature_extraction_parakeet.py_docs.md#floats_list)
+
+### I
+
+- **`is_datasets_available`**: Python module import: is_datasets_available
+  - [View in documentation](./test_feature_extraction_parakeet.py_docs.md#is_datasets_available)
+- **`itertools`**: Python module import: itertools
+  - [View in documentation](./test_feature_extraction_parakeet.py_docs.md#itertools)
+
+### L
+
+- **`load_dataset`**: Python module import: load_dataset
+  - [View in documentation](./test_feature_extraction_parakeet.py_docs.md#load_dataset)
+
+### N
+
+- **`numpy`**: Python module import: numpy
+  - [View in documentation](./test_feature_extraction_parakeet.py_docs.md#numpy)
+
+### P
+
+- **`ParakeetFeatureExtractionTest`**: Python class: ParakeetFeatureExtractionTest
+  - [View in documentation](./test_feature_extraction_parakeet.py_docs.md#parakeetfeatureextractiontest)
+- **`ParakeetFeatureExtractionTester`**: Python class: ParakeetFeatureExtractionTester
+  - [View in documentation](./test_feature_extraction_parakeet.py_docs.md#parakeetfeatureextractiontester)
+- **`ParakeetFeatureExtractor`**: Python module import: ParakeetFeatureExtractor
+  - [View in documentation](./test_feature_extraction_parakeet.py_docs.md#parakeetfeatureextractor)
+- **`prepare_feat_extract_dict`**: Python function: prepare_feat_extract_dict
+  - [View in documentation](./test_feature_extraction_parakeet.py_docs.md#prepare_feat_extract_dict)
+- **`prepare_inputs_for_common`**: Python function: prepare_inputs_for_common
+  - [View in documentation](./test_feature_extraction_parakeet.py_docs.md#prepare_inputs_for_common)
+
+### R
+
+- **`random`**: Python module import: random
+  - [View in documentation](./test_feature_extraction_parakeet.py_docs.md#random)
+- **`require_torch`**: Python module import: require_torch
+  - [View in documentation](./test_feature_extraction_parakeet.py_docs.md#require_torch)
+
+### S
+
+- **`SequenceFeatureExtractionTestMixin`**: Python module import: SequenceFeatureExtractionTestMixin
+  - [View in documentation](./test_feature_extraction_parakeet.py_docs.md#sequencefeatureextractiontestmixin)
+- **`setUp`**: Python function: setUp
+  - [View in documentation](./test_feature_extraction_parakeet.py_docs.md#setup)
+
+### T
+
+- **`test_torch_integration`**: Python function: test_torch_integration
+  - [View in documentation](./test_feature_extraction_parakeet.py_docs.md#test_torch_integration)
+- **`test_torch_integration_batch`**: Python function: test_torch_integration_batch
+  - [View in documentation](./test_feature_extraction_parakeet.py_docs.md#test_torch_integration_batch)
+- **`torch`**: Python module import: torch
+  - [View in documentation](./test_feature_extraction_parakeet.py_docs.md#torch)
+- **`transformers`**: Python module import: transformers
+  - [View in documentation](./test_feature_extraction_parakeet.py_docs.md#transformers)
+- **`transformers.testing_utils`**: Python module import: transformers.testing_utils
+  - [View in documentation](./test_feature_extraction_parakeet.py_docs.md#transformers.testing_utils)
+- **`transformers.utils`**: Python module import: transformers.utils
+  - [View in documentation](./test_feature_extraction_parakeet.py_docs.md#transformers.utils)
+
+### U
+
+- **`unittest`**: Python module import: unittest
+  - [View in documentation](./test_feature_extraction_parakeet.py_docs.md#unittest)
+- **`URL`**: Referenced URL: http://www.apache.org/licenses/LICENSE-2.0
+  - [View in documentation](./test_feature_extraction_parakeet.py_docs.md#url)
+
+
+## File Type Keywords
+
+- **Extension**: `.py`
+- **Category**: Python Source Code
+- **Location**: `tests/models/parakeet`
+
+## Keyword → Section Map
+
+Links to relevant sections in the documentation:
+
+- [File Metadata](./test_feature_extraction_parakeet.py_docs.md#file-metadata)
+- [Original Source](./test_feature_extraction_parakeet.py_docs.md#original-source)
+- [High-Level Overview](./test_feature_extraction_parakeet.py_docs.md#high-level-overview)
+- [Detailed Walkthrough](./test_feature_extraction_parakeet.py_docs.md#detailed-walkthrough)
+- [Design & Architecture](./test_feature_extraction_parakeet.py_docs.md#design--architecture)
+- [Performance & Complexity](./test_feature_extraction_parakeet.py_docs.md#performance--complexity)
+- [Security & Safety](./test_feature_extraction_parakeet.py_docs.md#security--safety-considerations)
+- [Testing & Usage](./test_feature_extraction_parakeet.py_docs.md#testing--usage-notes)
+
+---
+
+*This keyword index was automatically generated as part of a comprehensive repository documentation system.*

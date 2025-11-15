@@ -1,0 +1,38 @@
+# Index of `examples/pytorch/contrastive-image-text`
+
+## Overview
+
+This folder is part of the Hugging Face Transformers repository structure.
+
+**Location**: `examples/pytorch/contrastive-image-text`
+
+This folder contains **example code** demonstrating how to use the library for various tasks.
+
+## Subfolders
+
+This folder contains no subfolders.
+
+## Files
+
+This folder contains 3 file(s):
+
+| Filename | Type | Documentation | Keywords |
+|----------|------|---------------|----------|
+| `README.md` | Documentation (Markdown) | [`README.md_docs.md`](./README.md_docs.md) | [`README.md_kw.md`](./README.md_kw.md) |
+| `requirements.txt` | Text Documentation | [`requirements.txt_docs.md`](./requirements.txt_docs.md) | [`requirements.txt_kw.md`](./requirements.txt_kw.md) |
+| `run_clip.py` | Python Source Code | [`run_clip.py_docs.md`](./run_clip.py_docs.md) | [`run_clip.py_kw.md`](./run_clip.py_kw.md) |
+
+## Navigation Hints
+
+**Start with these key files:**
+
+- [`README.md_docs.md`](./README.md_docs.md) - README.md
+
+**Parent folder**: [`../index.md`](../index.md)
+
+**Folder documentation**: [`doc.md`](./doc.md)
+**Subtree keywords**: [`sub.md`](./sub.md)
+
+---
+
+*This index was automatically generated as part of a comprehensive repository documentation system.*
